@@ -432,6 +432,33 @@
       "completion": null
     },
     {
+      "id": "telex-and-fax",
+      "title": "Telex and fax",
+      "summary": "Send typed messages and copies of written pages along the telephone pole lines. A 1930s telex machine prints messages at named stations and answers back to the sender, and a 1960s fax machine dials a number and prints a copy of your page at the far end. Sending telex to other lands through long-range radio relays that players build comes next.",
+      "status": "in_progress",
+      "availability": "unverified",
+      "availability_note": "Telex and fax machines on pole lines are merged. Radiotelex to other lands comes next.",
+      "evidence": [],
+      "references": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7725,
+          "label": "Telex machines on the pole line"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7729,
+          "label": "Fax machines on the pole line"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1053,
+          "label": "Telex and fax in the Guide to Communications"
+        }
+      ],
+      "completion": null
+    },
+    {
       "id": "raiders-and-traders",
       "title": "Raiders, traders and reputation",
       "summary": "Nomad settlements meet NPC raiding parties and trader caravans, and build a reputation with the groups they deal with.",
