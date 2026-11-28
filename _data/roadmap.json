@@ -753,7 +753,7 @@
       "summary": "Balanced meals build nutrient reserves and energy, characters learn hidden tastes, and varied recipes pay off.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Balanced diet and hidden tastes are merged. Cave wheat now gives underground farms a year-round grain, and the mild stamina penalty for a long narrow diet is on for the Nomads maps, where every nutrient group can be grown or hunted in every season.",
+      "availability_note": "Balanced diet and hidden tastes are merged. Grow lights and greenhouse climate controllers let ordinary crops grow in caves and out of season, every plantable seed has a renewable wild source, and the mild stamina penalty for a long narrow diet is on for the Nomads maps, where every nutrient group can be grown or hunted in every season.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -764,7 +764,13 @@
           "merge_sha": "1e49db6ca1a7a9d288c808519a8446df65505b91"
         }
       ],
-      "completion": null
+      "completion": null,
+      "references": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7675
+        }
+      ]
     },
     {
       "id": "discord-social-integration",
@@ -1232,7 +1238,7 @@
       "summary": "Build upward and downward on every persistent land. Each roof adds a floor above, four underground levels lie under every map, and you can see down through open air. Taller buildings need stronger supports and foundations: wood carries two storeys, stone four, and concrete walls and pillars six, so a concrete tower on a proper foundation rises six storeys with a roof terrace on top. Every floor earns its place: cellars stay cool and keep food, mice and floods never reach the rooms upstairs, lofts dry food faster, a chimney carries the hearth's warmth up to the bedrooms, lifts and ramps carry people and goods between floors, railings keep people from walking off balconies, a quiet upstairs bedroom adds comfort, and from the roof you can shoot down and send smoke signals further.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Upper storeys with foundations and support rules, seeing down through open air, floors over upper-floor gaps, and six-storey concrete towers are merged. Every land allows ten levels above ground; supports for storeys seven to ten are not built yet. Four underground levels under every map get slower to dig and richer in ores. Stairs down from upper floors, cellars, lofts, shooting down, upstairs bedrooms, rooftop signals, chimneys, lifts, ramps, stair loads, railings and gates are also merged. Not yet checked in a live game.",
+      "availability_note": "Upper storeys with foundations and support rules, seeing down through open air, floors over upper-floor gaps, and six-storey concrete towers are merged. Every land allows ten levels above ground; supports for storeys seven to ten are not built yet. Four underground levels under every map get slower to dig and richer in ores, and reinforced charges can quarry fresh stone at the bottom level. Stairs down from upper floors, cellars, lofts, shooting down, upstairs bedrooms, rooftop signals, chimneys, lifts, ramps, stair loads, railings and gates are also merged. Not yet checked in a live game.",
       "evidence": [],
       "completion": null,
       "references": [
@@ -1315,6 +1321,10 @@
         {
           "repository": "Civ13/civ13-wiki",
           "number": 870
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7690
         }
       ]
     },
