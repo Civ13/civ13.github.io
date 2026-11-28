@@ -434,10 +434,10 @@
     {
       "id": "telex-and-fax",
       "title": "Telex and fax",
-      "summary": "Send typed messages and copies of written pages along the telephone pole lines. A 1930s telex machine prints messages at named stations and answers back to the sender, and a 1960s fax machine dials a number and prints a copy of your page at the far end. Sending telex to other lands through long-range radio relays that players build comes next.",
+      "summary": "Send typed messages and copies of written pages along the telephone pole lines. A 1930s telex machine prints messages at named stations and answers back to the sender, a 1960s fax machine dials a number and prints a copy of your page at the far end, and radiotelex carries telex to other lands through long-range radio relays that players build.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Telex and fax machines on pole lines are merged. Radiotelex to other lands comes next.",
+      "availability_note": "Telex, fax and radiotelex are merged. They go live with the next server update.",
       "evidence": [],
       "references": [
         {
@@ -451,9 +451,19 @@
           "label": "Fax machines on the pole line"
         },
         {
+          "repository": "Civ13/Civ13",
+          "number": 7734,
+          "label": "Radiotelex through long-range radio relays"
+        },
+        {
           "repository": "Civ13/civ13-wiki",
           "number": 1053,
           "label": "Telex and fax in the Guide to Communications"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1054,
+          "label": "Radiotelex in the Guide to Communications"
         }
       ],
       "completion": null
