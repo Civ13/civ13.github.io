@@ -24,14 +24,6 @@
           "label": "Travel between regions",
           "state": "merged",
           "merge_sha": "52b87581807ffdf3f64a045b34beeeadd6ede53c"
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 3864,
-          "role": "implementation",
-          "label": "The Moon as its own world",
-          "state": "merged",
-          "merge_sha": "ca8387d5ae947214d9c7de4a3f4b90794391a702"
         }
       ],
       "completion": {
@@ -39,11 +31,17 @@
         "basis": "Maintainer roadmap review on 2026-11-07 accepted the merged implementation as this milestone's scope.",
         "required_prs": [
           "Civ13/Civ13#3694",
-          "Civ13/Civ13#3715",
-          "Civ13/Civ13#3864"
+          "Civ13/Civ13#3715"
         ]
       },
-      "availability_evidence": "https://github.com/Civ13/Civ13/releases/tag/launcher-v1.5.6"
+      "availability_evidence": "https://github.com/Civ13/Civ13/releases/tag/launcher-v1.5.6",
+      "references": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 3864,
+          "label": "The Moon as its own world"
+        }
+      ]
     },
     {
       "id": "staged-builds",
@@ -1960,6 +1958,68 @@
           "repository": "Civ13/civ13-wiki",
           "number": 1094,
           "label": "Antarctic frontier player guide"
+        }
+      ]
+    },
+    {
+      "id": "everyday-life-before-1943",
+      "title": "Everyday life through the ages: signals, forensics, music, mines, whaling and field kitchens",
+      "summary": "Fills gaps in everyday life up to 1943. Ships and towns signal by flags, semaphore towers, heliographs and signal lamps; police lift fingerprints and keep a register of known prints; every age gets its own instruments, and cards, football and a drink with friends lift your mood; deep mines release firedamp and blackdamp, with safety lamps, canaries and fans to stay alive; whales and seals appear by the sea to be hunted with harpoons; and a wheeled field kitchen feeds a whole camp.",
+      "status": "completed",
+      "availability": "unverified",
+      "availability_note": "Merged: visual signals, criminal investigation, era instruments and leisure in company, mine damps and safety gear, a lighter instrument player, whaling and sealing, and the field kitchen, with wiki guides.",
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8113,
+          "role": "implementation",
+          "label": "The field kitchen",
+          "state": "merged",
+          "merge_sha": "1c680465e4bc9d3768350d5094134c43c2d828e5"
+        }
+      ],
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Val chose all six gaps from the second pre-1943 system audit on 2026-11-30; the merged PRs listed here, ending with Civ13/Civ13#8113, cover every one, with the instrument player rework Val asked for alongside.",
+        "required_prs": [
+          "Civ13/Civ13#8113"
+        ]
+      },
+      "references": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8085,
+          "label": "Criminal investigation and the fingerprint register"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8089,
+          "label": "Signal flags, semaphore towers, heliograph and signal lamp"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8090,
+          "label": "Instruments of every age and leisure in company"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8094,
+          "label": "Firedamp, blackdamp and mine safety gear"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8102,
+          "label": "A lighter instrument note player"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8109,
+          "label": "Whaling and sealing"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1133,
+          "label": "Player guides"
         }
       ]
     }
