@@ -492,10 +492,10 @@
     {
       "id": "ecology-wildlife",
       "title": "Wildlife by habitat",
-      "summary": "Animals spawn across the whole map according to their habitat instead of fixed spawners that refill on every restart.",
+      "summary": "Wild animals live by habitat and only around players: herds of the local species appear out of sight as people travel and leave once nobody is near, owned animals always stay, and hunting leaves an area scarce for a few hours.",
       "status": "completed",
       "availability": "unverified",
-      "availability_note": "Habitat-based wildlife spawning is merged for Nomads maps.",
+      "availability_note": "Habitat-based, on-demand wildlife is merged for Nomads maps.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
