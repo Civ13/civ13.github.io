@@ -1049,7 +1049,7 @@
       "summary": "Sail between ocean maps, build and maintain offshore oil rigs, and build submarines and underwater bases with pressure, air, flooding and power.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Merged: offshore oil from survey to export, and underwater bases on Gaia: plan a base on a design sheet, found it on the seabed from a seabed works office and marker buoy, and keep it dry with watertight hatches, moon pools, lock-out airlocks and bilge pumps. Large ships have watertight compartments. Subsea cable brings shore power down to a base through hull cable glands and cable landing stations, and anchors or trawls can cut it. Larger expandable submarines and an international grid are still to come. See Guide to Underwater Bases.",
+      "availability_note": "Merged: offshore oil from survey to export, and underwater bases on Gaia: plan a base on a design sheet, found it on the seabed from a seabed works office and marker buoy, and keep it dry with watertight hatches, moon pools, lock-out airlocks and bilge pumps. Large ships have watertight compartments. Subsea cable brings shore power down to a base through hull cable glands and cable landing stations, and anchors or trawls can cut it. Steel hulls built on the slipway can be fitted with ballast tanks and a diving station to dive as submarines. Submarine bays, docking to bases and an international grid are still to come. See Guide to Underwater Bases and Guide to Boats.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -1101,6 +1101,16 @@
           "repository": "Civ13/civ13-wiki",
           "number": 1098,
           "label": "Guide: power from the shore"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7952,
+          "label": "Diving built steel hulls"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1099,
+          "label": "Guide: diving a hull you built"
         }
       ]
     },
