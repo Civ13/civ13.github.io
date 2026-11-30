@@ -158,14 +158,6 @@
       "evidence": [
         {
           "repository": "Civ13/Civ13",
-          "number": 3916,
-          "role": "implementation",
-          "label": "1969 orbital flight",
-          "state": "merged",
-          "merge_sha": "e3a34ff8ef6b7e545f0acc6a289ab097bbd3e292"
-        },
-        {
-          "repository": "Civ13/Civ13",
           "number": 3940,
           "role": "implementation",
           "label": "Starter stations and Moon sorties",
@@ -197,7 +189,14 @@
           "merge_sha": "f6b6f62c267bd8939e8f71428b68223ae5fe774d"
         }
       ],
-      "completion": null
+      "completion": null,
+      "references": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 3916,
+          "label": "1969 orbital flight"
+        }
+      ]
     },
     {
       "id": "off-world-settlement",
@@ -1808,6 +1807,63 @@
         {
           "repository": "Civ13/civ13-wiki",
           "number": 937
+        }
+      ]
+    },
+    {
+      "id": "antarctic-frontier",
+      "title": "Antarctic frontier: meteorites, polar station and analogue missions",
+      "summary": "Antarctica becomes a frontier of its own. Blue ice fields bring meteorites to the surface to be worked into iron, iridium and research samples, a polar research station drills ice cores, and the Polar Analogue Programme trains crews and tests nuclear thermal engines, closed-loop habitats and long-duration stays before space.",
+      "status": "completed",
+      "availability": "unverified",
+      "availability_note": "Merged: blue ice and meteorites, iridium, the polar research station and ice-core drill, the Polar Analogue Programme with the nuclear thermal engine, Closed-loop Habitats and Long-duration Crews, with a player guide on the wiki.",
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7934,
+          "role": "implementation",
+          "label": "Closed-loop Habitats and Long-duration Crews",
+          "state": "merged",
+          "merge_sha": "def2ff796ed212a7f79a0187a9c6e878611b6b92"
+        }
+      ],
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Val asked for the Antarctic frontier to be built (2026-11-29 design, 2026-11-30 request); the merged PRs listed here, ending with Civ13/Civ13#7934, cover every phase of that design.",
+        "required_prs": [
+          "Civ13/Civ13#7934"
+        ]
+      },
+      "references": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7834,
+          "label": "Blue ice fields where meteorites surface"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7841,
+          "label": "Meteorites worked into iron, iridium and samples"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7845,
+          "label": "Polar research station and ice-core drill"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7849,
+          "label": "Polar Analogue Programme and nuclear thermal engines"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7852,
+          "label": "Help re-pin for the Antarctic frontier guide"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1094,
+          "label": "Antarctic frontier player guide"
         }
       ]
     }
