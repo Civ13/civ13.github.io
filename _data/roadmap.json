@@ -591,10 +591,10 @@
     {
       "id": "geographic-layers",
       "title": "Geography, elevation, realistic weather and the sun",
-      "summary": "Biomes, elevation and shelter shape local conditions independently. Mountains are colder, snow builds up without replacing soil, and the sun follows latitude and season, stretching shadows at dawn and dusk. Regions share a calendar but have local time zones and opposite seasons across hemispheres. Weather crosses region boundaries. Climate and air simulation drive pressure, fronts, wind, rain, sleet, snow, freezing rain, hail, fog, dew, frost, wind chill and humid heat. Instruments from bronze rain gauges to modern weather stations help forecast conditions.",
+      "summary": "Biomes, elevation and shelter shape local conditions independently. Mountains are colder, snow builds up without replacing soil, and the sun follows latitude and season, stretching shadows at dawn and dusk. Regions share a calendar but have local time zones and opposite seasons across hemispheres. Weather crosses region boundaries. Climate and air simulation drive pressure, fronts, wind, rain, sleet, snow, freezing rain, hail, fog, dew, frost, wind chill and humid heat, with lightning rods to guard against storm fires and rip currents off beaches in rough seas. Instruments from bronze rain gauges to modern weather stations help forecast conditions.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Elevation metadata, colder high ground on generated maps, weather-driven snow, and moving sun and shadows are merged. Hand-made maps opting in and real-client checks remain. The shared calendar, time zones and southern seasons, cross-region weather, climate normals, air grid, fronts, wind, precipitation, fog, dew, frost, crop frost covers, feels-like temperature, and instruments by era are also merged. Severe storms can now bring directional gusts and rare land tornadoes with local warnings. See the Weather and Climate wiki guide. Not yet checked in a live game.",
+      "availability_note": "Elevation metadata, colder high ground on generated maps, weather-driven snow, and moving sun and shadows are merged. Hand-made maps opting in and real-client checks remain. The shared calendar, time zones and southern seasons, cross-region weather, climate normals, air grid, fronts, wind, precipitation, fog, dew, frost, crop frost covers, feels-like temperature, and instruments by era are also merged. Severe storms can now bring directional gusts and rare land tornadoes with local warnings. Lightning rods draw nearby strikes away from fires, and rip currents off sandy beaches drag swimmers out in rough seas. See the Weather and Climate wiki guide. Not yet checked in a live game.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -666,6 +666,10 @@
         {
           "repository": "Civ13/Civ13",
           "number": 7511
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7961
         }
       ]
     },
