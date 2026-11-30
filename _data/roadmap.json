@@ -1091,7 +1091,7 @@
       "summary": "Sail between ocean maps, build and maintain offshore oil rigs, and build submarines and underwater bases with pressure, air, flooding and power.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Merged: offshore oil from survey to export, and underwater bases on Gaia: plan a base on a design sheet, found it from a seabed works office, keep it dry with watertight hatches, moon pools, airlocks and bilge pumps, and bring shore power down by subsea cable. Large ships have watertight compartments, and slipway steel hulls can dive as submarines. Surface ships hunt submarines with hydrophones and depth charges. Divers meet seabed predators, from hunter shark packs to rare deep rays that ram lit boats. A two-seat personal submersible dives in open water and docks in a moon pool. Docking bays on large submarines and an international grid are still to come. See Guide to Underwater Bases and Guide to Boats.",
+      "availability_note": "Merged: offshore oil from survey to export, and underwater bases on Gaia: plan a base on a design sheet, found it from a seabed works office, keep it dry with watertight hatches, moon pools, airlocks and bilge pumps, and bring shore power down by subsea cable. Large ships have watertight compartments, and slipway steel hulls can dive as submarines. Surface ships hunt submarines with hydrophones and depth charges. Divers meet seabed predators, from hunter shark packs to rare deep rays that ram lit boats. A two-seat personal submersible dives in open water and docks in a moon pool or in a large submarine's bay. A ship's cable drum lays subsea cable, and interconnector stations trade power and carry mail between lands. See Guide to Underwater Bases and Guide to Boats.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -1168,6 +1168,46 @@
           "repository": "Civ13/civ13-wiki",
           "number": 1143,
           "label": "Guide: sea predators and the personal submersible"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7955,
+          "label": "Deep hull plating"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7957,
+          "label": "Submarines dock to seabed bases"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8131,
+          "label": "Interconnector stations trade power between lands"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8140,
+          "label": "Mail between lands over interconnectors"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8148,
+          "label": "Cable drum lays subsea cable from a ship"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8155,
+          "label": "Submersible bay on large submarines"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1139,
+          "label": "Guide: power from another land"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1149,
+          "label": "Guide: carrying a personal submersible"
         }
       ]
     },
