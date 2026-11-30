@@ -411,10 +411,10 @@
     {
       "id": "modular-computers",
       "title": "Computers and data networks",
-      "summary": "Build computers from swappable parts: a processor, drives, a diskette drive and a printer, each giving the machine new abilities. A 1969 minicomputer runs a command-line OS for writing, printing and copying files. Later ages bring desktops and laptops, wired networks with switches and routers, Wi-Fi, phones as computers, and links between regions through stations players build.",
+      "summary": "Build computers from swappable parts: a processor, drives, a diskette drive and a printer, each giving the machine new abilities. A 1969 minicomputer runs a command-line OS; data cable joins computers into networks with mail, chat, boards and terminals. 2013 brings desktops, laptops, routers, web sites, markets and registries, and Wi-Fi; 2026 brings smartphone apps. Modems link networks over telephone lines, region uplinks carry mail to other lands, and chains of data relay satellites link networks across a land.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "The 1969 minicomputer, its parts and the Files program are merged. Wired networks come next.",
+      "availability_note": "All eight planned phases are merged: wired networks (#7969), 2013 computers (#7987), wireless and phone apps (#8005), modems (#8007), region uplinks (#8008) and satellite data relays (#8013). Waiting on a live check before it is marked complete.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
