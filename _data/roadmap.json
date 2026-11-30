@@ -235,7 +235,7 @@
       "summary": "Build aircraft from parts, taxi down runways and fly over the map, seeing the ground below and casting a shadow. Next: hangars and research so players can build planes, then free-form parts, helicopters and jets, and later air routes, parachutes and weapons.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "The flight core and the view from the air are merged; planes are admin-spawned for testing. Hangars and research, which make aircraft available to players, are the next phase.",
+      "availability_note": "Merged: hangars and research make planes, helicopters and jets buildable by players, with bombs, a nose gun, bailing out with a craftable parachute pack, and a 40mm anti-aircraft gun whose flak reaches planes at cruise height. Not yet checked in a live game. See Guide to Aircraft.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -1050,7 +1050,7 @@
       "summary": "Sail between ocean maps, build and maintain offshore oil rigs, and build submarines and underwater bases with pressure, air, flooding and power.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Merged: offshore oil from survey to export, and underwater bases on Gaia: plan a base on a design sheet, found it on the seabed from a seabed works office and marker buoy, and keep it dry with watertight hatches, moon pools, lock-out airlocks and bilge pumps. Large ships have watertight compartments. Subsea cable brings shore power down to a base through hull cable glands and cable landing stations, and anchors or trawls can cut it. Steel hulls built on the slipway can be fitted with ballast tanks and a diving station to dive as submarines. Submarine bays, docking to bases and an international grid are still to come. See Guide to Underwater Bases and Guide to Boats.",
+      "availability_note": "Merged: offshore oil from survey to export, and underwater bases on Gaia: plan a base on a design sheet, found it on the seabed from a seabed works office and marker buoy, and keep it dry with watertight hatches, moon pools, lock-out airlocks and bilge pumps. Large ships have watertight compartments. Subsea cable brings shore power down to a base through hull cable glands and cable landing stations, and anchors or trawls can cut it. Steel hulls built on the slipway can be fitted with ballast tanks and a diving station to dive as submarines. Surface ships hunt submerged submarines with hydrophones, depth charges and stern racks. Submarine bays, docking to bases and an international grid are still to come. See Guide to Underwater Bases and Guide to Boats.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
