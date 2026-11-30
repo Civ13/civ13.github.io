@@ -935,11 +935,26 @@
       "id": "better-cooked-dishes",
       "title": "Better cooked dishes: seasonings and garnishes",
       "summary": "Cooking grows past the three pot stews. Season dishes with salt, pepper, dried herbs, vinegar and oils, finish them with garnishes such as fresh mint, pickles, jam or roasted seeds, and cook new dishes on the grill, griddle, oven and fryer. A well-seasoned, garnished dish tastes better, earns a higher meal quality and lifts mood more than plain roasted food.",
-      "status": "planned",
+      "status": "completed",
       "availability": "unverified",
-      "availability_note": "The groundwork is in: pot stews with three quality tiers (salt seasons the best one), learned tastes, and the herbs, teas, mortar-ground oils, vinegar, pickles and jam from the plant processing work. Seasonings, garnishes and the new dishes are not built yet.",
-      "evidence": [],
-      "completion": null,
+      "availability_note": "Merged: grills, griddles, fryers and ovens cook ten dishes of their own, and cooked food takes salt, pepper, dried herbs, vinegar or oil and a garnish of mint, parsley, pickles, roasted seeds or jam, for a dish quality that lifts mood like a prepared stew.",
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7935,
+          "role": "implementation",
+          "label": "Station dishes, seasonings and garnishes",
+          "state": "merged",
+          "merge_sha": "377844f5c4b0a16d0e447f62100740c188bb8a93"
+        }
+      ],
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Val asked for this milestone to be built on 2026-11-30; the merged implementation covers its seasonings, garnishes and new station dishes.",
+        "required_prs": [
+          "Civ13/Civ13#7935"
+        ]
+      },
       "references": [
         {
           "repository": "Civ13/Civ13",
@@ -1039,14 +1054,6 @@
       "evidence": [
         {
           "repository": "Civ13/Civ13",
-          "number": 3754,
-          "role": "prerequisite",
-          "label": "Shared submarine air ledger",
-          "state": "merged",
-          "merge_sha": "55a36446b7ba2c5da9a4e3bf829c2ca40b5e8f2d"
-        },
-        {
-          "repository": "Civ13/Civ13",
           "number": 7693,
           "role": "implementation",
           "label": "Offshore oil from survey to export",
@@ -1054,7 +1061,14 @@
           "merge_sha": "d821f50e4cf690c78144080d6930a7242e34e445"
         }
       ],
-      "completion": null
+      "completion": null,
+      "references": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 3754,
+          "label": "Groundwork: shared submarine air ledger"
+        }
+      ]
     },
     {
       "id": "unavailable-region-character-recovery",
