@@ -407,6 +407,49 @@
       }
     },
     {
+      "id": "smart-homes",
+      "title": "Smart Homes and the Station Steward",
+      "summary": "Smart hubs gain motion sensors, doorbell cameras, an alarm, thermostats and heaters, time-of-day and sensor routines, and plain-language questions through Ask for help. Space stations get a station steward that watches every module's air and power and runs hatches, docking and reboosts from its console.",
+      "status": "completed",
+      "availability": "unverified",
+      "availability_note": "Merged; awaiting a live check. Plain-language questions need the Help bridge restarted.",
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8136,
+          "role": "implementation",
+          "label": "Smart home sensors, routines and heating",
+          "state": "merged",
+          "merge_sha": "10f6214b508e1ed9fa3d8e303d619da0e98c2e93"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8142,
+          "role": "implementation",
+          "label": "Smart hub questions through Ask for help",
+          "state": "merged",
+          "merge_sha": "8b6492cf0b77a59e71e97e676005074f0e45b7b2"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8146,
+          "role": "implementation",
+          "label": "Station steward and docking console",
+          "state": "merged",
+          "merge_sha": "4decc53e15961ab6946252ed2d800738e063ae87"
+        }
+      ],
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Maintainer approved smart home phases 2 to 5 on 2026-11-30; all three implementation PRs are merged.",
+        "required_prs": [
+          "Civ13/Civ13#8136",
+          "Civ13/Civ13#8142",
+          "Civ13/Civ13#8146"
+        ]
+      }
+    },
+    {
       "id": "modular-computers",
       "title": "Computers and data networks",
       "summary": "Build computers from swappable parts: a processor, drives, a diskette drive and a printer, each giving the machine new abilities. A 1969 minicomputer runs a command-line OS; data cable joins computers into networks with mail, chat, boards and terminals. 2013 brings desktops, laptops, routers, web sites, markets and registries, and Wi-Fi; 2026 brings smartphone apps. Modems link networks over telephone lines, region uplinks carry mail to other lands, and chains of data relay satellites link networks across a land.",
