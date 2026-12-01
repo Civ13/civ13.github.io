@@ -164,6 +164,10 @@ Completion is enough for the **Available** label during open playtest. The
 registry still preserves separately verified availability and its evidence when
 recorded; it does not manufacture a live verification record from a merge.
 
+The registry has no cap on milestones, evidence or references. The saved snapshot is
+refreshed by the workflow with a token; the page-visit refresh is best-effort and falls
+back to the saved snapshot if GitHub rate-limits an anonymous visitor.
+
 Run `node --test tools/test_roadmap.cjs` offline. Run
 `node tools/refresh_roadmap.cjs` to refresh public data; `GH_TOKEN` is optional for
 local public reads and is supplied by Actions. No credential is embedded in the
