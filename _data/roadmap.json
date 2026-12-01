@@ -2036,10 +2036,10 @@
     {
       "id": "everyday-life-before-1943",
       "title": "Everyday life through the ages: signals, forensics, music, mines, whaling and field kitchens",
-      "summary": "Fills gaps in everyday life up to 1943. Ships and towns signal by flags, semaphore towers, heliographs and signal lamps; police lift fingerprints and keep a register of known prints; every age gets its own instruments, and cards, football and a drink with friends lift your mood; deep mines release firedamp and blackdamp, with safety lamps, canaries and fans to stay alive; whales and seals appear by the sea to be hunted with harpoons; and a wheeled field kitchen feeds a whole camp.",
+      "summary": "Fills gaps in everyday life up to 1943. Ships and towns signal by flags, semaphore towers, heliographs and signal lamps; police lift fingerprints and keep a register of known prints; every age gets its own instruments, and cards, football and a drink with friends lift your mood; deep mines release firedamp and blackdamp, with safety lamps, canaries and fans to stay alive; whales and seals appear by the sea to be hunted with harpoons; and a wheeled field kitchen feeds a whole camp. A second pass for 1713 to 1899 adds player-run banks and marine insurance, spinning wheels and jennies, diving bells, volleys with drum, fife and bugle, gun limbers, the Gatling gun, war rockets and the steam fire engine.",
       "status": "completed",
       "availability": "unverified",
-      "availability_note": "Merged: visual signals, criminal investigation, era instruments and leisure in company, mine damps and safety gear, a lighter instrument player, whaling and sealing, and the field kitchen, with wiki guides.",
+      "availability_note": "Merged: visual signals, criminal investigation, era instruments and leisure in company, mine damps and safety gear, a lighter instrument player, whaling and sealing, and the field kitchen, with wiki guides; and from the 1713-1899 pass, banks, spinning, diving bells, field music, limbers, the Gatling gun, war rockets and steam fire engines, with wiki guides.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -2092,6 +2092,51 @@
           "repository": "Civ13/civ13-wiki",
           "number": 1133,
           "label": "Player guides"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8184,
+          "label": "Banks, loans and marine insurance"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8189,
+          "label": "Spinning wheel, jenny and cotton gin"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8194,
+          "label": "Diving bell, air pump and hose"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8195,
+          "label": "Volley order and field music"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8197,
+          "label": "Gun limbers for horse artillery"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8199,
+          "label": "The Gatling gun"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8203,
+          "label": "War rocket frames and war rockets"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8207,
+          "label": "Steam fire engine and fire hydrants"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1166,
+          "label": "Player guides for 1713-1899"
         }
       ]
     }
