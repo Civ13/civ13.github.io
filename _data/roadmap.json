@@ -351,14 +351,6 @@
       "evidence": [
         {
           "repository": "Civ13/Civ13",
-          "number": 3771,
-          "role": "implementation",
-          "label": "Build a train at a railway station",
-          "state": "merged",
-          "merge_sha": "ffe952dced705d629d623d00316249ef67786bb2"
-        },
-        {
-          "repository": "Civ13/Civ13",
           "number": 3778,
           "role": "implementation",
           "label": "Rail Yard world with party berths",
@@ -368,12 +360,18 @@
       ],
       "completion": {
         "acceptance_verified": true,
-        "basis": "Maintainer roadmap review on 2026-11-07 accepted the merged implementation as this milestone's scope.",
+        "basis": "Maintainer roadmap review on 2026-11-07 accepted the merged implementation as this milestone's scope; Civ13/Civ13#3778 completes it after #3771.",
         "required_prs": [
-          "Civ13/Civ13#3771",
           "Civ13/Civ13#3778"
         ]
-      }
+      },
+      "references": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 3771,
+          "label": "Build a train at a railway station"
+        }
+      ]
     },
     {
       "id": "digital-age",
@@ -2315,6 +2313,83 @@
           "repository": "Civ13/Civ13",
           "number": 8292,
           "label": "Help re-pin for the armour and crafting guides"
+        }
+      ]
+    },
+    {
+      "id": "binding-laws-courts",
+      "title": "Binding laws and courts",
+      "summary": "Faction courts now bind on their own land. Laws sit in criminal and civil books with a heaviest remedy each, and can watch for crimes such as assault or lockpicking and signal them to everyone in sight. Judges open cases, take evidence and witness testimony, sign warrants and hear cases at a gavel block, with juries in Town and City courts, special masters, bailiffs, clerks and public advocates. Sentences run from fines and custody to exile, outlawry with bounties, brands and a death mark served in the court's land. Players can sue for damages and distraint, and appeal rulings to their nation or staff.",
+      "status": "completed",
+      "availability": "unverified",
+      "availability_note": "Merged: law books, custody, cases, civil suits, exile, outlawry, bounties, brands, crime signals, testimony, death sentences, extradition, appeals and court offices, with a Laws and Courts guide on the wiki. Not yet checked in a live game.",
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8296,
+          "role": "implementation",
+          "label": "Court offices",
+          "state": "merged",
+          "merge_sha": "26e22196371ecfa95a836d9bbc78650b7602f5f7"
+        }
+      ],
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Val approved the binding law plan for building (2026-12-01) and then the optional court offices. The merged PRs listed here, ending with Civ13/Civ13#8296, cover every phase of the plan.",
+        "required_prs": [
+          "Civ13/Civ13#8296"
+        ]
+      },
+      "references": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8263,
+          "label": "Law books"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8266,
+          "label": "Lawful custody"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8269,
+          "label": "Court cases"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8272,
+          "label": "Civil suits"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8277,
+          "label": "Exile, outlawry, bounties and brands"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8281,
+          "label": "Crime signals and testimony"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8282,
+          "label": "Death sentences and extradition"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8285,
+          "label": "Appeals and staff oversight"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1177,
+          "label": "Laws and Courts guide"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8299,
+          "label": "Help re-pin for the Laws and Courts guide"
         }
       ]
     }
