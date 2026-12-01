@@ -264,22 +264,6 @@
       "evidence": [
         {
           "repository": "Civ13/Civ13",
-          "number": 3626,
-          "role": "implementation",
-          "label": "Belts, arms and parts bins",
-          "state": "merged",
-          "merge_sha": "6c8d798b8c25133048dfef1c4b5b0d6dd31d3812"
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 3656,
-          "role": "implementation",
-          "label": "Pipe networks and pumps",
-          "state": "merged",
-          "merge_sha": "d68436b688db893a87a95d09928b13d087e6d878"
-        },
-        {
-          "repository": "Civ13/Civ13",
           "number": 3931,
           "role": "implementation",
           "label": "Casting foundry",
@@ -291,11 +275,21 @@
         "acceptance_verified": true,
         "basis": "Maintainer roadmap review on 2026-11-07 accepted the merged implementation as this milestone's scope.",
         "required_prs": [
-          "Civ13/Civ13#3626",
-          "Civ13/Civ13#3656",
           "Civ13/Civ13#3931"
         ]
-      }
+      },
+      "references": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 3626,
+          "label": "Belts, arms and parts bins"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 3656,
+          "label": "Pipe networks and pumps"
+        }
+      ]
     },
     {
       "id": "metalworking-electroplating",
@@ -2197,6 +2191,73 @@
           "repository": "Civ13/civ13-wiki",
           "number": 1168,
           "label": "Civil defence guide"
+        }
+      ]
+    },
+    {
+      "id": "crop-and-livestock-genetics",
+      "title": "Breeding and genetics: crop strains, livestock lines and engineered crops",
+      "summary": "Seed and farm animals carry lines of their own. Keep the seed of good harvests to breed better strains, fetch the landraces of each land, cross strains by hand, fight crop blight, and breed productive, hardy livestock with herd books and artificial insemination. Later ages bring hybrid seed that does not breed true, radiation-shaken mutant strains, and a gene lab with a gene gun for pest-proof, herbicide-tolerant, drought- and cold-hardy and vitamin-rich crops and faster fish pens, plus gene editing and a DNA analyzer.",
+      "status": "completed",
+      "availability": "unverified",
+      "availability_note": "Merged: crop strains and selection, landraces, crosses with blight and Bordeaux mixture, livestock lines, hybrid seed, mutation breeding, the gene lab and gene editing, with a Breeding and Genetics guide on the wiki. Not yet checked in a live game.",
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8230,
+          "role": "implementation",
+          "label": "Gene lab, gene gun and engineered crops",
+          "state": "merged",
+          "merge_sha": "b46f2270a559fbda380c3997e7ee0264eb212fcc"
+        }
+      ],
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Val asked for a genetics plan and then to build all seven phases with crop blight (2026-12-01); the merged PRs listed here, ending with Civ13/Civ13#8230, cover every phase of that plan.",
+        "required_prs": [
+          "Civ13/Civ13#8230"
+        ]
+      },
+      "references": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8214,
+          "label": "Genetics design plan"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8218,
+          "label": "Crop strains and seed selection"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8219,
+          "label": "Landraces of the lands"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8221,
+          "label": "Mendelian crosses, blight and Bordeaux mixture"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8223,
+          "label": "Livestock lines, herd books and insemination"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8228,
+          "label": "Hybrid seed and mutation breeding"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8232,
+          "label": "Help re-pin for the Breeding and Genetics guide"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1171,
+          "label": "Breeding and Genetics player guide"
         }
       ]
     }
