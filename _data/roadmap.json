@@ -2318,11 +2318,11 @@
     },
     {
       "id": "binding-laws-courts",
-      "title": "Binding laws and courts",
-      "summary": "Faction courts now bind on their own land. Laws sit in criminal and civil books with a heaviest remedy each, and can watch for crimes such as assault or lockpicking and signal them to everyone in sight. Judges open cases, take evidence and witness testimony, sign warrants and hear cases at a gavel block, with juries in Town and City courts, special masters, bailiffs, clerks and public advocates. Sentences run from fines and custody to exile, outlawry with bounties, brands and a death mark served in the court's land. Players can sue for damages and distraint, and appeal rulings to their nation or staff.",
+      "title": "Binding laws, courts and poisons",
+      "summary": "Faction courts now bind on their own land. Laws sit in criminal and civil books with a heaviest remedy each, and can watch for crimes such as assault or lockpicking and signal them to everyone in sight. Judges open cases, take evidence and witness testimony, sign warrants and hear cases at a gavel block, with juries in Town and City courts, special masters, bailiffs, clerks and public advocates. Sentences run from fines and custody to exile, outlawry with bounties, brands and a death mark served in the court's land. Players can sue for damages and distraint, and appeal rulings to their nation or staff. Poisons from plants, venom and arsenic can coat blades and arrows or go into food and drink, and lab tests and residue swabs name them as court evidence.",
       "status": "completed",
       "availability": "unverified",
-      "availability_note": "Merged: law books, custody, cases, civil suits, exile, outlawry, bounties, brands, crime signals, testimony, death sentences, extradition, appeals and court offices, with a Laws and Courts guide on the wiki. Not yet checked in a live game.",
+      "availability_note": "Merged: law books, custody, cases, civil suits, exile, outlawry, bounties, brands, crime signals, testimony, death sentences, extradition, appeals and court offices, with a Laws and Courts guide on the wiki; and poisons, weapon coatings, poisoned food, antidotes and poison evidence, with a Guide to Poisons. Not yet checked in a live game.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -2390,6 +2390,41 @@
           "repository": "Civ13/Civ13",
           "number": 8299,
           "label": "Help re-pin for the Laws and Courts guide"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8284,
+          "label": "Poisons and their sources"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8295,
+          "label": "Weapon coatings"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8298,
+          "label": "Poisoned food and drink"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8305,
+          "label": "Poison treatment and detection"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8306,
+          "label": "Lab reports as court evidence"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1178,
+          "label": "Guide to Poisons"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8307,
+          "label": "Help re-pin for the Guide to Poisons"
         }
       ]
     }
