@@ -351,6 +351,14 @@
       "evidence": [
         {
           "repository": "Civ13/Civ13",
+          "number": 3771,
+          "role": "implementation",
+          "label": "Build a train at a railway station",
+          "state": "merged",
+          "merge_sha": "ffe952dced705d629d623d00316249ef67786bb2"
+        },
+        {
+          "repository": "Civ13/Civ13",
           "number": 3778,
           "role": "implementation",
           "label": "Rail Yard world with party berths",
@@ -360,18 +368,12 @@
       ],
       "completion": {
         "acceptance_verified": true,
-        "basis": "Maintainer roadmap review on 2026-11-07 accepted the merged implementation as this milestone's scope; Civ13/Civ13#3778 completes it after #3771.",
+        "basis": "Maintainer roadmap review on 2026-11-07 accepted the merged implementation as this milestone's scope.",
         "required_prs": [
+          "Civ13/Civ13#3771",
           "Civ13/Civ13#3778"
         ]
-      },
-      "references": [
-        {
-          "repository": "Civ13/Civ13",
-          "number": 3771,
-          "label": "Build a train at a railway station"
-        }
-      ]
+      }
     },
     {
       "id": "digital-age",
@@ -2318,11 +2320,11 @@
     },
     {
       "id": "binding-laws-courts",
-      "title": "Binding laws, courts and poisons",
-      "summary": "Faction courts now bind on their own land. Laws sit in criminal and civil books with a heaviest remedy each, and can watch for crimes such as assault or lockpicking and signal them to everyone in sight. Judges open cases, take evidence and witness testimony, sign warrants and hear cases at a gavel block, with juries in Town and City courts, special masters, bailiffs, clerks and public advocates. Sentences run from fines and custody to exile, outlawry with bounties, brands and a death mark served in the court's land. Players can sue for damages and distraint, and appeal rulings to their nation or staff. Poisons from plants, venom and arsenic can coat blades and arrows or go into food and drink, and lab tests and residue swabs name them as court evidence.",
+      "title": "Binding laws and courts",
+      "summary": "Faction courts now bind on their own land. Laws sit in criminal and civil books with a heaviest remedy each, and can watch for crimes such as assault or lockpicking and signal them to everyone in sight. Judges open cases, take evidence and witness testimony, sign warrants and hear cases at a gavel block, with juries in Town and City courts, special masters, bailiffs, clerks and public advocates. Sentences run from fines and custody to exile, outlawry with bounties, brands and a death mark served in the court's land. Players can sue for damages and distraint, and appeal rulings to their nation or staff.",
       "status": "completed",
       "availability": "unverified",
-      "availability_note": "Merged: law books, custody, cases, civil suits, exile, outlawry, bounties, brands, crime signals, testimony, death sentences, extradition, appeals and court offices, with a Laws and Courts guide on the wiki; and poisons, weapon coatings, poisoned food, antidotes and poison evidence, with a Guide to Poisons. Not yet checked in a live game.",
+      "availability_note": "Merged: law books, custody, cases, civil suits, exile, outlawry, bounties, brands, crime signals, testimony, death sentences, extradition, appeals and court offices, with a Laws and Courts guide on the wiki. Not yet checked in a live game.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -2390,32 +2392,70 @@
           "repository": "Civ13/Civ13",
           "number": 8299,
           "label": "Help re-pin for the Laws and Courts guide"
-        },
+        }
+      ]
+    },
+    {
+      "id": "poisons-coatings",
+      "title": "Poisons and weapon coatings",
+      "summary": "Poisons from plants, venom, minerals and chemicals can coat blades and arrows or go into food and drink. Antidotes, handbook signs, lab tests and residue swabs name them, and the findings can serve as court evidence.",
+      "status": "completed",
+      "availability": "unverified",
+      "availability_note": "Merged: poisons and their sources, weapon coatings, poisoned food and drink, antidotes and treatment, poison detection and lab reports as court evidence, with a Guide to Poisons on the wiki. Not yet checked in a live game.",
+      "evidence": [
         {
           "repository": "Civ13/Civ13",
           "number": 8284,
-          "label": "Poisons and their sources"
+          "role": "implementation",
+          "label": "Poisons and their sources",
+          "state": "merged",
+          "merge_sha": "66c06e7501d77f47eac4eeaa56501a077820d365"
         },
         {
           "repository": "Civ13/Civ13",
           "number": 8295,
-          "label": "Weapon coatings"
+          "role": "implementation",
+          "label": "Weapon coatings",
+          "state": "merged",
+          "merge_sha": "a66691538a450ad2a1b5cb8e5a5fb2fb5918706f"
         },
         {
           "repository": "Civ13/Civ13",
           "number": 8298,
-          "label": "Poisoned food and drink"
+          "role": "implementation",
+          "label": "Poisoned food and drink",
+          "state": "merged",
+          "merge_sha": "51716f9b4d298065555c3f326ca9429c394bf2cb"
         },
         {
           "repository": "Civ13/Civ13",
           "number": 8305,
-          "label": "Poison treatment and detection"
+          "role": "implementation",
+          "label": "Poison treatment and detection",
+          "state": "merged",
+          "merge_sha": "04b9e4efb1b02e612b48a98f052bf607e9baee23"
         },
         {
           "repository": "Civ13/Civ13",
           "number": 8306,
-          "label": "Lab reports as court evidence"
-        },
+          "role": "implementation",
+          "label": "Lab reports as court evidence",
+          "state": "merged",
+          "merge_sha": "ed1264d5b7249aee0b1daa84c4da52f0bc3cfe81"
+        }
+      ],
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Val approved the poisons and weapon coatings plan for building (2026-12-01, without bullet coatings). The merged PRs listed here cover every code phase of the plan.",
+        "required_prs": [
+          "Civ13/Civ13#8284",
+          "Civ13/Civ13#8295",
+          "Civ13/Civ13#8298",
+          "Civ13/Civ13#8305",
+          "Civ13/Civ13#8306"
+        ]
+      },
+      "references": [
         {
           "repository": "Civ13/civ13-wiki",
           "number": 1178,

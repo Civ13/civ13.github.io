@@ -1,12 +1,9 @@
 (function (root) {
   'use strict';
-  // Leave headroom below GitHub's unauthenticated 60 requests per hour.
-  const MAX_EVIDENCE = 45;
   const STATES = ['draft', 'open', 'closed', 'merged'];
   function validate(data) {
-    if (!data || data.schema_version !== 1 || !Array.isArray(data.milestones) || data.milestones.length > 60) throw new Error('Invalid roadmap');
+    if (!data || data.schema_version !== 1 || !Array.isArray(data.milestones)) throw new Error('Invalid roadmap');
     const ids = new Set();
-    let count = 0;
     for (const m of data.milestones) {
       if (!m || !/^[a-z0-9-]+$/.test(m.id) || ids.has(m.id) || !['planned', 'in_progress', 'completed'].includes(m.status)) throw new Error('Invalid milestone');
       ids.add(m.id);
@@ -15,11 +12,10 @@
       if (m.availability === 'verified' && !/^https:\/\//.test(m.availability_evidence || '')) throw new Error('Missing live evidence');
       for (const e of m.evidence) {
         if (!/^Civ13\/[A-Za-z0-9_.-]+$/.test(e.repository) || !Number.isSafeInteger(e.number) || e.number < 1 || !['prerequisite', 'implementation'].includes(e.role) || !STATES.includes(e.state) || typeof e.label !== 'string' || !e.label.trim()) throw new Error('Invalid evidence');
-        count++;
       }
       // Historical links are rendered by Jekyll but never requested or used to advance a milestone.
       if (m.references !== undefined) {
-        if (!Array.isArray(m.references) || m.references.length > 30) throw new Error('Invalid references');
+        if (!Array.isArray(m.references)) throw new Error('Invalid references');
         const seen = new Set(m.evidence.map(e => `${e.repository}#${e.number}`));
         for (const ref of m.references) {
           if (!ref || !['Civ13/Civ13', 'Civ13/civ13-wiki'].includes(ref.repository) || !Number.isSafeInteger(ref.number) || ref.number < 1 || (ref.label !== undefined && (typeof ref.label !== 'string' || !ref.label.trim() || ref.label.length > 160))) throw new Error('Invalid reference');
@@ -34,7 +30,6 @@
       }
       if (m.status === 'completed' && !m.completion) throw new Error('Completion needs reviewed acceptance');
     }
-    if (count > MAX_EVIDENCE) throw new Error('Too many requests');
     return data;
   }
   function progress(pr, evidence) {

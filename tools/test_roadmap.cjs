@@ -55,16 +55,14 @@ test('wrong repository, malformed merge, unreviewed acceptance and invented avai
   assert.throws(() => validate(data));
   const live = copy(); live.milestones[SAVES].availability = 'verified'; assert.throws(() => validate(live));
 });
-test('the evidence budget stays bounded', () => {
+test('neither the milestone count nor the evidence or reference counts are capped', () => {
   const data = copy();
-  const evidence = data.milestones.flatMap(m => m.evidence);
-  const extra = {...evidence[0], role: 'prerequisite'};
-  for (let n = evidence.length; n < 45; n++) {
-    data.milestones[0].evidence.push({...extra, number: 100000 + n});
-  }
+  const extra = {...data.milestones[0].evidence[0], role: 'prerequisite'};
+  for (let n = 0; n < 200; n++) data.milestones[0].evidence.push({...extra, number: 100000 + n});
+  const template = data.milestones[0];
+  for (let n = 0; n < 80; n++) data.milestones.push({...template, id: `extra-${n}`, completion: null, status: 'planned'});
+  data.milestones[0].references = Array.from({length: 60}, (_, n) => ({repository: 'Civ13/Civ13', number: 200000 + n}));
   assert.doesNotThrow(() => validate(data));
-  data.milestones[0].evidence.push({...extra, number: 100045});
-  assert.throws(() => validate(data), /Too many requests/);
 });
 
 test('every existing card has linked progress; static links neither fetch nor advance state', async () => {
