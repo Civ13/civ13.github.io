@@ -2036,10 +2036,10 @@
     {
       "id": "everyday-life-before-1943",
       "title": "Everyday life through the ages: signals, forensics, music, mines, whaling and field kitchens",
-      "summary": "Fills gaps in everyday life across the ages. Up to 1943: flag, semaphore, heliograph and lamp signals; fingerprints and a police register; instruments for every age and leisure in company; mine damps with safety lamps, canaries and fans; whaling and sealing; and the field kitchen. For 1713 to 1899: banks and marine insurance, spinning wheels and jennies, diving bells, volleys with field music, gun limbers, the Gatling gun, war rockets and the steam fire engine. For the 1900s: missiles, flares and ejection seats; cipher machines, jammers and bugs; hydroelectric dams; shipping containers, forklifts and cranes; home appliances, records and cinema; X-ray and life-support machines; pesticides and crop dusting; sewing and threshing machines; half-tracks, traction engines and gliders.",
+      "summary": "Fills everyday gaps across the ages. Up to 1943: flag, semaphore, heliograph and lamp signals; fingerprints and a police register; instruments for every age and leisure in company; mine damps with safety lamps, canaries and fans; whaling and sealing; and the field kitchen. For 1713 to 1899: banks and marine insurance, spinning wheels and jennies, diving bells, volleys with field music, gun limbers, the Gatling gun, war rockets and the steam fire engine. For the 1900s: missiles, flares and ejection seats; cipher machines, jammers and bugs; hydroelectric dams; shipping containers, forklifts and cranes; home appliances, records and cinema; X-ray and life support; pesticides and crop dusting; sewing and threshing machines; half-tracks, traction engines and gliders; air-raid shelters.",
       "status": "completed",
       "availability": "unverified",
-      "availability_note": "Merged: visual signals, criminal investigation, era instruments and leisure in company, mine damps and safety gear, a lighter instrument player, whaling and sealing, and the field kitchen, with wiki guides; and from the 1713-1899 pass, banks, spinning, diving bells, field music, limbers, the Gatling gun, war rockets and steam fire engines, with wiki guides. From the 1900s pass: air defence, secure communications, hydroelectric dams, containers, postwar appliances, hospital machines, farm chemicals, sewing and threshing machines, half-tracks, traction engines and gliders, with wiki guides.",
+      "availability_note": "Merged: visual signals, criminal investigation, era instruments and leisure in company, mine damps and safety gear, a lighter instrument player, whaling and sealing, and the field kitchen, with wiki guides; and from the 1713-1899 pass, banks, spinning, diving bells, field music, limbers, the Gatling gun, war rockets and steam fire engines, with wiki guides. From the 1900s pass: air defence, secure communications, hydroelectric dams, containers, postwar appliances, hospital machines, farm chemicals, sewing and threshing machines, half-tracks, traction engines, gliders and civil defence, with wiki guides.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -2187,6 +2187,16 @@
           "repository": "Civ13/civ13-wiki",
           "number": 1167,
           "label": "Player guides for the 1900s"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8201,
+          "label": "Air-raid sirens, blast doors, shelter hatches and air filters"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1168,
+          "label": "Civil defence guide"
         }
       ]
     }
