@@ -126,7 +126,7 @@ Event copy points to community announcements rather than maintaining a schedule.
 The home page includes Nomads, team deathmatch, The Art of the Deal (AOTD),
 Wizard Boy and a clearly labeled extraction-survival development preview.
 Promote the preview to a playable mode only after its player availability is
-verified. Existing server join links remain the published Nomads/TDM endpoints.
+verified. Existing server join links remain the published TDM and Persistence endpoints.
 
 The AOTD and Wizard Boy card images are existing Civ13 wiki gameplay images,
 reused from `src/images/red_hq.png` and `src/images/wiz/wizard_boy_screen.png`

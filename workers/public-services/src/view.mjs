@@ -7,7 +7,7 @@ export const page = `<!doctype html>
 <section aria-labelledby="servers-heading"><h2 id="servers-heading">Servers</h2><div id="servers">Status has not been loaded.</div></section>
 <section aria-labelledby="joins-heading"><h2 id="joins-heading">Published join addresses</h2>
 <p>These addresses are published on the Civ13 website. Availability and current mode are unverified here; an empty directory does not prove a server is offline.</p>
-<ul><li><a href="byond://civ13.com:1715">civ13.com:1715</a></li><li><a href="byond://civ13.com:1714">civ13.com:1714</a></li></ul>
+<ul><li><a href="byond://civ13.com:1714">civ13.com:1714</a> (TDM)</li><li><a href="byond://play.valzargaming.com:1714">play.valzargaming.com:1714</a> (Persistence)</li></ul>
 <p>BYOND must be installed to use a join link. Server names, including Gaia, appear only when supplied by a fresh public directory snapshot.</p></section>
 <section aria-labelledby="launcher-heading"><h2 id="launcher-heading">Windows launcher</h2><div id="launcher">Launcher metadata has not been loaded.</div>
 <p>Downloads remain on GitHub Releases. This page does not install or run software. Compare the downloaded file's SHA-256 before running it.</p></section>
