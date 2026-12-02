@@ -1361,7 +1361,7 @@
     {
       "id": "ship-designer",
       "title": "Design and build your own ships",
-      "summary": "Draw a ship tile by tile on a ship's draught: her floors, deck above, masts, rowing benches, anchors, cabin walls and helm, with her size, cost and speed worked out as you draw. Share designs as codes, copy the lines of a ship you admire, then build her on a slipway on the shore with your crew, piece by piece, and launch her down the ways ready to sail.",
+      "summary": "Draw a ship tile by tile on a ship's draught: her floors, deck above, masts, rowing benches, anchors, cabin walls and helm, with her size, cost and speed worked out as you draw. Share designs as codes, copy the lines of a ship you admire, then build her on a slipway on the shore with your crew, piece by piece, and launch her down the ways ready to sail. Every designer, from cars and planes to airships, submarines, trains and spacecraft, also shows how the finished vehicle will perform: fuel, endurance, speed and range.",
       "status": "completed",
       "availability": "unverified",
       "availability_note": "Merged: ship’s draughts, ready-made designs, slipway construction and launching. The redesigned window shows in-game pictures and checks ship and submarine designs. Ships can include pumps, steam engines, cannons, torpedo tubes and steel fittings. Draw and hand-build cars, trucks, tanks and planes from a vehicle sheet, or use the automobile workshop or aircraft hangar; the hangar also builds helicopters. Draw crewed airships in the airship designer and build them at the airship yard. See Guide to Boats.",
@@ -1453,6 +1453,54 @@
           "label": "Submarine fittings in the ship designer",
           "state": "merged",
           "merge_sha": "37f0b77fd238c18a4bb74c9f00dae5cf07294731"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8357,
+          "role": "implementation",
+          "label": "Fuel, flight time, speed and range on car, truck, tank and plane sheets",
+          "state": "merged",
+          "merge_sha": "20baf57cc49be310ae316420f835dc9195b84251"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8364,
+          "role": "implementation",
+          "label": "Fuel, lift, speed and range in the airship designer",
+          "state": "merged",
+          "merge_sha": "c32d69d2d0dcfaabb3946bd426147805eb2f1b27"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8373,
+          "role": "implementation",
+          "label": "Battery, air, diesel and range figures in the submarine designer",
+          "state": "merged",
+          "merge_sha": "afc616a9204756ab313770a65c7ff45f5b7e5a19"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8382,
+          "role": "implementation",
+          "label": "Engine burn, pace and range in the ship designer",
+          "state": "merged",
+          "merge_sha": "59dc33c44f75a7638016e2086b88c74b56251608"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8391,
+          "role": "implementation",
+          "label": "Weight, pull, speed, fuel and water figures in the train designer",
+          "state": "merged",
+          "merge_sha": "312ad4e1dc164f27462e6696a028c781bfd265e3"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8399,
+          "role": "implementation",
+          "label": "Hull, full speed, passage and thruster figures in the spacecraft designer",
+          "state": "merged",
+          "merge_sha": "b8af19f992c1f592e1096df19e778d660024dabf"
         }
       ],
       "completion": {
@@ -1489,6 +1537,11 @@
           "repository": "Civ13/civ13-wiki",
           "number": 1152,
           "label": "Submarine fittings on design sheets"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1187,
+          "label": "Performance figures on vehicle sheets"
         }
       ]
     },
