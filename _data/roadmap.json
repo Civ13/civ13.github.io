@@ -4136,10 +4136,10 @@
     {
       "id": "faiths-and-clergy",
       "title": "Faiths and clergy",
-      "summary": "Faiths belong to the whole world rather than one round. One shared list of faiths follows every member from land to land. Each faith has ranks from member and novice to clergy and head, with titles of its own tradition; anyone can leave at any time, and clergy can admonish or excommunicate with appeals. Worship together for a while and the faithful come away uplifted, and the largest faith is the one with the most living members.",
-      "status": "in_progress",
+      "summary": "Faiths belong to the whole world rather than one round. One shared list of faiths follows every member from land to land. Each faith has ranks from member and novice to clergy and head, with titles of its own tradition; anyone can leave at any time, and clergy can admonish or excommunicate with appeals. Worship together for a while and the faithful come away uplifted. Faiths build houses of worship graded from shrine to cathedral, members earn personal faith points for building and keeping them, worship reaches beyond altars to menhirs, fire altars, household shrines, stupas, prayer wheels, torii gates and dedicated natural sites, and clergy bury the dead with rites so the next character keeps more of what the last one knew.",
+      "status": "completed",
       "availability": "unverified",
-      "availability_note": "Merged: faiths travel with characters, the shared faith registry, ranks, leaving and excommunication, and worship sessions. More of the clergy rebuild is under way. Not yet checked in a live game.",
+      "availability_note": "Merged: faiths travel with characters, the shared faith registry, ranks, leaving and excommunication, worship sessions, burial rites, holy sites, and houses of worship with faith points and offering boxes, with the Religion guide on the wiki. Not yet checked in a live game.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -4172,11 +4172,53 @@
           "label": "Worship sessions",
           "state": "merged",
           "merge_sha": "8765e3afdf0629efa964b3de2b50fc23f0eeba40"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8334,
+          "role": "implementation",
+          "label": "Burying the dead with rites",
+          "state": "merged",
+          "merge_sha": "078141a34ccefe0fadf4c6499e85bb9745f8e7e8"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8335,
+          "role": "implementation",
+          "label": "Holy sites beyond altars",
+          "state": "merged",
+          "merge_sha": "2f6669a612234a9c489437bc11518b43affd7898"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8336,
+          "role": "implementation",
+          "label": "Houses of worship and faith points",
+          "state": "merged",
+          "merge_sha": "e07eb9fe3e367753ee412efbb4272cb7c0004b7b"
         }
       ],
-      "completion": null,
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Val approved the clergy rebuild plan on 2026-12-01; the merged PRs listed here cover its public parts.",
+        "required_prs": [
+          "Civ13/Civ13#8297",
+          "Civ13/Civ13#8313",
+          "Civ13/Civ13#8317",
+          "Civ13/Civ13#8326",
+          "Civ13/Civ13#8334",
+          "Civ13/Civ13#8335",
+          "Civ13/Civ13#8336"
+        ]
+      },
       "availability_evidence": null,
-      "references": []
+      "references": [
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1180,
+          "label": "Religion guide"
+        }
+      ]
     },
     {
       "id": "steam-release",
