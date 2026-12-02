@@ -4,16 +4,16 @@ const {test} = require('node:test');
 const {validate, refresh, statusLabel} = require('../public/js/roadmap.js');
 const registry = require('../_data/roadmap.json');
 const copy = () => JSON.parse(JSON.stringify(registry));
-const SAVES = registry.milestones.findIndex(m => m.id === 'smoother-persistent-saves');
+const AUTHORING = registry.milestones.findIndex(m => m.id === 'persistent-world-authoring');
 const EXTRACTION = registry.milestones.findIndex(m => m.id === 'extraction-survival');
 const pr = (e, state = 'merged') => ({number: e.number, base: {repo: {full_name: e.repository}}, draft: state === 'draft', state: ['merged', 'closed'].includes(state) ? 'closed' : 'open', merged: state === 'merged', merge_commit_sha: state === 'merged' ? 'a'.repeat(40) : null});
 test('registry is valid and merged prerequisites never complete milestones or make them available', async () => {
   const next = await refresh(copy(), async e => pr(e));
-  assert.equal(next.milestones[SAVES].status, 'in_progress');
+  assert.equal(next.milestones[AUTHORING].status, 'in_progress');
   assert.equal(next.milestones[EXTRACTION].status, 'in_progress');
   assert.ok(next.milestones.every(m => m.availability === 'unverified' || /^https:\/\//.test(m.availability_evidence)));
-  assert.equal(next.milestones[SAVES].availability, 'unverified');
-  assert.equal(statusLabel(next.milestones[SAVES]), 'In progress');
+  assert.equal(next.milestones[AUTHORING].availability, 'unverified');
+  assert.equal(statusLabel(next.milestones[AUTHORING]), 'In progress');
   assert.equal(statusLabel(next.milestones[EXTRACTION]), 'In progress');
   assert.ok(next.milestones.filter(m => m.completion).every(m => m.status === 'completed'));
 });
@@ -51,9 +51,9 @@ test('planned drafts stay planned; open implementation advances without downgrad
 test('wrong repository, malformed merge, unreviewed acceptance and invented availability fail closed', async () => {
   await assert.rejects(refresh(copy(), async e => ({...pr(e), base: {repo: {full_name: 'other/repo'}}})));
   await assert.rejects(refresh(copy(), async e => ({...pr(e), merge_commit_sha: null})));
-  const data = copy(); data.milestones[SAVES].completion = {acceptance_verified: false, basis: 'Unverified', required_prs: ['Civ13/Civ13#3811']};
+  const data = copy(); data.milestones[AUTHORING].completion = {acceptance_verified: false, basis: 'Unverified', required_prs: ['Civ13/Civ13#3811']};
   assert.throws(() => validate(data));
-  const live = copy(); live.milestones[SAVES].availability = 'verified'; assert.throws(() => validate(live));
+  const live = copy(); live.milestones[AUTHORING].availability = 'verified'; assert.throws(() => validate(live));
 });
 test('neither the milestone count nor the evidence or reference counts are capped', () => {
   const data = copy();

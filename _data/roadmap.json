@@ -291,7 +291,7 @@
     {
       "id": "modular-aircraft",
       "title": "Aircraft that take off and land",
-      "summary": "Build aircraft from parts, taxi down runways and fly over the map, seeing the ground below and casting a shadow. Next: hangars and research so players can build planes, then free-form parts, helicopters and jets, and later air routes, parachutes and weapons.",
+      "summary": "Build aircraft from parts, taxi down runways and fly over the map, seeing the ground below and casting a shadow. Hangars and research let players build planes, helicopters and jets with bombs, guns and parachutes. Air routes between lands are still to come.",
       "status": "in_progress",
       "availability": "unverified",
       "availability_note": "Merged: hangars and research make planes, helicopters and jets buildable by players, with bombs, a nose gun, bailing out with a craftable parachute pack, and a 40mm anti-aircraft gun whose flak reaches planes at cruise height. Not yet checked in a live game. See Guide to Aircraft.",
@@ -385,10 +385,10 @@
     {
       "id": "byond-devtools",
       "title": "Map tools for builders",
-      "summary": "byond-devtools reads Civ13 maps, renders them as stored or as they look in game with lighting, makes safe copy-on-write edits and previews maps in VS Code. Next: a visual map editor and AI-assisted editing.",
+      "summary": "byond-devtools reads Civ13 maps, renders them as stored or as they look in game with lighting, makes safe copy-on-write edits, edits maps visually in VS Code and gives AI agents a map server for reading, rendering and editing.",
       "status": "completed",
       "availability": "unverified",
-      "availability_note": "The tool foundation is merged in the byond-devtools repository. The visual editor and AI-assisted editing are the next stage.",
+      "availability_note": "The tool foundation, the VS Code map editor and the agent map server are merged in the byond-devtools repository.",
       "evidence": [
         {
           "repository": "Civ13/byond-devtools",
@@ -397,6 +397,22 @@
           "label": "In-game map rendering",
           "state": "merged",
           "merge_sha": "6a7d3ca91b64b438acca728c2ccf08cff6e8cf65"
+        },
+        {
+          "repository": "Civ13/byond-devtools",
+          "number": 23,
+          "role": "implementation",
+          "label": "Visual map editor in VS Code",
+          "state": "merged",
+          "merge_sha": "69e37c5eb0b380038345dc7ddb726a933f92bc2b"
+        },
+        {
+          "repository": "Civ13/byond-devtools",
+          "number": 20,
+          "role": "implementation",
+          "label": "Agent API and map server",
+          "state": "merged",
+          "merge_sha": "727dc89487aa781c85dfeb965253903c0f1fac8b"
         }
       ],
       "completion": {
@@ -492,9 +508,9 @@
       "id": "modular-computers",
       "title": "Computers and data networks",
       "summary": "Build computers from swappable parts: a processor, drives, a diskette drive and a printer, each giving the machine new abilities. A 1969 minicomputer runs a command-line OS; data cable joins computers into networks with mail, chat, boards and terminals. 2013 brings desktops, laptops, routers, web sites, markets and registries, and Wi-Fi; 2026 brings smartphone apps. Modems link networks over telephone lines, region uplinks carry mail to other lands, and chains of data relay satellites link networks across a land.",
-      "status": "in_progress",
+      "status": "completed",
       "availability": "unverified",
-      "availability_note": "All eight planned phases are merged: wired networks, 2013 computers, wireless and phone apps, modems, region uplinks and satellite data relays. Waiting on a live check before it is marked complete.",
+      "availability_note": "All eight planned phases are merged: wired networks, 2013 computers, wireless and phone apps, modems, region uplinks and satellite data relays. Not yet checked in a live game.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -505,32 +521,48 @@
           "merge_sha": "5363e9a444c891a70c50c565067bb70afe396953"
         }
       ],
-      "completion": null
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Roadmap audit on 2026-12-02 at Val's request: every part this goal names is merged in the PRs listed here.",
+        "required_prs": [
+          "Civ13/Civ13#6701"
+        ]
+      }
     },
     {
       "id": "telex-and-fax",
       "title": "Telex and fax",
       "summary": "Send typed messages and copies of written pages along the telephone pole lines. A 1930s telex machine prints messages at named stations and answers back to the sender, a 1960s fax machine dials a number and prints a copy of your page at the far end, and radiotelex carries telex to other lands through long-range radio relays that players build.",
-      "status": "in_progress",
+      "status": "completed",
       "availability": "unverified",
       "availability_note": "Telex, fax and radiotelex are merged.",
-      "evidence": [],
-      "references": [
+      "evidence": [
         {
           "repository": "Civ13/Civ13",
           "number": 7725,
-          "label": "Telex machines on the pole line"
+          "role": "implementation",
+          "label": "Telex machines on the pole line",
+          "state": "merged",
+          "merge_sha": "45e3fa7028e3a428c7340aabecaaed5152b62090"
         },
         {
           "repository": "Civ13/Civ13",
           "number": 7729,
-          "label": "Fax machines on the pole line"
+          "role": "implementation",
+          "label": "Fax machines on the pole line",
+          "state": "merged",
+          "merge_sha": "3b2615b7251ce3690fcb55bae03a32bdf5084d61"
         },
         {
           "repository": "Civ13/Civ13",
           "number": 7734,
-          "label": "Radiotelex through long-range radio relays"
-        },
+          "role": "implementation",
+          "label": "Radiotelex through long-range radio relays",
+          "state": "merged",
+          "merge_sha": "135b6bf6fd67b5de5ad4ced8fec3dbb6902c0927"
+        }
+      ],
+      "references": [
         {
           "repository": "Civ13/civ13-wiki",
           "number": 1053,
@@ -542,7 +574,15 @@
           "label": "Radiotelex in the Guide to Communications"
         }
       ],
-      "completion": null
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Roadmap audit on 2026-12-02 at Val's request: every part this goal names is merged in the PRs listed here.",
+        "required_prs": [
+          "Civ13/Civ13#7725",
+          "Civ13/Civ13#7729",
+          "Civ13/Civ13#7734"
+        ]
+      }
     },
     {
       "id": "raiders-and-traders",
@@ -648,9 +688,9 @@
       "id": "smoother-persistent-saves",
       "title": "Smoother saves for persistent worlds",
       "summary": "Save the world quickly while it keeps running, recover safely after an interrupted save and check the result outside the game so validation never stalls play.",
-      "status": "in_progress",
+      "status": "completed",
       "availability": "unverified",
-      "availability_note": "The stream saver, interrupted-save recovery and faster large saves are merged; a full save now takes minutes instead of about twenty. Moving validation into an outside process is the next step.",
+      "availability_note": "The stream saver, interrupted-save recovery and faster large saves are merged; a full save now takes minutes instead of about twenty. An outside validator checks saves so a start after a crash skips the full check.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -659,9 +699,24 @@
           "label": "Stream saver",
           "state": "merged",
           "merge_sha": "a88c3ffadc359fc2d0e873c61aeaaea4819cd72a"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 4101,
+          "role": "implementation",
+          "label": "Outside save validator",
+          "state": "merged",
+          "merge_sha": "d7b03bbf0eeb322ab70828a1cb587f8196881b1d"
         }
       ],
-      "completion": null
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Roadmap audit on 2026-12-02 at Val's request: every part this goal names is merged in the PRs listed here.",
+        "required_prs": [
+          "Civ13/Civ13#3811",
+          "Civ13/Civ13#4101"
+        ]
+      }
     },
     {
       "id": "extraction-survival",
@@ -806,7 +861,7 @@
       "summary": "Keep zones and spawn points stable through saves and export a saved world back into Civ13 map source for mappers.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Zone persistence and whole-world map export are merged. A visual editor built on byond-devtools and a mapper guide are planned.",
+      "availability_note": "Zone persistence and whole-world map export are merged, and byond-devtools now edits maps visually in VS Code. A mapper guide on the wiki is still to come.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -815,6 +870,14 @@
           "label": "Export the whole world as a map",
           "state": "merged",
           "merge_sha": "481fb250930b292478a4684dddcb43f3d0990d0b"
+        },
+        {
+          "repository": "Civ13/byond-devtools",
+          "number": 23,
+          "role": "implementation",
+          "label": "Visual map editor in VS Code",
+          "state": "merged",
+          "merge_sha": "69e37c5eb0b380038345dc7ddb726a933f92bc2b"
         }
       ],
       "completion": null
@@ -823,9 +886,9 @@
       "id": "smooth-movement-expansion",
       "title": "Smooth movement",
       "summary": "Smooth walking, diagonal moves, prone crawling, vendor NPCs and pulling crates and stacks, without changing movement speed or costs.",
-      "status": "in_progress",
+      "status": "completed",
       "availability": "unverified",
-      "availability_note": "Player, crawl, vendor and pulling movement are merged and on by default. Smooth wildlife movement remains disabled until its timing is fixed.",
+      "availability_note": "Player, crawl, vendor and pulling movement are merged and on by default, and wild animals move freely while a player is near them.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -834,17 +897,32 @@
           "label": "Smooth pulling",
           "state": "merged",
           "merge_sha": "dac59262181a02a3c66702e5ad5bc584ce59bac6"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 4204,
+          "role": "implementation",
+          "label": "Animals move freely near players",
+          "state": "merged",
+          "merge_sha": "2143aad52426734d8773fec5eeb1a1412d8a8eaf"
         }
       ],
-      "completion": null
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Roadmap audit on 2026-12-02 at Val's request: every part this goal names is merged in the PRs listed here.",
+        "required_prs": [
+          "Civ13/Civ13#3367",
+          "Civ13/Civ13#4204"
+        ]
+      }
     },
     {
       "id": "authoritative-line-of-sight",
       "title": "Authoritative line of sight",
       "summary": "Walls, doors and openings block what each player can see, applied to hover, examine, targeting and agent observations while the HUD stays visible.",
-      "status": "in_progress",
+      "status": "completed",
       "availability": "unverified",
-      "availability_note": "Geometric line of sight, wall faces and opacity refresh are merged. Gameplay adapters, hidden-information protection and cost measurements remain.",
+      "availability_note": "Geometric line of sight is on by default: walls, doors and openings decide what hover, examine and clicks can reach, with wall faces, opacity refresh and height-aware sight. Its cost was measured on one client.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -853,17 +931,50 @@
           "label": "Wall faces and opacity refresh",
           "state": "merged",
           "merge_sha": "1485a082ef1b0d4fcc6e8deb9f46d471458674d2"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 3340,
+          "role": "implementation",
+          "label": "Line-of-sight read context for hover, click and examine",
+          "state": "merged",
+          "merge_sha": "bc7209b23d4ee39651a736a7a9ddb1d1081166ac"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 3424,
+          "role": "implementation",
+          "label": "Line of sight on by default",
+          "state": "merged",
+          "merge_sha": "5c11e6eef58b5d6828f988161baebbab9eee54cb"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 3635,
+          "role": "implementation",
+          "label": "Clicks on hidden objects act on their tile",
+          "state": "merged",
+          "merge_sha": "67adb1412db74c9437f9bef24e8e5ec5a823ce57"
         }
       ],
-      "completion": null
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Roadmap audit on 2026-12-02 at Val's request: every part this goal names is merged in the PRs listed here.",
+        "required_prs": [
+          "Civ13/Civ13#3579",
+          "Civ13/Civ13#3340",
+          "Civ13/Civ13#3424",
+          "Civ13/Civ13#3635"
+        ]
+      }
     },
     {
       "id": "oversized-sprite-lighting",
       "title": "Lighting for oversized sprites",
       "summary": "Light large trees, shadows and other artwork that extends beyond its tile, without changing ordinary light propagation.",
-      "status": "in_progress",
+      "status": "completed",
       "availability": "unverified",
-      "availability_note": "A disabled composition prototype is merged. Rendering issues and a connected-client check remain.",
+      "availability_note": "The lighting composition and whole-tree lighting for large trees are merged and on by default.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -872,9 +983,33 @@
           "label": "Lighting composition prototype",
           "state": "merged",
           "merge_sha": "3d35f802e580ac4f4d012a4ffc448bd485b62b53"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 3394,
+          "role": "implementation",
+          "label": "Whole-tree lighting presentation",
+          "state": "merged",
+          "merge_sha": "e91bacf6b6e9cd8673ffd455106d7a9a3ab634df"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 3424,
+          "role": "implementation",
+          "label": "Whole-tree lighting on by default",
+          "state": "merged",
+          "merge_sha": "5c11e6eef58b5d6828f988161baebbab9eee54cb"
         }
       ],
-      "completion": null
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Roadmap audit on 2026-12-02 at Val's request: every part this goal names is merged in the PRs listed here.",
+        "required_prs": [
+          "Civ13/Civ13#3225",
+          "Civ13/Civ13#3394",
+          "Civ13/Civ13#3424"
+        ]
+      }
     },
     {
       "id": "authored-room-escape-mode",
@@ -882,7 +1017,7 @@
       "summary": "A finite escape round through authored rooms, set in 1990, with a threat to avoid, steady lamps and indoor sound.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Room layouts, map export, the escape round and the threat, light and sound pass are merged. Playtesting with real players remains.",
+      "availability_note": "Room layouts, map export, the escape round and the threat, light and sound pass are merged. The map is not in the vote rotation yet; playtesting with real players comes first.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -918,7 +1053,7 @@
       "id": "diet-preferences-and-food-discovery",
       "title": "Diet, preferences and food discovery",
       "summary": "Balanced meals build nutrient reserves and energy, characters learn hidden tastes, and varied recipes pay off. Food is counted in calories: a body stores days of energy, hard work burns it and sleep does not, a full stomach is separate from the body's store, and going short leaves a character malnourished.",
-      "status": "in_progress",
+      "status": "completed",
       "availability": "unverified",
       "availability_note": "Balanced diet and hidden tastes are merged, and so is the calorie rework: a calorie store, a stomach that can be stuffed, malnourishment, digestion and waste that follow what you eat, and a Body Status window. Grow lights and greenhouse climate controllers let ordinary crops grow in caves and out of season, every plantable seed has a renewable wild source, and the mild stamina penalty for a long narrow diet is on for the Nomads maps, where every nutrient group can be grown or hunted in every season. Not yet checked in a live game.",
       "evidence": [
@@ -939,7 +1074,14 @@
           "merge_sha": "160d237cd6d6b2db6d63ac9e52c1ba1cf9e7ba84"
         }
       ],
-      "completion": null,
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Roadmap audit on 2026-12-02 at Val's request: every part this goal names is merged in the PRs listed here.",
+        "required_prs": [
+          "Civ13/Civ13#3597",
+          "Civ13/Civ13#8309"
+        ]
+      },
       "references": [
         {
           "repository": "Civ13/Civ13",
@@ -1220,52 +1362,117 @@
       "id": "ship-designer",
       "title": "Design and build your own ships",
       "summary": "Draw a ship tile by tile on a ship's draught: her floors, deck above, masts, rowing benches, anchors, cabin walls and helm, with her size, cost and speed worked out as you draw. Share designs as codes, copy the lines of a ship you admire, then build her on a slipway on the shore with your crew, piece by piece, and launch her down the ways ready to sail.",
-      "status": "in_progress",
+      "status": "completed",
       "availability": "unverified",
       "availability_note": "Merged: ship’s draughts, ready-made designs, slipway construction and launching. The redesigned window shows in-game pictures and checks ship and submarine designs. Ships can include pumps, steam engines, cannons, torpedo tubes and steel fittings. Draw and hand-build cars, trucks, tanks and planes from a vehicle sheet, or use the automobile workshop or aircraft hangar; the hangar also builds helicopters. Draw crewed airships in the airship designer and build them at the airship yard. See Guide to Boats.",
-      "evidence": [],
-      "completion": null,
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6358,
+          "role": "implementation",
+          "label": "Add ship's draughts: ships drawn on paper (designer part 1)",
+          "state": "merged",
+          "merge_sha": "2b59b0d95f9eac251031699daa9526397ecd7bb5"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6376,
+          "role": "implementation",
+          "label": "Add the ship designer window (designer part 2)",
+          "state": "merged",
+          "merge_sha": "28357b48272daa4138d26dfd86de96a74ddf7bab"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6390,
+          "role": "implementation",
+          "label": "Build a ship's draught on the slipway (designer part 3)",
+          "state": "merged",
+          "merge_sha": "7f87641cb73789be952937b0588650b592fc362b"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6398,
+          "role": "implementation",
+          "label": "Launch a ship built from a draught (designer part 4)",
+          "state": "merged",
+          "merge_sha": "24a7111beb6d6668cdaf7a731a5e4070432e829f"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6418,
+          "role": "implementation",
+          "label": "Show real sprites in the ship designer window (designer part 5)",
+          "state": "merged",
+          "merge_sha": "0e98d7900c8e63cedbe33dbc6134ffb25fb560c9"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6430,
+          "role": "implementation",
+          "label": "Redesign the ship designer window",
+          "state": "merged",
+          "merge_sha": "3256137677a4a2e8231756f9298daa1edf0cd329"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6465,
+          "role": "implementation",
+          "label": "Validate designs in every vehicle editor and describe every part",
+          "state": "merged",
+          "merge_sha": "da780e240ef39d61f1d1e55403dba646ea1c1895"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6524,
+          "role": "implementation",
+          "label": "Add a vehicle sheet and designer for cars, trucks, tanks and planes",
+          "state": "merged",
+          "merge_sha": "9b065420093d79a21e272e6cc6e385a440a68cc0"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6572,
+          "role": "implementation",
+          "label": "Build vehicle sheets and the helicopter in workshops",
+          "state": "merged",
+          "merge_sha": "558b6f0aa683be9240837f2e4a3d337abf18fb92"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6626,
+          "role": "implementation",
+          "label": "Airship sheets, designer and airship yard",
+          "state": "merged",
+          "merge_sha": "fc3e2635e8d60fcffd4c98a633d9e1f4c8015573"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8160,
+          "role": "implementation",
+          "label": "Submarine fittings in the ship designer",
+          "state": "merged",
+          "merge_sha": "37f0b77fd238c18a4bb74c9f00dae5cf07294731"
+        }
+      ],
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Roadmap audit on 2026-12-02 at Val's request: every part this goal names is merged in the PRs listed here.",
+        "required_prs": [
+          "Civ13/Civ13#6358",
+          "Civ13/Civ13#6376",
+          "Civ13/Civ13#6390",
+          "Civ13/Civ13#6398",
+          "Civ13/Civ13#6418",
+          "Civ13/Civ13#6430",
+          "Civ13/Civ13#6465",
+          "Civ13/Civ13#6524",
+          "Civ13/Civ13#6572",
+          "Civ13/Civ13#6626",
+          "Civ13/Civ13#8160"
+        ]
+      },
       "references": [
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6358
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6376
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6390
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6398
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6418
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6430
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6465
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6524
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6572
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6626
-        },
         {
           "repository": "Civ13/civ13-wiki",
           "number": 908
@@ -1279,11 +1486,6 @@
           "number": 952
         },
         {
-          "repository": "Civ13/Civ13",
-          "number": 8160,
-          "label": "Submarine fittings in the ship designer"
-        },
-        {
           "repository": "Civ13/civ13-wiki",
           "number": 1152,
           "label": "Submarine fittings on design sheets"
@@ -1294,9 +1496,9 @@
       "id": "ocean-voyages-and-submarines",
       "title": "Ocean voyages, offshore rigs and submarines",
       "summary": "Sail between ocean maps, build and maintain offshore oil rigs, and build submarines and underwater bases with pressure, air, flooding and power.",
-      "status": "in_progress",
+      "status": "completed",
       "availability": "unverified",
-      "availability_note": "Merged: offshore oil from survey to export, and underwater bases on Gaia: plan a base on a design sheet, found it from a seabed works office, keep it dry with watertight hatches, moon pools, airlocks and bilge pumps, and bring shore power down by subsea cable. Large ships have watertight compartments, and slipway steel hulls can dive as submarines. Surface ships hunt submarines with hydrophones and depth charges. Divers meet seabed predators, from hunter shark packs to rare deep rays that ram lit boats. A two-seat personal submersible dives in open water and docks in a moon pool or in a large submarine's bay. A ship's cable drum lays subsea cable, and interconnector stations trade power and carry mail between lands. See Guide to Underwater Bases and Guide to Boats.",
+      "availability_note": "Merged: voyages between lands on the world chart, plotted from sea charts, with rations, storms and sightings; offshore oil from survey to export; underwater bases on Gaia with watertight hatches, moon pools, airlocks, bilge pumps and shore power by subsea cable; watertight compartments, and slipway steel hulls that dive as submarines and are hunted with hydrophones and depth charges. Divers meet seabed predators, a two-seat personal submersible docks in a moon pool or a large submarine's bay, a cable drum lays subsea cable, and interconnector stations trade power and carry mail between lands. See Guide to Underwater Bases and Guide to Boats.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -1305,9 +1507,168 @@
           "label": "Offshore oil from survey to export",
           "state": "merged",
           "merge_sha": "d821f50e4cf690c78144080d6930a7242e34e445"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6737,
+          "role": "implementation",
+          "label": "Watertight compartments for ships",
+          "state": "merged",
+          "merge_sha": "41774165f6054440517ed2ccaf77ac2ecffd667e"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7931,
+          "role": "implementation",
+          "label": "Water and flooding in base modules",
+          "state": "merged",
+          "merge_sha": "f2ab95b6e26cbbfb4f7cd077e52466211c422cef"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7940,
+          "role": "implementation",
+          "label": "Underwater base plans and designer",
+          "state": "merged",
+          "merge_sha": "060f637a27ec89ff9f0efceb3b13e513e5d9b90f"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7941,
+          "role": "implementation",
+          "label": "Seabed works office and marker buoy",
+          "state": "merged",
+          "merge_sha": "501f46731a7f09865591d4e3a0862bb95c4b214d"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7948,
+          "role": "implementation",
+          "label": "Subsea cable and landing stations",
+          "state": "merged",
+          "merge_sha": "759d0709da094116244ec7f90fdaa1caa4ece442"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7952,
+          "role": "implementation",
+          "label": "Diving built steel hulls",
+          "state": "merged",
+          "merge_sha": "898cf58c2c904055bb63087660effbd1897e1b5b"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8134,
+          "role": "implementation",
+          "label": "Seabed predators",
+          "state": "merged",
+          "merge_sha": "4b13fcb05be579c9e0884a094a39bfdbb35ef51f"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8144,
+          "role": "implementation",
+          "label": "Personal submersible and moon pool docking",
+          "state": "merged",
+          "merge_sha": "35bf8da817a802b4fc9a3acad0d8c122cf15d2f7"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7955,
+          "role": "implementation",
+          "label": "Deep hull plating",
+          "state": "merged",
+          "merge_sha": "1795558e9b9427408ec57a3e5ce4f3caf84342d7"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7957,
+          "role": "implementation",
+          "label": "Submarines dock to seabed bases",
+          "state": "merged",
+          "merge_sha": "20c4c037d18ab2a5fd3db3c20331eb4807a2d668"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8131,
+          "role": "implementation",
+          "label": "Interconnector stations trade power between lands",
+          "state": "merged",
+          "merge_sha": "f45bc648872c977091c1b784ed9599bff57692d6"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8140,
+          "role": "implementation",
+          "label": "Mail between lands over interconnectors",
+          "state": "merged",
+          "merge_sha": "cd7d68dfcc1ad14296c7ca2f95027c76158237b7"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8148,
+          "role": "implementation",
+          "label": "Cable drum lays subsea cable from a ship",
+          "state": "merged",
+          "merge_sha": "1e2b4b617679c16103dd80925ee9ef2ab0289d24"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8155,
+          "role": "implementation",
+          "label": "Submersible bay on large submarines",
+          "state": "merged",
+          "merge_sha": "bf01da60469f168640594a74034d2cf85840b8fc"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 5223,
+          "role": "implementation",
+          "label": "Voyages on the world chart",
+          "state": "merged",
+          "merge_sha": "42ec252bd00b2e247a2d32c8fd4e7bd513a5a97e"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 5263,
+          "role": "implementation",
+          "label": "Voyage rations, storms and sightings",
+          "state": "merged",
+          "merge_sha": "73e55de5b01e2d3edf5627ad8e149c18786392e7"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7836,
+          "role": "implementation",
+          "label": "Voyages plotted from sea charts",
+          "state": "merged",
+          "merge_sha": "dd79ae7cfae7f265db6db462d06f1f08e78132bc"
         }
       ],
-      "completion": null,
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Roadmap audit on 2026-12-02 at Val's request: every part this goal names is merged in the PRs listed here.",
+        "required_prs": [
+          "Civ13/Civ13#7693",
+          "Civ13/Civ13#6737",
+          "Civ13/Civ13#7931",
+          "Civ13/Civ13#7940",
+          "Civ13/Civ13#7941",
+          "Civ13/Civ13#7948",
+          "Civ13/Civ13#7952",
+          "Civ13/Civ13#8134",
+          "Civ13/Civ13#8144",
+          "Civ13/Civ13#7955",
+          "Civ13/Civ13#7957",
+          "Civ13/Civ13#8131",
+          "Civ13/Civ13#8140",
+          "Civ13/Civ13#8148",
+          "Civ13/Civ13#8155",
+          "Civ13/Civ13#5223",
+          "Civ13/Civ13#5263",
+          "Civ13/Civ13#7836"
+        ]
+      },
       "references": [
         {
           "repository": "Civ13/Civ13",
@@ -1315,34 +1676,9 @@
           "label": "Groundwork: shared submarine air ledger"
         },
         {
-          "repository": "Civ13/Civ13",
-          "number": 6737,
-          "label": "Watertight compartments for ships"
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 7931,
-          "label": "Water and flooding in base modules"
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 7940,
-          "label": "Underwater base plans and designer"
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 7941,
-          "label": "Seabed works office and marker buoy"
-        },
-        {
           "repository": "Civ13/civ13-wiki",
           "number": 1096,
           "label": "Guide to Underwater Bases"
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 7948,
-          "label": "Subsea cable and landing stations"
         },
         {
           "repository": "Civ13/civ13-wiki",
@@ -1350,59 +1686,14 @@
           "label": "Guide: power from the shore"
         },
         {
-          "repository": "Civ13/Civ13",
-          "number": 7952,
-          "label": "Diving built steel hulls"
-        },
-        {
           "repository": "Civ13/civ13-wiki",
           "number": 1099,
           "label": "Guide: diving a hull you built"
         },
         {
-          "repository": "Civ13/Civ13",
-          "number": 8134,
-          "label": "Seabed predators"
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 8144,
-          "label": "Personal submersible and moon pool docking"
-        },
-        {
           "repository": "Civ13/civ13-wiki",
           "number": 1143,
           "label": "Guide: sea predators and the personal submersible"
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 7955,
-          "label": "Deep hull plating"
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 7957,
-          "label": "Submarines dock to seabed bases"
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 8131,
-          "label": "Interconnector stations trade power between lands"
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 8140,
-          "label": "Mail between lands over interconnectors"
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 8148,
-          "label": "Cable drum lays subsea cable from a ship"
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 8155,
-          "label": "Submersible bay on large submarines"
         },
         {
           "repository": "Civ13/civ13-wiki",
@@ -1602,137 +1893,267 @@
       "id": "tamahagane-steel",
       "title": "Tamahagane: steel from iron sand",
       "summary": "Make steel the Japanese way. Iron sand is panned from riverbeds, sifted from beaches or washed out of hillside soil in a washing channel, then fired with charcoal in a single-use clay tatara furnace while bellows blow into it. Breaking the furnace open gives a kera bloom and some pig iron; on an anvil the kera sorts into tamahagane and wrought iron, and tamahagane folds into steel. Japanese Swordsmithing adds the tachi and clay hardening, which gives katana and other Japanese blades a hamon and higher quality.",
-      "status": "in_progress",
+      "status": "completed",
       "availability": "unverified",
       "availability_note": "Iron sand, the tatara, the washing channel, sand washing, the tachi and clay hardening are merged. Not yet checked in a live game.",
-      "evidence": [],
-      "completion": null,
-      "references": [
+      "evidence": [
         {
           "repository": "Civ13/Civ13",
-          "number": 5730
+          "number": 5730,
+          "role": "implementation",
+          "label": "Add iron sand: river panning, beach sifting and bloomery smelting",
+          "state": "merged",
+          "merge_sha": "2e557201bc574eca0e37fc547034b92e53acb3a9"
         },
         {
           "repository": "Civ13/Civ13",
-          "number": 5746
+          "number": 5746,
+          "role": "implementation",
+          "label": "Add the tatara: iron-sand smelting into kera, tamahagane and steel",
+          "state": "merged",
+          "merge_sha": "a80c8852432ff14d96e1d570421c7c79163cfe04"
         },
         {
           "repository": "Civ13/Civ13",
-          "number": 5751
+          "number": 5751,
+          "role": "implementation",
+          "label": "Add the washing channel and sand washing for iron sand",
+          "state": "merged",
+          "merge_sha": "d27656b68395a2b0bb4424b9e7943982762e0f7f"
         },
         {
           "repository": "Civ13/Civ13",
-          "number": 5766
+          "number": 5766,
+          "role": "implementation",
+          "label": "Add Japanese Swordsmithing: clay-hardened blades and the tachi",
+          "state": "merged",
+          "merge_sha": "14e15eb38c1784e110effac67e30833c9cdcb861"
         }
-      ]
+      ],
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Roadmap audit on 2026-12-02 at Val's request: every part this goal names is merged in the PRs listed here.",
+        "required_prs": [
+          "Civ13/Civ13#5730",
+          "Civ13/Civ13#5746",
+          "Civ13/Civ13#5751",
+          "Civ13/Civ13#5766"
+        ]
+      },
+      "references": []
     },
     {
       "id": "door-designs",
       "title": "Doors, locks, bars and trapdoors",
       "summary": "Finish any door by fitting parts to it instead of picking from a long recipe list. Closers and spring hinges shut doors behind you and wedges hold them open; locks come in key families from wooden pins to machined tumblers, plus seals, hidden catches and combination locks, and the same locks fit chests and closets. Bars, bolts and bracing hold a door from your side. Fire doors keep fire and spreading smoke inside their compartment, windows and shutters open and lock, and trapdoors and hatches close the way between levels. Routes and agent characters only pass doors that would open for them.",
-      "status": "in_progress",
+      "status": "completed",
       "availability": "unverified",
       "availability_note": "Door fittings, locks, bars, fire doors, smoke, opening windows, door features, trapdoors and agent routing are merged. Not yet checked in a live game.",
-      "evidence": [],
-      "completion": null,
-      "references": [
+      "evidence": [
         {
           "repository": "Civ13/Civ13",
-          "number": 5719
+          "number": 5719,
+          "role": "implementation",
+          "label": "Add door closers, spring hinges, wedges and door take-down",
+          "state": "merged",
+          "merge_sha": "6610dc0fd5ba35152ab82284f4d204812a2d8c2d"
         },
         {
           "repository": "Civ13/Civ13",
-          "number": 5726
+          "number": 5726,
+          "role": "implementation",
+          "label": "Fit locks to doors, chests and storage",
+          "state": "merged",
+          "merge_sha": "6ce51f5dff01e233f13bb957aea552cae81bc9c0"
         },
         {
           "repository": "Civ13/Civ13",
-          "number": 5736
+          "number": 5736,
+          "role": "implementation",
+          "label": "Add door bars, slide bolts and bracing; lock defeat methods with refusals",
+          "state": "merged",
+          "merge_sha": "8523eda5b7eb392ca83665d7eb34fa4c00a228d9"
         },
         {
           "repository": "Civ13/Civ13",
-          "number": 5765
+          "number": 5765,
+          "role": "implementation",
+          "label": "Fire doors, fusible links, panic bars and doors that burn by material",
+          "state": "merged",
+          "merge_sha": "28d9a272bccab1126e554442e7fa06ec416d9343"
         },
         {
           "repository": "Civ13/Civ13",
-          "number": 5780
+          "number": 5780,
+          "role": "implementation",
+          "label": "Opening windows and shutters that take door locks and bars",
+          "state": "merged",
+          "merge_sha": "44fb703060434081f91af7ff6d2708f8557f1286"
         },
         {
           "repository": "Civ13/Civ13",
-          "number": 5783
+          "number": 5783,
+          "role": "implementation",
+          "label": "Peep-holes, judas hatches, mail slots and lockable pet doors",
+          "state": "merged",
+          "merge_sha": "6db4e1bc7bf7a3a05b48f78f31a3a3b361a6abde"
         },
         {
           "repository": "Civ13/Civ13",
-          "number": 5789
+          "number": 5789,
+          "role": "implementation",
+          "label": "Spreading fire smoke and fire compartments",
+          "state": "merged",
+          "merge_sha": "5b4f9f93aa2233036b3279404e8f9ea39daece9c"
         },
         {
           "repository": "Civ13/Civ13",
-          "number": 5796
+          "number": 5796,
+          "role": "implementation",
+          "label": "Lockable trapdoors and hatches between levels",
+          "state": "merged",
+          "merge_sha": "ed9cdf9dd6f1f478da9b6322c47c844a9b4b9eda"
         },
         {
           "repository": "Civ13/Civ13",
-          "number": 5806
+          "number": 5806,
+          "role": "implementation",
+          "label": "Agents and route planning understand locks, bars and held doors",
+          "state": "merged",
+          "merge_sha": "aba2d149977317319edc9c226a8a26702d9918c1"
         }
-      ]
+      ],
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Roadmap audit on 2026-12-02 at Val's request: every part this goal names is merged in the PRs listed here.",
+        "required_prs": [
+          "Civ13/Civ13#5719",
+          "Civ13/Civ13#5726",
+          "Civ13/Civ13#5736",
+          "Civ13/Civ13#5765",
+          "Civ13/Civ13#5780",
+          "Civ13/Civ13#5783",
+          "Civ13/Civ13#5789",
+          "Civ13/Civ13#5796",
+          "Civ13/Civ13#5806"
+        ]
+      },
+      "references": []
     },
     {
       "id": "bee-farming",
       "title": "Bees, honey and beeswax",
       "summary": "Keep bees the way people did through history. Rob wild nests in hollow trees with smoke from a smouldering bundle or a torch, then squeeze the comb for honey and melt the wax into beeswax for candles. Later, keep colonies in log hives, clay hives and straw skeps that you stock by catching spring swarms. A colony needs enough honey left to last the winter, and hives raise the harvest of crops that need insects. In the Industrial era, frame hives come with a honey extractor and a beekeeper's veil and suit, and beeswax goes into sealing wax while honey ferments slowly into mead. Characters can be allergic to stings, or hardened against them.",
-      "status": "in_progress",
+      "status": "completed",
       "availability": "unverified",
       "availability_note": "Wild nests, honey hunting, stings, beeswax candles and the sting and allergy traits are merged, and so are log hives, clay hives, skeps and swarms, and bees now pollinate fruit, beans, cotton and flax. Frame hives with the honey extractor, bellows smoker and nucleus box are merged, and so are the veil and suit, sealing wax for seals and slow-fermenting mead. The honeycomb sprite is redrawn and the whole craft has its own Guide to Beekeeping. Not yet checked in a live game.",
-      "evidence": [],
-      "completion": null,
-      "references": [
+      "evidence": [
         {
           "repository": "Civ13/Civ13",
-          "number": 5805
+          "number": 5805,
+          "role": "implementation",
+          "label": "Add wild bees, honey hunting, beeswax candles and allergy traits (bee farming 1)",
+          "state": "merged",
+          "merge_sha": "aef497fa916a1a84e92917ffd9181da7b4d48995"
         },
         {
           "repository": "Civ13/Civ13",
-          "number": 5812
+          "number": 5812,
+          "role": "implementation",
+          "label": "Add log hives, clay hives and skeps with swarms and overwintering (bee farming 2)",
+          "state": "merged",
+          "merge_sha": "286c416ca1cfea73a30a042cbaa12388c6cf4fdb"
         },
         {
           "repository": "Civ13/Civ13",
-          "number": 5816
+          "number": 5816,
+          "role": "implementation",
+          "label": "Bees pollinate fruit, beans, cotton and flax at harvest (bee farming 3)",
+          "state": "merged",
+          "merge_sha": "6138589b95179828d00b5131d6926d1372e64989"
         },
         {
           "repository": "Civ13/Civ13",
-          "number": 5819
+          "number": 5819,
+          "role": "implementation",
+          "label": "Frame hives with extractor, bellows smoker, hive tool and nucleus box (bee farming 4)",
+          "state": "merged",
+          "merge_sha": "c720666bff8e3609ec010c6b6ee2f81e8b6450a6"
         },
         {
           "repository": "Civ13/Civ13",
-          "number": 5821
+          "number": 5821,
+          "role": "implementation",
+          "label": "Bee veil, beekeeper suit, sealing wax for seals and slow-fermenting mead (bee farming 4b+5)",
+          "state": "merged",
+          "merge_sha": "ce12da01c76392b513a7f4f59588765927c07d58"
         },
         {
           "repository": "Civ13/Civ13",
-          "number": 5822
+          "number": 5822,
+          "role": "implementation",
+          "label": "Bee farming 6: honeycomb sprite and Beekeeping guide in Help",
+          "state": "merged",
+          "merge_sha": "216bc1247db4329952027484588aecfd2ba482b9"
         }
-      ]
+      ],
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Roadmap audit on 2026-12-02 at Val's request: every part this goal names is merged in the PRs listed here.",
+        "required_prs": [
+          "Civ13/Civ13#5805",
+          "Civ13/Civ13#5812",
+          "Civ13/Civ13#5816",
+          "Civ13/Civ13#5819",
+          "Civ13/Civ13#5821",
+          "Civ13/Civ13#5822"
+        ]
+      },
+      "references": []
     },
     {
       "id": "castle-defences",
       "title": "Castle defences and gateway traps",
       "summary": "Make castles worth building and hard to take. Cut arrow slits and gun loops through walls to shoot out from cover, build battlements that shield one side, and heat water, oil, pitch, sand or molten lead to pour through murder holes, machicolations and timber hoardings onto attackers below, or drop stones on them. A tar kiln makes pitch. Gateways get drop trapdoors over staked pits worked from a lever, portcullises that crush whoever they land on, caltrops that lame horses, and ladder forks to push siege ladders off the wall.",
-      "status": "in_progress",
+      "status": "completed",
       "availability": "unverified",
       "availability_note": "Arrow slits, gun loops and battlements, pouring and dropping with the murder hole, machicolations, hoardings and the tar kiln, and the gateway traps are merged, with a Defending a Castle wiki guide. Not yet checked in a live game.",
-      "evidence": [],
-      "completion": null,
-      "references": [
+      "evidence": [
         {
           "repository": "Civ13/Civ13",
-          "number": 5775
+          "number": 5775,
+          "role": "implementation",
+          "label": "Add arrow slits, gun loops and one-sided battlements",
+          "state": "merged",
+          "merge_sha": "9658c0768120829e7df04f07fb19ed9489a87b2f"
         },
         {
           "repository": "Civ13/Civ13",
-          "number": 5787
+          "number": 5787,
+          "role": "implementation",
+          "label": "Pour and drop from above: heated liquids, machicolations, hoardings, tar kiln",
+          "state": "merged",
+          "merge_sha": "6681177bfddc6c8925d1b9d9ba43aafdf3c36dce"
         },
         {
           "repository": "Civ13/Civ13",
-          "number": 5802
+          "number": 5802,
+          "role": "implementation",
+          "label": "Castle gateway traps: drop trapdoor and lever, crushing portcullis, caltrops, ladder fork",
+          "state": "merged",
+          "merge_sha": "c4c14dca887051f4af48a5605e79afbba1169d49"
         }
-      ]
+      ],
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Roadmap audit on 2026-12-02 at Val's request: every part this goal names is merged in the PRs listed here.",
+        "required_prs": [
+          "Civ13/Civ13#5775",
+          "Civ13/Civ13#5787",
+          "Civ13/Civ13#5802"
+        ]
+      },
+      "references": []
     },
     {
       "id": "multi-storey-buildings",
@@ -1834,32 +2255,63 @@
       "id": "knowledge-spread",
       "title": "Knowledge that spreads",
       "summary": "Old knowledge no longer stays locked up with whoever found it first. Every subject is guarded, spreading or common knowledge, by how many ages it is behind the world's age. The newest two ages stay guarded and are learned as before. Subjects two or three ages behind are spreading: their chapters take half as long to read or hear, a teacher can show you the whole subject by hand, and researching them again goes three times as fast. Subjects four or more ages behind are common knowledge that every character knows, so someone arriving in an advanced world no longer starts with nothing. Using a subject's things and living around them also teaches a little of it, slowly and never the whole subject on its own.",
-      "status": "in_progress",
+      "status": "completed",
       "availability": "unverified",
       "availability_note": "The three states and their labels in the tech tree are merged, and so are common knowledge for new and living characters, quicker reading and whole-subject teaching of spreading subjects and faster research of them at a bench, and learning a little from using and living around things. The Books and Scholars guide explains it. Not yet checked in a live game.",
-      "evidence": [],
-      "completion": null,
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 5976,
+          "role": "implementation",
+          "label": "Knowledge bands: guarded, spreading and common subjects by era (step 1 of 5)",
+          "state": "merged",
+          "merge_sha": "551f6fa8902533b1e01ed274acfd8a411611d831"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 5978,
+          "role": "implementation",
+          "label": "Common knowledge: everyone knows subjects four eras behind the world (step 2 of 5)",
+          "state": "merged",
+          "merge_sha": "7c3d0aa44837aa39f1cb3cd62dc226e9bdb84614"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 5983,
+          "role": "implementation",
+          "label": "Spreading knowledge: quicker reading and whole-subject teaching (step 3 of 5)",
+          "state": "merged",
+          "merge_sha": "8f431e413fbb4f852b555725fb1f4f2ab4d8b436"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 5986,
+          "role": "implementation",
+          "label": "Rediscovery: researching a spreading subject again costs a third (step 4 of 5)",
+          "state": "merged",
+          "merge_sha": "316433ec695f0451ef3a43594c7ce8c8fbc88778"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6369,
+          "role": "implementation",
+          "label": "Let research grow from using and living around things",
+          "state": "merged",
+          "merge_sha": "5fca276ee82b07473d612bc0bd432e8ad7e5d6e5"
+        }
+      ],
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Roadmap audit on 2026-12-02 at Val's request: every part this goal names is merged in the PRs listed here.",
+        "required_prs": [
+          "Civ13/Civ13#5976",
+          "Civ13/Civ13#5978",
+          "Civ13/Civ13#5983",
+          "Civ13/Civ13#5986",
+          "Civ13/Civ13#6369"
+        ]
+      },
       "references": [
-        {
-          "repository": "Civ13/Civ13",
-          "number": 5976
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 5978
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 5983
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 5986
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6369
-        },
         {
           "repository": "Civ13/civ13-wiki",
           "number": 865
@@ -1870,20 +2322,36 @@
       "id": "late-age-materials",
       "title": "Late ages built on scarce materials",
       "summary": "Reaching the later ages takes the materials of the wider world, not only time at a bench. Every age discovery from steam power on, and the biggest late subjects such as rocketry, missiles and orbital flight, needs a bill of materials delivered to the research bench with its book: coal and iron for steam, rubber and zinc for electricity, steel, rubber, lead, sulphur and saltpeter for the World Wars, uranium for nuclear power, and aluminium, gold, silver and gems for computing and spaceflight. Many of these come mostly from particular lands, so trading or holding land abroad is the practical way to the top, although any faction can still do every part itself.",
-      "status": "in_progress",
+      "status": "completed",
       "availability": "unverified",
       "availability_note": "Bills for every age discovery from Steam Power on and for six big late subjects are merged, and the World War II discoveries no longer accept a single part. The Books and Scholars guide explains it. Not yet checked in a live game.",
-      "evidence": [],
-      "completion": null,
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6797,
+          "role": "implementation",
+          "label": "Late capstones need a bill of scarce materials (Steam Power pilot, WWII prototypes)",
+          "state": "merged",
+          "merge_sha": "617cd1d72561f3b56675641a7063a18ddf469536"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6813,
+          "role": "implementation",
+          "label": "Era bills for every late capstone and the biggest late subjects",
+          "state": "merged",
+          "merge_sha": "bda3bdb84e5d672d01edabf156bc4e793dc5b4ee"
+        }
+      ],
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Roadmap audit on 2026-12-02 at Val's request: every part this goal names is merged in the PRs listed here.",
+        "required_prs": [
+          "Civ13/Civ13#6797",
+          "Civ13/Civ13#6813"
+        ]
+      },
       "references": [
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6797
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6813
-        },
         {
           "repository": "Civ13/civ13-wiki",
           "number": 976
@@ -1898,35 +2366,61 @@
       "id": "languages-that-grow-apart",
       "title": "Languages that grow apart",
       "summary": "Languages can change over a long time, the way Latin became French and Spanish, but only for nations cut off from everyone else. When a nation's native speakers hear nobody but each other, their speech slowly drifts away; any regular contact with other nations pulls it back. A nation that stays drifted and isolated for a week of real time becomes ready to split, and its leader names the new language. Its speakers keep the old one, speakers of the old language follow most of the new one, and it writes in the same script. A language that stays isolated again grows further from its parent, and travellers carry new languages to other lands.",
-      "status": "in_progress",
+      "status": "completed",
       "availability": "unverified",
       "availability_note": "Drift tracking for each nation's speech community is merged, and so are splits after long isolation, Name Our Language, saving and travel, and a Language families view in Check Known Languages. Not yet checked in a live game.",
-      "evidence": [],
-      "completion": null,
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6456,
+          "role": "implementation",
+          "label": "Track language drift per nation's speech community (drift part 1)",
+          "state": "merged",
+          "merge_sha": "25c5fecf06e0ef059aaed92c93af4e2dbd5935b8"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6598,
+          "role": "implementation",
+          "label": "Language drift only for nations isolated for too long",
+          "state": "merged",
+          "merge_sha": "db3bed4288ccef8bb5bd3a3c1991b77936d70cbd"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6475,
+          "role": "implementation",
+          "label": "Split drifted languages into daughter languages at an era change (drift part 2)",
+          "state": "merged",
+          "merge_sha": "9f3790f13770cff97509481a8858b2372bca9502"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6501,
+          "role": "implementation",
+          "label": "Show language families in Check Known Languages (drift part 3)",
+          "state": "merged",
+          "merge_sha": "99950b905b7fe171fec55dab4dab62fd0001bd4d"
+        }
+      ],
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Roadmap audit on 2026-12-02 at Val's request: every part this goal names is merged in the PRs listed here.",
+        "required_prs": [
+          "Civ13/Civ13#6456",
+          "Civ13/Civ13#6598",
+          "Civ13/Civ13#6475",
+          "Civ13/Civ13#6501"
+        ]
+      },
       "references": [
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6456
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6598
-        },
         {
           "repository": "Civ13/civ13-wiki",
           "number": 932
         },
         {
-          "repository": "Civ13/Civ13",
-          "number": 6475
-        },
-        {
           "repository": "Civ13/civ13-wiki",
           "number": 898
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6501
         },
         {
           "repository": "Civ13/civ13-wiki",
@@ -1938,36 +2432,72 @@
       "id": "peoples-that-grow",
       "title": "Peoples that grow from the world",
       "summary": "Peoples are living groups of this world rather than fixed real-world labels. Looks come from where you were born, never from your people, and nobody can see your people on sight. Gaia has peoples of its own. New characters are born into the people of the community they start in. A nation that stays out of touch with every other faction for a long time becomes a people of its own, peoples living together in one nation grow a people of both, and someone who lives among another people can be welcomed by its leader. Nations' leaders name new peoples, and no game rule ever depends on a character's people.",
-      "status": "in_progress",
+      "status": "completed",
       "availability": "unverified",
       "availability_note": "Looks apart from peoples, peoples as world records and Gaia's own peoples, birth into a community, splits after long isolation, blends and belonging and the Your people view in Check Known Languages are merged, and the Peoples and Languages guide explains them. Not yet checked in a live game.",
-      "evidence": [],
-      "completion": null,
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6601,
+          "role": "implementation",
+          "label": "Looks come from the birthplace, never from a character's people",
+          "state": "merged",
+          "merge_sha": "00567c3becb4984f85ed1d6feed8760a3fb67a75"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6623,
+          "role": "implementation",
+          "label": "Peoples as world records; Gaia gets peoples of its own",
+          "state": "merged",
+          "merge_sha": "9f2636a35ef1ee2857386b45c77e0802865add4c"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6632,
+          "role": "implementation",
+          "label": "New characters are born into the people of the community they start in",
+          "state": "merged",
+          "merge_sha": "2a18cd5682deb54b931c1ea4f344eb65c0a4c905"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6645,
+          "role": "implementation",
+          "label": "Peoples split only after a nation stays out of touch for a long time",
+          "state": "merged",
+          "merge_sha": "d6321d4fb96f5d92008ea6641a73d459fb18a286"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6654,
+          "role": "implementation",
+          "label": "Peoples blend in mixed nations; characters can be raised among a people",
+          "state": "merged",
+          "merge_sha": "d84ab043d6fea2dfcda0b9437ddb893ffcd9b38f"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6661,
+          "role": "implementation",
+          "label": "Check Known Languages shows your people and where it came from",
+          "state": "merged",
+          "merge_sha": "a872bacf9111df7117ed457c9e43352bc95340d4"
+        }
+      ],
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Roadmap audit on 2026-12-02 at Val's request: every part this goal names is merged in the PRs listed here.",
+        "required_prs": [
+          "Civ13/Civ13#6601",
+          "Civ13/Civ13#6623",
+          "Civ13/Civ13#6632",
+          "Civ13/Civ13#6645",
+          "Civ13/Civ13#6654",
+          "Civ13/Civ13#6661"
+        ]
+      },
       "references": [
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6601
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6623
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6632
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6645
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6654
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6661
-        },
         {
           "repository": "Civ13/civ13-wiki",
           "number": 951
@@ -1977,11 +2507,33 @@
     {
       "id": "continent-control",
       "title": "Holding land on the continents",
-      "status": "in_progress",
+      "status": "completed",
       "summary": "Factions compete to hold the continents, which are divided into provinces along coasts, rivers and mountains. Members who live and play there give their side stake, and the side that leads a province for three days holds it. Recruitment stations work only in provinces your side holds, and a bed start after death costs more. A claimed island stays yours unless you leave it empty. A held province's seat ranks from Camp to City, pays weekly upkeep and can be besieged in its daily defence window. Each continent is rich in its own ores, with rich provinces whose seams never run out. Rubber grows only in the jungles of Africa and Asia, land oil flows only on Africa's desert ground, the Americas can frack at a cost to their land, and crops grow faster on Gaia.",
       "availability": "unverified",
       "availability_note": "Provinces, stake and the Province Holdings view, station rules, the bed start cost, claimed islands, continent resources (including Earth Asia), settlement ranks, upkeep and ruins, sieges, rich provinces across lands, land oil, Gaia crops, Americas fracking and rubber trees are merged. The Civilizations and Nomads, Resource Extraction and Farming guides explain them. Station rules start three weeks after a world first counts stake. Not yet checked in a live game.",
-      "completion": null,
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Roadmap audit on 2026-12-02 at Val's request: every part this goal names is merged in the PRs listed here.",
+        "required_prs": [
+          "Civ13/Civ13#8178",
+          "Civ13/Civ13#6076",
+          "Civ13/Civ13#6079",
+          "Civ13/Civ13#6080",
+          "Civ13/Civ13#6082",
+          "Civ13/Civ13#6084",
+          "Civ13/Civ13#6089",
+          "Civ13/Civ13#6104",
+          "Civ13/Civ13#6095",
+          "Civ13/Civ13#6098",
+          "Civ13/Civ13#6102",
+          "Civ13/Civ13#6106",
+          "Civ13/Civ13#6109",
+          "Civ13/Civ13#6112",
+          "Civ13/Civ13#6115",
+          "Civ13/Civ13#6121",
+          "Civ13/Civ13#6125"
+        ]
+      },
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -1990,73 +2542,137 @@
           "label": "Nations hold at most six provinces across every land",
           "state": "merged",
           "merge_sha": "05832c43ad6195b4e0b41c9090bf7be8c0e07a1e"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6076,
+          "role": "implementation",
+          "label": "Provinces: cut each continent along its coasts, rivers and ranges",
+          "state": "merged",
+          "merge_sha": "0504a2965f6ac3d87208034c5e198c118ff7512a"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6079,
+          "role": "implementation",
+          "label": "Provinces: count each faction's stake and show Province Holdings",
+          "state": "merged",
+          "merge_sha": "d01240a4dfbc5ffe2ace0a798849dbdd7a12d2b6"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6080,
+          "role": "implementation",
+          "label": "Provinces: sides take and hold provinces; stations follow holdings",
+          "state": "merged",
+          "merge_sha": "582681354e0287cf84a96729f8d006f5ca911a01"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6082,
+          "role": "implementation",
+          "label": "Death knowledge: a bed start loses double",
+          "state": "merged",
+          "merge_sha": "9cceb849c968ea02eb27a80b666c921a899d8b68"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6084,
+          "role": "implementation",
+          "label": "Claimed islands stand without a charter and lapse when left empty",
+          "state": "merged",
+          "merge_sha": "463a994dd65d48d8626fea14084909a88fa42b6a"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6089,
+          "role": "implementation",
+          "label": "Each continent mines its own resources",
+          "state": "merged",
+          "merge_sha": "06dd193f7e5d26b3660d6ce31c0a56dc2520bb7e"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6104,
+          "role": "implementation",
+          "label": "Provinces: cut Earth Asia into 12 provinces, rich in Asia's ores",
+          "state": "merged",
+          "merge_sha": "c740f0e2ab5006a1544b5c99b02544547ecd248d"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6095,
+          "role": "implementation",
+          "label": "Province settlements rank from Camp to City",
+          "state": "merged",
+          "merge_sha": "525c98a582aaf9dff24c5de8fd7e5e9f7f29b071"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6098,
+          "role": "implementation",
+          "label": "Province settlements pay weekly upkeep; empty plots fall to ruin",
+          "state": "merged",
+          "merge_sha": "f670dea7053745bd60e5c2e59ed55116c317e192"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6102,
+          "role": "implementation",
+          "label": "Provinces: daily defence windows and sieges at the seat",
+          "state": "merged",
+          "merge_sha": "1a57616ba6811438228fc6f6ea35e77bdc891027"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6106,
+          "role": "implementation",
+          "label": "Provinces: rich provinces with a renewable seam capped by rank",
+          "state": "merged",
+          "merge_sha": "b7d73c49fd37396d00af5ab0b3831f0a3adadd42"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6109,
+          "role": "implementation",
+          "label": "Provinces and riches for Oceania, Greenland and Antarctica",
+          "state": "merged",
+          "merge_sha": "746559327cc5c407e22b83d446332966516db799"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6112,
+          "role": "implementation",
+          "label": "Land oil flows only on desert ground of the oil lands",
+          "state": "merged",
+          "merge_sha": "580ca191f5baffe5ccd1dd707d7cc26865c96674"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6115,
+          "role": "implementation",
+          "label": "Crops grow about a quarter faster on Gaia",
+          "state": "merged",
+          "merge_sha": "6677394d09c6dd2999f4a4e3047e469f9fd974db"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6121,
+          "role": "implementation",
+          "label": "Fracking only in the Americas, at the cost of the land",
+          "state": "merged",
+          "merge_sha": "f6f557cc047e15b8a308e6a6e2ee84f41aaf5323"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6125,
+          "role": "implementation",
+          "label": "Rubber trees grow only in the jungle",
+          "state": "merged",
+          "merge_sha": "2e335ae1ceacae09b5da78f26b21a771b2fa2747"
         }
       ],
       "references": [
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6076
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6079
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6080
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6082
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6084
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6089
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6104
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6095
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6098
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6102
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6106
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6109
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6112
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6115
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6121
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6125
-        },
         {
           "repository": "Civ13/civ13-wiki",
           "number": 1160,
@@ -2068,100 +2684,206 @@
       "id": "armor-roles",
       "title": "Armor that fits its purpose",
       "summary": "Armor protects by how it is built and what it is made of, never by which culture it looks like. Hits are cuts, thrusts or blows: padding stops blows and arrows, leather turns cuts, lamellar stops arrows, mail stops cuts, and plate stops most things but is heavy. Maces bruise through armor and wear it down, spears find the gaps in mail and lamellar, a padded jack goes under other armor, and no armor recipe ever goes out of date. From the Imperial age a steel proof cuirass turns musket balls, and in the First World War a resin body shield, the Dayfield and a heavy rifle-proof Dayfield are made from resin laminate and steel.",
-      "status": "in_progress",
+      "status": "completed",
       "availability": "unverified",
       "availability_note": "Hit kinds, armor kinds and materials, weapon roles, the padded jack, the examine lines and armor against guns are merged. Not yet checked in a live game.",
-      "evidence": [],
-      "completion": null,
-      "references": [
+      "evidence": [
         {
           "repository": "Civ13/Civ13",
-          "number": 6355
+          "number": 6355,
+          "role": "implementation",
+          "label": "Split melee hits into cut, pierce and blunt (no balance change)",
+          "state": "merged",
+          "merge_sha": "1866e5ff5111f105ff87be6a7811941b763129fe"
         },
         {
           "repository": "Civ13/Civ13",
-          "number": 6368
+          "number": 6368,
+          "role": "implementation",
+          "label": "Armor families, metal tiers and open-ended armor eras",
+          "state": "merged",
+          "merge_sha": "2181dd038a758705f00481c57feb4bd83ecf5b42"
         },
         {
           "repository": "Civ13/Civ13",
-          "number": 6382
+          "number": 6382,
+          "role": "implementation",
+          "label": "Weapon roles against armor: blows bruise and wear, thrusts find gaps",
+          "state": "merged",
+          "merge_sha": "a3ed0031484f5713e6c5cd1b086904d434c0ecc3"
         },
         {
           "repository": "Civ13/Civ13",
-          "number": 6399
+          "number": 6399,
+          "role": "implementation",
+          "label": "Add a padded jack worn under armor",
+          "state": "merged",
+          "merge_sha": "8e0ee528d1cdc4c4158a38d47baa5c906d407206"
         },
         {
           "repository": "Civ13/Civ13",
-          "number": 6420
+          "number": 6420,
+          "role": "implementation",
+          "label": "Tell players what armor is good against and when a thrust finds a gap",
+          "state": "merged",
+          "merge_sha": "57960ca18f2e0c197c88be321d63aa67b8b37b99"
         },
         {
           "repository": "Civ13/Civ13",
-          "number": 6548
+          "number": 6548,
+          "role": "implementation",
+          "label": "Add the proof cuirass, proof do and resin body shield",
+          "state": "merged",
+          "merge_sha": "51ca6c54ce57e9d25b146aebcb773a414ff97b21"
         },
         {
           "repository": "Civ13/Civ13",
-          "number": 6565
+          "number": 6565,
+          "role": "implementation",
+          "label": "Give the proof cuirass, proof do and resin body shield their own sprites",
+          "state": "merged",
+          "merge_sha": "85d07b165e176ccc9003c06fd43a6574c6150687"
         },
         {
           "repository": "Civ13/Civ13",
-          "number": 6585
+          "number": 6585,
+          "role": "implementation",
+          "label": "Keep the arms visible in the side views of the new armor",
+          "state": "merged",
+          "merge_sha": "2a079882bddf563880e314faa7dd65bf2b6f269f"
         },
         {
           "repository": "Civ13/Civ13",
-          "number": 6616
+          "number": 6616,
+          "role": "implementation",
+          "label": "Make Dayfield armor from resin laminate and steel; add heavy Dayfield",
+          "state": "merged",
+          "merge_sha": "d57766c020d46a451e8a82617f8378246761520b"
         }
-      ]
+      ],
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Roadmap audit on 2026-12-02 at Val's request: every part this goal names is merged in the PRs listed here.",
+        "required_prs": [
+          "Civ13/Civ13#6355",
+          "Civ13/Civ13#6368",
+          "Civ13/Civ13#6382",
+          "Civ13/Civ13#6399",
+          "Civ13/Civ13#6420",
+          "Civ13/Civ13#6548",
+          "Civ13/Civ13#6565",
+          "Civ13/Civ13#6585",
+          "Civ13/Civ13#6616"
+        ]
+      },
+      "references": []
     },
     {
       "id": "resin-materials",
       "title": "Resins, silk and modern fabrics",
       "summary": "Players tap pines for resin and trees for lacquer, raise silkworms for silk, and coat cloth into tarred canvas, oilcloth, waxed cloth and rubberised cloth that shed rain. Spirit varnish brushes a finish that slows wear. Later the bakelizer cooks phenolic resin for pressed resin laminate and spins nylon thread for nylon cloth, epoxy binds glass cloth into fiberglass and aramid laminate, and a resin 3D printer prints parts from photopolymer resin. Resin laminate and steel make the First World War body armor.",
-      "status": "in_progress",
+      "status": "completed",
       "availability": "unverified",
       "availability_note": "The resin materials work is merged, with the wiki guide Resins, Silk & Fabrics. Not yet checked in a live game.",
-      "evidence": [],
-      "completion": null,
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6481,
+          "role": "implementation",
+          "label": "Tap pines for resin",
+          "state": "merged",
+          "merge_sha": "d10977f0ffd618a91c92f914daf2a5d27a0598f3"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6502,
+          "role": "implementation",
+          "label": "Draw resin lumps",
+          "state": "merged",
+          "merge_sha": "7e961ccc714eb571892d686b0b2e163026ab054f"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6525,
+          "role": "implementation",
+          "label": "Raise silkworms for silk",
+          "state": "merged",
+          "merge_sha": "cbf6402c554826f063fcadc784c4c648c2dd48d1"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6544,
+          "role": "implementation",
+          "label": "Coat cloth into tarred canvas, oilcloth and waxed cloth",
+          "state": "merged",
+          "merge_sha": "bd60fa55ac56d8256b9ba478aa8e221685a43f3d"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6561,
+          "role": "implementation",
+          "label": "Tap lacquer, mix spirit varnish and brush a finish that slows wear",
+          "state": "merged",
+          "merge_sha": "c714c60456ec18db9a99bcf04f1a3cda1e3dfa9f"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6578,
+          "role": "implementation",
+          "label": "Cure latex into rubberised cloth; coated-cloth garments shed more rain",
+          "state": "merged",
+          "merge_sha": "2468c7ca5d77c634577fd0d8bcba14ee47d3dccc"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6599,
+          "role": "implementation",
+          "label": "Cook phenolic resin in the bakelizer and press resin laminate",
+          "state": "merged",
+          "merge_sha": "386ee2eb20fd130d8661adc5fab2862f853328fa"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6611,
+          "role": "implementation",
+          "label": "Spin nylon thread in the bakelizer and weave nylon cloth",
+          "state": "merged",
+          "merge_sha": "46bae918a40efebaf96349c7a7b29e7c0717b7ff"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6622,
+          "role": "implementation",
+          "label": "Cook epoxy, weave glass cloth and lay up fiberglass and aramid laminate",
+          "state": "merged",
+          "merge_sha": "96364203cee2bef286a9fbec6555f710f30beb91"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6633,
+          "role": "implementation",
+          "label": "Add a resin 3D printer and photopolymer resin",
+          "state": "merged",
+          "merge_sha": "b3d273db59e9829554be1b11fc8c5abbacf7c117"
+        }
+      ],
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Roadmap audit on 2026-12-02 at Val's request: every part this goal names is merged in the PRs listed here.",
+        "required_prs": [
+          "Civ13/Civ13#6481",
+          "Civ13/Civ13#6502",
+          "Civ13/Civ13#6525",
+          "Civ13/Civ13#6544",
+          "Civ13/Civ13#6561",
+          "Civ13/Civ13#6578",
+          "Civ13/Civ13#6599",
+          "Civ13/Civ13#6611",
+          "Civ13/Civ13#6622",
+          "Civ13/Civ13#6633"
+        ]
+      },
       "references": [
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6481
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6502
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6525
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6544
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6561
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6578
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6599
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6611
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6622
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6633
-        },
         {
           "repository": "Civ13/civ13-wiki",
           "number": 942
@@ -2171,10 +2893,10 @@
     {
       "id": "nation-governments",
       "title": "Nation governments",
-      "summary": "Nations choose how they are ruled: a confederation of equal factions, a theocracy, monarchy or dictatorship ruled by one person, or a republic, democracy or merchant league that votes and elects its head for a term. Each has trade-offs in how many factions it holds, who admits members and how long leaving takes. Heads who stay away lose their seat to an heir, a deputy or an election, and citizens can overthrow any government by petition and by holding a nation assembly. Next: tying nation laws and courts to the government, then offices of state and treaties between nations.",
-      "status": "in_progress",
+      "summary": "Nations choose how they are ruled: a confederation of equal factions, a theocracy, monarchy or dictatorship ruled by one person, or a republic, democracy or merchant league that votes and elects its head for a term. Each has trade-offs in how many factions it holds, who admits members and how long leaving takes. Heads who stay away lose their seat to an heir, a deputy or an election, and citizens can overthrow any government by petition and by holding a nation assembly. Offices of state share the work of ruling, nations make treaties, declare war and make peace, and nation laws bind through the courts.",
+      "status": "completed",
       "availability": "unverified",
-      "availability_note": "Government types, citizen votes and elections, succession, revolts and staff tools are merged, and so are national flags shown in the Faction List; the Civilizations and Nomads guide explains them. Not yet checked in a live game.",
+      "availability_note": "Government types, citizen votes and elections, succession, revolts, offices of state, treaties, war and peace, staff tools and national flags are merged, and the Civilizations and Nomads guide explains them. Not yet checked in a live game.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -2183,30 +2905,88 @@
           "label": "National flags",
           "state": "merged",
           "merge_sha": "2afd087f20a23c03a90c3393f2adea6f4d3f75d7"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6396,
+          "role": "implementation",
+          "label": "Let nations choose a system of government",
+          "state": "merged",
+          "merge_sha": "ed68d423b0810511d39c3b4d2cf2a7b017d2907b"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6413,
+          "role": "implementation",
+          "label": "Elect nation heads and decide elective governments by motion",
+          "state": "merged",
+          "merge_sha": "dcd4aa2470780b8e15536335a9aee5954711df6a"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6423,
+          "role": "implementation",
+          "label": "Pass a nation's head seat on when its holder is away",
+          "state": "merged",
+          "merge_sha": "3ebd8ce698b389990d2e9c80ac55d7002e2a7c31"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6433,
+          "role": "implementation",
+          "label": "Let citizens overthrow a nation's government by petition and assembly",
+          "state": "merged",
+          "merge_sha": "6e27ac958bbabdf235f7a0ecfa3f9db6282b7f1f"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6444,
+          "role": "implementation",
+          "label": "Add staff tools for nation governments",
+          "state": "merged",
+          "merge_sha": "304eaac0411263f909c17c091a9b882ad5378ab5"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6471,
+          "role": "implementation",
+          "label": "Offices of state",
+          "state": "merged",
+          "merge_sha": "975fb4646bbcccb68f1b51b23dc688ea6b899b36"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6577,
+          "role": "implementation",
+          "label": "Treaties, war and peace",
+          "state": "merged",
+          "merge_sha": "579a4fabcd44204ace04a2eef371d297fb81d7a0"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6621,
+          "role": "implementation",
+          "label": "Treaties in province contests and sieges",
+          "state": "merged",
+          "merge_sha": "d0e1ecc6fb858ef0166858c08fadf84480234882"
         }
       ],
-      "completion": null,
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Roadmap audit on 2026-12-02 at Val's request: every part this goal names is merged in the PRs listed here.",
+        "required_prs": [
+          "Civ13/Civ13#8171",
+          "Civ13/Civ13#6396",
+          "Civ13/Civ13#6413",
+          "Civ13/Civ13#6423",
+          "Civ13/Civ13#6433",
+          "Civ13/Civ13#6444",
+          "Civ13/Civ13#6471",
+          "Civ13/Civ13#6577",
+          "Civ13/Civ13#6621"
+        ]
+      },
       "references": [
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6396
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6413
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6423
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6433
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6444
-        },
         {
           "repository": "Civ13/civ13-wiki",
           "number": 1157,
@@ -2218,36 +2998,72 @@
       "id": "accolades-and-extra-characters",
       "title": "Accolades and extra characters",
       "summary": "Lifetime achievements that belong to your account rather than one character. Each of 26 accolades, from finishing the tutorial to surviving a long winter, founding a faction or judging at court, is claimed once ever and gives lifetime points. Spend them to unlock up to three more characters, so you can play someone new without giving up the one you have. Switching happens from your character's own bed, and extra characters need a Discord-verified account. An account's characters are publicly known as kin, share one leadership seat, and share province limits, and staff break up any group split into factions to get around claim limits.",
-      "status": "in_progress",
+      "status": "completed",
       "availability": "unverified",
       "availability_note": "Accolades and the Accolades window, characters saved per slot, the Characters window and switching, kin, one leadership seat, shared province caps, court marks on kin, the Magistrate accolade and staff bloc tools, and the staff account lookup are merged, with a Guide to Accolades and Characters. Not yet checked in a live game.",
-      "evidence": [],
-      "completion": null,
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6467,
+          "role": "implementation",
+          "label": "Add lifetime accolades and the Accolades window",
+          "state": "merged",
+          "merge_sha": "a21fc5b17b28df905f6414773a7a15ed0fab2a41"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6477,
+          "role": "implementation",
+          "label": "Add the second list of accolades",
+          "state": "merged",
+          "merge_sha": "fa78f7b5b20a99fc446ccc0da792278184ae8d04"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6516,
+          "role": "implementation",
+          "label": "Keep characters under owner keys for later character slots",
+          "state": "merged",
+          "merge_sha": "7357a8034a5297f358546b1643f056112636987f"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6530,
+          "role": "implementation",
+          "label": "Unlock and switch between extra characters with lifetime points",
+          "state": "merged",
+          "merge_sha": "6f1e38828dd9bc559bf9b7ef6bf2d66826acb031"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6543,
+          "role": "implementation",
+          "label": "Share province caps across blocs and keep one leadership seat per player",
+          "state": "merged",
+          "merge_sha": "ec84ac0fc9072069dac58c32a4acbf2c53b0a2dc"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6553,
+          "role": "implementation",
+          "label": "Add staff account lookup for lifetime points and character slots",
+          "state": "merged",
+          "merge_sha": "bd4f2dd8eda76e6ebfa7629abde34b1b5e617845"
+        }
+      ],
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Roadmap audit on 2026-12-02 at Val's request: every part this goal names is merged in the PRs listed here.",
+        "required_prs": [
+          "Civ13/Civ13#6467",
+          "Civ13/Civ13#6477",
+          "Civ13/Civ13#6516",
+          "Civ13/Civ13#6530",
+          "Civ13/Civ13#6543",
+          "Civ13/Civ13#6553"
+        ]
+      },
       "references": [
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6467
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6477
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6516
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6530
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6543
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6553
-        },
         {
           "repository": "Civ13/civ13-wiki",
           "number": 917
@@ -2258,32 +3074,63 @@
       "id": "drug-crops-and-trade",
       "title": "Growing and trading drugs",
       "summary": "Tobacco, opium poppies, coca, cannabis and the new khat shrub grow wild and on farms only in their real climates, so the people who grow them are rarely the people who want them. Lance poppies for opium, chew coca with wood ash, brew poppy and coca tea, rub hashish and chew fresh khat before it wilts. Doctors mix laudanum and refine morphine and cocaine, and heroin comes with modern medicine. Purity depends on the maker's skill, and paper twists hide how strong they are until tasted. Every drug has a real use and a real danger: habits by drug class, tolerance and relapse, deadly overdoses and mixes, and lasting organ damage. Factions allow, license or ban each kind of drug on their land, and trade is between players only.",
-      "status": "in_progress",
+      "status": "completed",
       "availability": "unverified",
       "availability_note": "Wild crops and real climates, drug classes with tolerance, mixing and lasting harm, traditional preparations and khat, apothecary refining and paper twists and faction substance rules are merged, with a Guide to Drugs and Stimulants on the wiki. Not yet checked in a live game.",
-      "evidence": [],
-      "completion": null,
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6489,
+          "role": "implementation",
+          "label": "Grow drug crops in their real climates and split cannabis from hemp",
+          "state": "merged",
+          "merge_sha": "6ec839ef1fee80be5634e52eaa5d751eb9c5efc2"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6539,
+          "role": "implementation",
+          "label": "Give drugs classes, tolerance, mixing dangers and lasting harm",
+          "state": "merged",
+          "merge_sha": "5577212425f5b9e2e38e064e282d0572d979b1a3"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6568,
+          "role": "implementation",
+          "label": "Add traditional drug preparations and the khat shrub",
+          "state": "merged",
+          "merge_sha": "b74a51027c51823997a923934c7917f32d14327d"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6588,
+          "role": "implementation",
+          "label": "Add apothecary refining, laudanum, heroin and paper twists",
+          "state": "merged",
+          "merge_sha": "91e6468cc4b40889998062621787a66dccaca68d"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 6617,
+          "role": "implementation",
+          "label": "Let factions allow, license or ban drugs on their land",
+          "state": "merged",
+          "merge_sha": "9e035d3adbade8356affd3cd730e387852026b1e"
+        }
+      ],
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Roadmap audit on 2026-12-02 at Val's request: every part this goal names is merged in the PRs listed here.",
+        "required_prs": [
+          "Civ13/Civ13#6489",
+          "Civ13/Civ13#6539",
+          "Civ13/Civ13#6568",
+          "Civ13/Civ13#6588",
+          "Civ13/Civ13#6617"
+        ]
+      },
       "references": [
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6489
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6539
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6568
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6588
-        },
-        {
-          "repository": "Civ13/Civ13",
-          "number": 6617
-        },
         {
           "repository": "Civ13/civ13-wiki",
           "number": 937
