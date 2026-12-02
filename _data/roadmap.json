@@ -1364,7 +1364,7 @@
       "summary": "Draw a ship tile by tile on a ship's draught: her floors, deck above, masts, rowing benches, anchors, cabin walls and helm, with her size, cost and speed worked out as you draw. Share designs as codes, copy the lines of a ship you admire, then build her on a slipway on the shore with your crew, piece by piece, and launch her down the ways ready to sail. Every designer, from cars and planes to airships, submarines, trains and spacecraft, also shows how the finished vehicle will perform: fuel, endurance, speed and range.",
       "status": "completed",
       "availability": "unverified",
-      "availability_note": "Merged: ship’s draughts, ready-made designs, slipway construction and launching. The redesigned window shows in-game pictures and checks ship and submarine designs. Ships can include pumps, steam engines, cannons, torpedo tubes and steel fittings. Draw and hand-build cars, trucks, tanks and planes from a vehicle sheet, or use the automobile workshop or aircraft hangar; the hangar also builds helicopters. Draw crewed airships in the airship designer and build them at the airship yard. See Guide to Boats.",
+      "availability_note": "Merged: ship’s draughts, ready-made designs, slipway construction and launching. The redesigned window shows in-game pictures and checks ship and submarine designs. Ships can include pumps, steam engines, cannons, torpedo tubes and steel fittings. Draw and hand-build cars, trucks, tanks and planes from a vehicle sheet, or use the automobile workshop or aircraft hangar; the hangar also builds helicopters. Draw crewed airships in the airship designer and build them at the airship yard. Ship sheets also take fuel tanks coupled to their engines, deck gear and warship fittings, and plane sheets take rocket pods, crop duster hoppers, a flare dispenser and an ejection seat. See Guide to Boats.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -1501,6 +1501,22 @@
           "label": "Hull, full speed, passage and thruster figures in the spacecraft designer",
           "state": "merged",
           "merge_sha": "b8af19f992c1f592e1096df19e778d660024dabf"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8421,
+          "role": "implementation",
+          "label": "Ship designer: fuel tanks, deck gear and warship fittings",
+          "state": "merged",
+          "merge_sha": "834fa468b35b990a0cb18ad99cc045dd48150830"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8432,
+          "role": "implementation",
+          "label": "Plane sheets: rocket pods, crop duster hoppers, flare dispensers and ejection seats",
+          "state": "merged",
+          "merge_sha": "74e95f02c4d81c5d848184b9fd0706c17e5f77b3"
         }
       ],
       "completion": {
@@ -1542,6 +1558,16 @@
           "repository": "Civ13/civ13-wiki",
           "number": 1187,
           "label": "Performance figures on vehicle sheets"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1199,
+          "label": "Fuel tanks and warship fittings on a design sheet"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1200,
+          "label": "Stores and fittings on a plane sheet"
         }
       ]
     },
