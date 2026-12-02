@@ -40,6 +40,41 @@
           "repository": "Civ13/Civ13",
           "number": 3864,
           "label": "The Moon as its own world"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8190,
+          "label": "A status window while a sleeping land wakes"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8271,
+          "label": "Items stay intact across travel"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8256,
+          "label": "Gunsmithed guns reload after travel"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8329,
+          "label": "Clear stale save locks after a crash"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8332,
+          "label": "Worlds keep running when the host app updates"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8167,
+          "label": "Moon colony generator and edge links"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1165,
+          "label": "Gateway wake window guide"
         }
       ]
     },
@@ -152,7 +187,7 @@
       "summary": "Launch into orbit from 1969 with two-stage rockets and capsules, work outside on EVA with handholds and safety tethers, and found a station through a launch complex project, as the starter layout or a station you plan yourself. Every station has a docking airlock: a rocket's crew choose a free port that welcomes them before launch, dock against the hatch and walk aboard, and either side can bar the port. Stations grow with modular pods, extra decks and upkeep, with reusable rockets and wider station networks from 2026.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Merged: orbital flight, EVA, starter stations, module pods and docking, the station designer, and rockets docking at station ports. Docking spacecraft built in orbit firmly to a station is still to come. Not yet checked in a live game.",
+      "availability_note": "Merged: orbital flight, EVA, starter stations, module pods and docking, the station designer, rockets docking at station ports, spacecraft with up to four decks and a spacecraft planner that checks a plan and builds to it. Docking spacecraft built in orbit firmly to a station is still to come. Not yet checked in a live game.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -177,6 +212,22 @@
           "label": "Rockets dock at station ports",
           "state": "merged",
           "merge_sha": "f6b6f62c267bd8939e8f71428b68223ae5fe774d"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8135,
+          "role": "implementation",
+          "label": "Spacecraft with up to four decks",
+          "state": "merged",
+          "merge_sha": "2bbc33912e74dbb5edd79f71cb72c1d9a4893907"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8157,
+          "role": "implementation",
+          "label": "Spacecraft planner",
+          "state": "merged",
+          "merge_sha": "6e641c4acef28ed57603ae469ea2dcf73b311a21"
         }
       ],
       "completion": null,
@@ -190,6 +241,16 @@
           "repository": "Civ13/Civ13",
           "number": 3916,
           "label": "1969 orbital flight"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1140,
+          "label": "Spacecraft and multi-deck ships guide"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1150,
+          "label": "Planning a spacecraft guide"
         }
       ]
     },
@@ -288,6 +349,11 @@
           "repository": "Civ13/Civ13",
           "number": 3656,
           "label": "Pipe networks and pumps"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8327,
+          "label": "Blast furnace ash in one pile per firing"
         }
       ]
     },
@@ -414,6 +480,11 @@
           "repository": "Civ13/Civ13",
           "number": 8146,
           "label": "Station steward and docking console"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8159,
+          "label": "Station steward on every deck and pod steering"
         }
       ]
     },
@@ -504,7 +575,7 @@
       "summary": "Wild animals live by habitat and only around players: herds of the local species appear out of sight as people travel and leave once nobody is near, owned animals always stay, and hunting leaves an area scarce for a few hours.",
       "status": "completed",
       "availability": "unverified",
-      "availability_note": "Habitat-based, on-demand wildlife is merged for Nomads maps.",
+      "availability_note": "Habitat-based, on-demand wildlife is merged for Nomads maps, and land wild animals now appear only around players on the persistent lands too, with sea life on the seabed following the same rule.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -513,6 +584,14 @@
           "label": "Wildlife by habitat across the map",
           "state": "merged",
           "merge_sha": "dbe3beb25b6bdbb630ff0ca6a4ec9d26c31e8181"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8093,
+          "role": "implementation",
+          "label": "Land wildlife on demand on every land",
+          "state": "merged",
+          "merge_sha": "973a298163b28ab5276a2477ec36c07cded53aa7"
         }
       ],
       "completion": {
@@ -521,7 +600,24 @@
         "required_prs": [
           "Civ13/Civ13#3922"
         ]
-      }
+      },
+      "references": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8091,
+          "label": "Shared on-demand spawning"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8088,
+          "label": "Seabed sea life around divers"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1127,
+          "label": "On-demand wild animals guide"
+        }
+      ]
     },
     {
       "id": "procedural-surface-worlds",
@@ -573,7 +669,7 @@
       "summary": "Explore dangerous areas, collect loot and return to a persistent safehouse. Raid worlds such as the Crossroads Mall and the zombie city send persistent characters out and bring them home. Planned for in-game eras from 1943 onward.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Safe houses, the mall raid and raid worlds are merged. Combined persistence, transport and recovery acceptance on a real run remains.",
+      "availability_note": "Safe houses, the mall raid and raid worlds are merged, and safe house shipments can be forwarded to another land. Combined persistence, transport and recovery acceptance on a real run remains.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -590,9 +686,24 @@
           "label": "Mall extraction raid",
           "state": "merged",
           "merge_sha": "710860be44eb16ddada0faca993c0fce7b67b188"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8175,
+          "role": "implementation",
+          "label": "Forward safe house shipments to another land",
+          "state": "merged",
+          "merge_sha": "90ddb750da7af709e528b6fa61560f44f97748fa"
         }
       ],
-      "completion": null
+      "completion": null,
+      "references": [
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1159,
+          "label": "Safe house forwarding guide"
+        }
+      ]
     },
     {
       "id": "geographic-layers",
@@ -676,6 +787,16 @@
         {
           "repository": "Civ13/Civ13",
           "number": 7961
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8137,
+          "label": "Flood silt, retention ponds and flood bells"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1142,
+          "label": "Floods guide"
         }
       ]
     },
@@ -796,10 +917,10 @@
     {
       "id": "diet-preferences-and-food-discovery",
       "title": "Diet, preferences and food discovery",
-      "summary": "Balanced meals build nutrient reserves and energy, characters learn hidden tastes, and varied recipes pay off.",
+      "summary": "Balanced meals build nutrient reserves and energy, characters learn hidden tastes, and varied recipes pay off. Food is counted in calories: a body stores days of energy, hard work burns it and sleep does not, a full stomach is separate from the body's store, and going short leaves a character malnourished.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Balanced diet and hidden tastes are merged. Grow lights and greenhouse climate controllers let ordinary crops grow in caves and out of season, every plantable seed has a renewable wild source, and the mild stamina penalty for a long narrow diet is on for the Nomads maps, where every nutrient group can be grown or hunted in every season.",
+      "availability_note": "Balanced diet and hidden tastes are merged, and so is the calorie rework: a calorie store, a stomach that can be stuffed, malnourishment, digestion and waste that follow what you eat, and a Body Status window. Grow lights and greenhouse climate controllers let ordinary crops grow in caves and out of season, every plantable seed has a renewable wild source, and the mild stamina penalty for a long narrow diet is on for the Nomads maps, where every nutrient group can be grown or hunted in every season. Not yet checked in a live game.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -808,6 +929,14 @@
           "label": "Balanced diet and hidden tastes",
           "state": "merged",
           "merge_sha": "1e49db6ca1a7a9d288c808519a8446df65505b91"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8309,
+          "role": "implementation",
+          "label": "Calories, stomach and malnourishment",
+          "state": "merged",
+          "merge_sha": "160d237cd6d6b2db6d63ac9e52c1ba1cf9e7ba84"
         }
       ],
       "completion": null,
@@ -815,6 +944,11 @@
         {
           "repository": "Civ13/Civ13",
           "number": 7675
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1179,
+          "label": "Calories, hunger and Body Status guide"
         }
       ]
     },
@@ -843,7 +977,7 @@
       "summary": "Players build trail markers that open to another region once an admin approves them, and later ferries and rail routes between regions.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Admin-approved trail markers are merged. Player-made ferries and rail routes between regions are planned.",
+      "availability_note": "Admin-approved trail markers are merged. Rail journeys between lands can be planned at station boards, and cars, trucks and other vehicles can be driven across linked map borders. Player-made ferries between regions are planned.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -852,9 +986,47 @@
           "label": "Player-built trail markers",
           "state": "merged",
           "merge_sha": "47931801cfa8ffb9f0ec6f001af110ae7fdb71b9"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8165,
+          "role": "implementation",
+          "label": "Rail journeys planned at station boards",
+          "state": "merged",
+          "merge_sha": "765dc914993a89ac1a88700e9f71c778f7d273de"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8173,
+          "role": "implementation",
+          "label": "Vehicles driven across linked borders",
+          "state": "merged",
+          "merge_sha": "2d304dc879f62ef19615b9fa29c1ec1b2d02462f"
         }
       ],
-      "completion": null
+      "completion": null,
+      "references": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8162,
+          "label": "Trains drawn round bends and through switches"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1155,
+          "label": "Planning journeys at station boards"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1158,
+          "label": "Driving vehicles across linked borders"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1153,
+          "label": "Trains round bends"
+        }
+      ]
     },
     {
       "id": "visible-jet-airstrikes",
@@ -908,19 +1080,49 @@
       "id": "naval-broadsides",
       "title": "Naval broadsides",
       "summary": "Crew a sailing warship with your friends. The ships in the naval battle sail and turn for position, full gun decks are worked by gun crews who sponge, load and run out each cannon, and the captain orders a broadside that fires down the whole side in clouds of powder smoke.",
-      "status": "in_progress",
+      "status": "completed",
       "availability": "unverified",
-      "availability_note": "Merged: on the Naval Battle the captain's boatswain's call fires every loaded gun on one side in a ripple, and the new Broadside battle puts two ships under sail that close on each other, lay their guns on the enemy hull and win by sinking or boarding her. Still to come: gun crew drills and splashes for misses.",
-      "evidence": [],
-      "completion": null,
-      "references": [
+      "availability_note": "Merged: on the Naval Battle the captain's boatswain's call fires every loaded gun on one side in a ripple, and the new Broadside battle puts two ships under sail that close on each other, lay their guns on the enemy hull and win by sinking or boarding her. Gun crews now drill each cannon through sponging, loading and running out, and shots that miss throw up splashes.",
+      "evidence": [
         {
           "repository": "Civ13/Civ13",
-          "number": 5036
+          "number": 5042,
+          "role": "implementation",
+          "label": "Broadside TDM map: ships that sail into a broadside",
+          "state": "merged",
+          "merge_sha": "58b55b3ab43c157c28814c717ff5d897afdf9fe4"
         },
         {
           "repository": "Civ13/Civ13",
-          "number": 5042
+          "number": 5036,
+          "role": "implementation",
+          "label": "Naval broadsides: the captain's call fires a whole side",
+          "state": "merged",
+          "merge_sha": "db51e764edd7c345d136457244e23397ace0fedb"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8154,
+          "role": "implementation",
+          "label": "Gun drills and shot splashes",
+          "state": "merged",
+          "merge_sha": "81bcd6615f519328231d9957fec0b3d3d171724e"
+        }
+      ],
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "The broadside, the Broadside battle, gun crew drills and splashes named in this goal are all merged; Val asked for the roadmap to be brought up to date on 2026-12-02.",
+        "required_prs": [
+          "Civ13/Civ13#5036",
+          "Civ13/Civ13#5042",
+          "Civ13/Civ13#8154"
+        ]
+      },
+      "references": [
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1148,
+          "label": "Gun drills and splashes on the naval maps"
         }
       ]
     },
@@ -928,15 +1130,40 @@
       "id": "huey-air-assault",
       "title": "Helicopter air assault",
       "summary": "Ride a Huey into battle in Vietnam. Squads board a helicopter at base, fly low over the map with a door gunner firing below, and jump out at a landing zone while the helicopter heads back for the next wave. Ground fire can damage it and bring it down.",
-      "status": "in_progress",
+      "status": "completed",
       "availability": "unverified",
-      "availability_note": "Merged: on the Vietnam battles a UH-1 Huey waits at the American base; squads board it, pick a landing zone or pop signal smoke, and it flies them in over the treetops, drops them off and flies back for the next squad. Still to come: door gunners who fire and ground fire that can bring it down.",
-      "evidence": [],
-      "completion": null,
-      "references": [
+      "availability_note": "Merged: on the Vietnam battles a UH-1 Huey waits at the American base; squads board it, pick a landing zone or pop signal smoke, and it flies them in over the treetops, drops them off and flies back for the next squad. Its door gunners fire on the ground below, and ground fire can damage the Huey and bring it down.",
+      "evidence": [
         {
           "repository": "Civ13/Civ13",
-          "number": 5044
+          "number": 5044,
+          "role": "implementation",
+          "label": "Huey air assault on the Vietnam maps",
+          "state": "merged",
+          "merge_sha": "b5bd2e6f66b6e10e4011855f6acade3fd3106458"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8149,
+          "role": "implementation",
+          "label": "Door gunners and shoot-down",
+          "state": "merged",
+          "merge_sha": "bcbeceb06becc991b0654f44f8993b60a715202d"
+        }
+      ],
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "The Huey ride, landing zones, door gunners and shoot-down named in this goal are all merged; Val asked for the roadmap to be brought up to date on 2026-12-02.",
+        "required_prs": [
+          "Civ13/Civ13#5044",
+          "Civ13/Civ13#8149"
+        ]
+      },
+      "references": [
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1147,
+          "label": "Door gunners and shoot-down on the Huey maps"
         }
       ]
     },
@@ -1050,6 +1277,16 @@
         {
           "repository": "Civ13/civ13-wiki",
           "number": 952
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8160,
+          "label": "Submarine fittings in the ship designer"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1152,
+          "label": "Submarine fittings on design sheets"
         }
       ]
     },
@@ -1303,6 +1540,61 @@
           "repository": "Civ13/civ13-wiki",
           "number": 1112,
           "label": "Decorative Crafts player guide"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8128,
+          "label": "House arms and banners"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8124,
+          "label": "Play instruments from a MIDI keyboard"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8127,
+          "label": "Sheet music fitted to its instrument"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8180,
+          "label": "House planner: buttresses and corbels"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8183,
+          "label": "House planner: cellars"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8186,
+          "label": "House planner: trace a standing building"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1138,
+          "label": "House arms and banners guide"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1144,
+          "label": "MIDI keyboard guide"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1161,
+          "label": "Braces on house plans"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1162,
+          "label": "Cellars on house plans"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1164,
+          "label": "Tracing a building onto a house plan"
         }
       ]
     },
@@ -1690,7 +1982,16 @@
       "availability": "unverified",
       "availability_note": "Provinces, stake and the Province Holdings view, station rules, the bed start cost, claimed islands, continent resources (including Earth Asia), settlement ranks, upkeep and ruins, sieges, rich provinces across lands, land oil, Gaia crops, Americas fracking and rubber trees are merged. The Civilizations and Nomads, Resource Extraction and Farming guides explain them. Station rules start three weeks after a world first counts stake. Not yet checked in a live game.",
       "completion": null,
-      "evidence": [],
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8178,
+          "role": "implementation",
+          "label": "Nations hold at most six provinces across every land",
+          "state": "merged",
+          "merge_sha": "05832c43ad6195b4e0b41c9090bf7be8c0e07a1e"
+        }
+      ],
       "references": [
         {
           "repository": "Civ13/Civ13",
@@ -1755,6 +2056,11 @@
         {
           "repository": "Civ13/Civ13",
           "number": 6125
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1160,
+          "label": "Nation province cap guide"
         }
       ]
     },
@@ -1868,8 +2174,17 @@
       "summary": "Nations choose how they are ruled: a confederation of equal factions, a theocracy, monarchy or dictatorship ruled by one person, or a republic, democracy or merchant league that votes and elects its head for a term. Each has trade-offs in how many factions it holds, who admits members and how long leaving takes. Heads who stay away lose their seat to an heir, a deputy or an election, and citizens can overthrow any government by petition and by holding a nation assembly. Next: tying nation laws and courts to the government, then offices of state and treaties between nations.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Government types, citizen votes and elections, succession, revolts and staff tools are merged, and the Civilizations and Nomads guide explains them. Not yet checked in a live game.",
-      "evidence": [],
+      "availability_note": "Government types, citizen votes and elections, succession, revolts and staff tools are merged, and so are national flags shown in the Faction List; the Civilizations and Nomads guide explains them. Not yet checked in a live game.",
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8171,
+          "role": "implementation",
+          "label": "National flags",
+          "state": "merged",
+          "merge_sha": "2afd087f20a23c03a90c3393f2adea6f4d3f75d7"
+        }
+      ],
       "completion": null,
       "references": [
         {
@@ -1891,6 +2206,11 @@
         {
           "repository": "Civ13/Civ13",
           "number": 6444
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1157,
+          "label": "National flags guide"
         }
       ]
     },
@@ -2467,6 +2787,549 @@
           "label": "Help re-pin for the Guide to Poisons"
         }
       ]
+    },
+    {
+      "id": "medicine-through-the-ages",
+      "title": "Medicine through the ages",
+      "summary": "Medicine grows with the age your land has reached. The handbook gives honest first-aid advice for each ailment with what your people can actually supply, from rinsing wounds with spirits and setting bones to clean sickrooms, sterile operating rooms, saline drips, blood and stomach tests, antidotes, patient monitors, X-rays, ventilators and dialysis. Hook hands and jointed arms, medical records and supply manifests, and modern dentistry round it out.",
+      "status": "completed",
+      "availability": "unverified",
+      "availability_note": "Merged: the treatment matrix and handbook advice, first aid and bone setting, sickroom care, pain care and amputation stumps, clean surgery, pulse checks and saline, stomach samples, open fractures, the medical analyzer and patient monitor, antidotes, prostheses, medical records and manifests, late-age machines and modern dentistry, with a Treatments by Ailment table and Medical guide on the wiki. Not yet checked in a live game.",
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7695,
+          "role": "implementation",
+          "label": "Treatment matrix, handbook advice and blood tests",
+          "state": "merged",
+          "merge_sha": "8f3484769c1aaf33bb2165772bcf713cf49e8acb"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7709,
+          "role": "implementation",
+          "label": "First aid, wound rinse and bone setting",
+          "state": "merged",
+          "merge_sha": "702e464d45e1aa2182493e72e4d91f6c8b4fcda9"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7737,
+          "role": "implementation",
+          "label": "Sickroom care and bed rest",
+          "state": "merged",
+          "merge_sha": "d5132c3a2ffb8bf192a3d9e86af83e6f264d31f9"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7741,
+          "role": "implementation",
+          "label": "Pain first aid and amputation stumps",
+          "state": "merged",
+          "merge_sha": "b40bbd919b608f278b70c380854c09497a20399b"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7744,
+          "role": "implementation",
+          "label": "Clean operating rooms and thermometers",
+          "state": "merged",
+          "merge_sha": "6c805ffdf8d6fdb866de6a276aed8b25f270b4eb"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7749,
+          "role": "implementation",
+          "label": "Pulse checks and IV saline",
+          "state": "merged",
+          "merge_sha": "ee648afd5c3070bc551e232be755dfda6095fc7d"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7751,
+          "role": "implementation",
+          "label": "Stomach samples",
+          "state": "merged",
+          "merge_sha": "9b8b28fc862732d35e5fd7af474cf6961fb4b79f"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7929,
+          "role": "implementation",
+          "label": "Open fractures",
+          "state": "merged",
+          "merge_sha": "feb358e94b458ecbfe788aa9fd3f9ced65034590"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7936,
+          "role": "implementation",
+          "label": "Clean sickrooms",
+          "state": "merged",
+          "merge_sha": "73116d01dde36b5c13930d11a15b0791cef3e0f6"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7759,
+          "role": "implementation",
+          "label": "Handheld medical analyzer",
+          "state": "merged",
+          "merge_sha": "d50e783e2b4aaba6470eb55753f9fc57840a1f3e"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7762,
+          "role": "implementation",
+          "label": "Patient monitor",
+          "state": "merged",
+          "merge_sha": "f34ff906c7d4333c5a6407b037f0d99e1358e131"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7768,
+          "role": "implementation",
+          "label": "Targeted antidotes",
+          "state": "merged",
+          "merge_sha": "4b335fcc910e6e5b5cd7d98c7ae0e359e36d136b"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7770,
+          "role": "implementation",
+          "label": "Hook hands and arms by age",
+          "state": "merged",
+          "merge_sha": "21bae4f873195159336eef43a64602485cbcdd91"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7778,
+          "role": "implementation",
+          "label": "Paper medical records",
+          "state": "merged",
+          "merge_sha": "019d0ba17f97dc714ccfc8c32317dc8f5e599714"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7942,
+          "role": "implementation",
+          "label": "Medical supply manifests",
+          "state": "merged",
+          "merge_sha": "4c2f6efe12d0a4132812e3e778ca8fc2f93323cb"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8205,
+          "role": "implementation",
+          "label": "X-ray, ventilator, dialysis and chemo pump",
+          "state": "merged",
+          "merge_sha": "0968be87d2f8d424ee67026d7960529cc327dc1b"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8168,
+          "role": "implementation",
+          "label": "Modern dentistry",
+          "state": "merged",
+          "merge_sha": "75599d4364eb7945133487b1ac302c85d274b5df"
+        }
+      ],
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Val asked for medicine that progresses by age on 2026-11-28; the merged PRs listed here cover every phase of that plan.",
+        "required_prs": [
+          "Civ13/Civ13#7695",
+          "Civ13/Civ13#7709",
+          "Civ13/Civ13#7737",
+          "Civ13/Civ13#7741",
+          "Civ13/Civ13#7744",
+          "Civ13/Civ13#7749",
+          "Civ13/Civ13#7751",
+          "Civ13/Civ13#7929",
+          "Civ13/Civ13#7936",
+          "Civ13/Civ13#7759",
+          "Civ13/Civ13#7762",
+          "Civ13/Civ13#7768",
+          "Civ13/Civ13#7770",
+          "Civ13/Civ13#7778",
+          "Civ13/Civ13#7942",
+          "Civ13/Civ13#8205",
+          "Civ13/Civ13#8168"
+        ]
+      },
+      "availability_evidence": null,
+      "references": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 7701,
+          "label": "Help pins Treatments by Ailment"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1048,
+          "label": "Treatments by Ailment"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1051,
+          "label": "First aid and bone setting"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1056,
+          "label": "Sickroom care"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1057,
+          "label": "Pain care"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1058,
+          "label": "Clean surgery"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1059,
+          "label": "Pulse and saline"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1060,
+          "label": "Stomach samples"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1063,
+          "label": "Medical analyzer"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1064,
+          "label": "Patient monitor"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1065,
+          "label": "Antidotes"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1066,
+          "label": "Prostheses"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1068,
+          "label": "Medical records"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1092,
+          "label": "Open fractures"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1093,
+          "label": "Clean sickrooms"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1095,
+          "label": "Supply manifests"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1156,
+          "label": "Modern dentistry"
+        }
+      ]
+    },
+    {
+      "id": "life-at-sea",
+      "title": "Life at sea: crew work, fishing, living aboard and floating homes",
+      "summary": "A ship gives her crew work. Swab the decks and tend chafed rigging from the ship's work board, weigh anchor at the capstan, trim sails before they are taken aback and sing a shanty to speed the work. Set longlines and salt the catch, find your sea legs, keep scurvy away, throw a life ring and make fresh water with a sea still. Lightning seeks the masts, flotsam drifts by, dolphins and sharks appear around ships under way, and a moored hull can become a floating home.",
+      "status": "completed",
+      "availability": "unverified",
+      "availability_note": "Merged: crew duties, the capstan and sail trim, longline fishing and salt fish, living aboard with sea legs, scurvy, life rings and the sea still, weather and sea life with floating homes, anchor shanties, a crow's nest and a wider captain's view at full speed, with Boats and Fishing guides on the wiki. Not yet checked in a live game.",
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8092,
+          "role": "implementation",
+          "label": "The ship's work, deck swabbing and rigging chafe",
+          "state": "merged",
+          "merge_sha": "ddf25206a88d400ab67db16045ac7414aea7a725"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8099,
+          "role": "implementation",
+          "label": "Capstan, weighing anchor and sails taken aback",
+          "state": "merged",
+          "merge_sha": "3ddba4b9e557efc1240cc897b9d9f1c3af0b4867"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8104,
+          "role": "implementation",
+          "label": "Longlines and salt fish",
+          "state": "merged",
+          "merge_sha": "111733c8003ed48b53e00dba625b3a864aad154b"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8108,
+          "role": "implementation",
+          "label": "Sea legs, scurvy, life rings and the sea still",
+          "state": "merged",
+          "merge_sha": "432a3487b8c1ecde02f105aea9e632e4a1ea95d4"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8110,
+          "role": "implementation",
+          "label": "Lightning, flotsam, dolphins, sharks and floating homes",
+          "state": "merged",
+          "merge_sha": "a549a02f4b132f0ed5dc544df0860184f3e1882f"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8258,
+          "role": "implementation",
+          "label": "Anchor shanties",
+          "state": "merged",
+          "merge_sha": "ec445af76acae9bd11d70568230167a6562f1e56"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8188,
+          "role": "implementation",
+          "label": "Crow's nest",
+          "state": "merged",
+          "merge_sha": "9e8cc0eacaa9f0a55aef56b28f9b79c3fb89a052"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8231,
+          "role": "implementation",
+          "label": "A wider captain's view at full speed",
+          "state": "merged",
+          "merge_sha": "304d59ab60101232b091e878ada4728e62bb4e07"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8264,
+          "role": "implementation",
+          "label": "Pine bark tea against scurvy",
+          "state": "merged",
+          "merge_sha": "3494ce87ff4b5ce43078780576537acbd8576669"
+        }
+      ],
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Val asked for life at sea on 2026-11-30 and approved every phase of the plan; the merged PRs listed here cover each phase.",
+        "required_prs": [
+          "Civ13/Civ13#8092",
+          "Civ13/Civ13#8099",
+          "Civ13/Civ13#8104",
+          "Civ13/Civ13#8108",
+          "Civ13/Civ13#8110"
+        ]
+      },
+      "availability_evidence": null,
+      "references": [
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1126,
+          "label": "The ship's work guide"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1128,
+          "label": "Weighing anchor guide"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1129,
+          "label": "Longlines and salt fish guide"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1130,
+          "label": "Living aboard guide"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1131,
+          "label": "Weather, wildlife and floating homes guide"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1163,
+          "label": "Scurvy guide"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1172,
+          "label": "Captain's view guide"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1173,
+          "label": "Anchor shanties guide"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1174,
+          "label": "Pine bark tea guide"
+        }
+      ]
+    },
+    {
+      "id": "pirate-age-sailing",
+      "title": "Sailing under colours: plunder, prizes, piracy and treasure",
+      "summary": "The open sea becomes a sandbox for sailors and pirates. Sinking ships spill floating cargo and leave wrecks to dive with strongboxes aboard. Hoist your colours, make an enemy strike theirs and take her as a prize. Piracy earns a name at sea, letters of marque make it lawful and players can post bounties. Ship's articles share the takings by the work each hand did. Treasure maps turn up in wrecks and bottles, caches are dug where they point, and Buried Ruins expeditions lead to themed underground ruins.",
+      "status": "completed",
+      "availability": "unverified",
+      "availability_note": "Merged: plunder and wrecks, colours and prizes, treasure maps and caches, a name at sea with letters of marque, bounties and crew shares, Buried Ruins expeditions, and a sea events kit for staff, with the Boats and Factions guides on the wiki. Not yet checked in a live game.",
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8114,
+          "role": "implementation",
+          "label": "Floating cargo, wrecks and ship's strongboxes",
+          "state": "merged",
+          "merge_sha": "aed78b50a7eff0ce72e44cbaae035a4d6e2bec1e"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8116,
+          "role": "implementation",
+          "label": "Hoist colours, strike them and take a prize",
+          "state": "merged",
+          "merge_sha": "fa178dd2d38eca57eb32509f273fbedd8bcf4335"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8120,
+          "role": "implementation",
+          "label": "Treasure maps from wrecks and bottles",
+          "state": "merged",
+          "merge_sha": "9c64fea565d9f9647918038e0178219d2a119299"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8122,
+          "role": "implementation",
+          "label": "A name at sea, letters of marque, bounties and crew shares",
+          "state": "merged",
+          "merge_sha": "e4f8d805169fa34456b1d733ac686662f08e0dd5"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8125,
+          "role": "implementation",
+          "label": "Sea events for staff",
+          "state": "merged",
+          "merge_sha": "86604c0e26a0510a361c788b354e597ff8bf0026"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8147,
+          "role": "implementation",
+          "label": "Buried Ruins expeditions",
+          "state": "merged",
+          "merge_sha": "0c698d85e58e9ec552073a301ac7c54634042914"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8170,
+          "role": "implementation",
+          "label": "Themed Buried Ruin rooms",
+          "state": "merged",
+          "merge_sha": "60af54596ef3793b24172706a03f8d58bba69abc"
+        }
+      ],
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Val approved the sailing and piracy plan on 2026-11-30; the merged PRs listed here cover every phase.",
+        "required_prs": [
+          "Civ13/Civ13#8114",
+          "Civ13/Civ13#8116",
+          "Civ13/Civ13#8120",
+          "Civ13/Civ13#8122",
+          "Civ13/Civ13#8125"
+        ]
+      },
+      "availability_evidence": null,
+      "references": [
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1132,
+          "label": "Floating cargo, wrecks and strongboxes guide"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1134,
+          "label": "Colours, striking and prizes guide"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1135,
+          "label": "Treasure maps guide"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1136,
+          "label": "Piracy, letters of marque, bounties and crew life guide"
+        }
+      ]
+    },
+    {
+      "id": "faiths-and-clergy",
+      "title": "Faiths and clergy",
+      "summary": "Faiths belong to the whole world rather than one round. One shared list of faiths follows every member from land to land. Each faith has ranks from member and novice to clergy and head, with titles of its own tradition; anyone can leave at any time, and clergy can admonish or excommunicate with appeals. Worship together for a while and the faithful come away uplifted, and the largest faith is the one with the most living members.",
+      "status": "in_progress",
+      "availability": "unverified",
+      "availability_note": "Merged: faiths travel with characters, the shared faith registry, ranks, leaving and excommunication, and worship sessions. More of the clergy rebuild is under way. Not yet checked in a live game.",
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8297,
+          "role": "implementation",
+          "label": "Faith travels with your character",
+          "state": "merged",
+          "merge_sha": "2e6b1912996446f0a064b28bc05f11ded20727ac"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8313,
+          "role": "implementation",
+          "label": "One shared list of faiths",
+          "state": "merged",
+          "merge_sha": "d8d2e930cd8454d2a85fc601465c38685f4b2321"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8317,
+          "role": "implementation",
+          "label": "Faith ranks, leaving and excommunication",
+          "state": "merged",
+          "merge_sha": "10c9c8308d4815da52b40f939ead59d5856adbc7"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8326,
+          "role": "implementation",
+          "label": "Worship sessions",
+          "state": "merged",
+          "merge_sha": "8765e3afdf0629efa964b3de2b50fc23f0eeba40"
+        }
+      ],
+      "completion": null,
+      "availability_evidence": null,
+      "references": []
     }
   ]
 }
