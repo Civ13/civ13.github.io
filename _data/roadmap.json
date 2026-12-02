@@ -4177,6 +4177,18 @@
       "completion": null,
       "availability_evidence": null,
       "references": []
+    },
+    {
+      "id": "steam-release",
+      "title": "Civ13 on Steam",
+      "summary": "Install and play Civ13 through Steam. Steam installs the Civ13 launcher, and the first time you click Play the launcher's Set up BYOND step downloads the official BYOND installer straight from byond.com, checks it against the checksum built into the launcher and runs it with the normal installer prompts. Installing BYOND by hand stays an option.",
+      "status": "planned",
+      "availability": "unverified",
+      "availability_note": "Planned. The launcher's guided BYOND setup it relies on is already published; a private Steam test comes first.",
+      "evidence": [],
+      "completion": null,
+      "availability_evidence": null,
+      "references": []
     }
   ]
 }
