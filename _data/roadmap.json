@@ -184,7 +184,7 @@
     {
       "id": "orbital-stations",
       "title": "Rockets and space stations in orbit",
-      "summary": "Launch into orbit from 1969 with two-stage rockets and capsules, work outside on EVA with handholds and safety tethers, and found a station through a launch complex project, as the starter layout or a station you plan yourself. Every station has a docking airlock: a rocket's crew choose a free port that welcomes them before launch, dock against the hatch and walk aboard, and either side can bar the port. Stations grow with modular pods, extra decks and upkeep, with reusable rockets and wider station networks from 2026.",
+      "summary": "Launch into orbit from 1969 with modular rockets drawn on a sheet, built on steel, aluminium, titanium or composite frames with strap-on boosters, and capsules; work outside on EVA with handholds and safety tethers, and found a station through a launch complex project, as the starter layout or a station you plan yourself. Every station has a docking airlock: a rocket's crew choose a free port that welcomes them before launch, dock against the hatch and walk aboard, and either side can bar the port. Stations grow with modular pods, extra decks and upkeep, with reusable rockets and wider station networks from 2026.",
       "status": "in_progress",
       "availability": "unverified",
       "availability_note": "Merged: orbital flight, EVA, starter stations, module pods and docking, the station designer, rockets docking at station ports, spacecraft with up to four decks and a spacecraft planner that checks a plan and builds to it. Docking spacecraft built in orbit firmly to a station is still to come. Not yet checked in a live game.",
@@ -228,6 +228,14 @@
           "label": "Spacecraft planner",
           "state": "merged",
           "merge_sha": "6e641c4acef28ed57603ae469ea2dcf73b311a21"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8850,
+          "role": "implementation",
+          "label": "Titanium and composite rocket frames, built boosters",
+          "state": "merged",
+          "merge_sha": "cbb26f828751cffd0b60cf12da5ded358fb7897b"
         }
       ],
       "completion": null,
@@ -251,6 +259,11 @@
           "repository": "Civ13/civ13-wiki",
           "number": 1150,
           "label": "Planning a spacecraft guide"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1210,
+          "label": "Rockets guide: frames and boosters"
         }
       ]
     },
