@@ -1119,7 +1119,7 @@
       "summary": "Players build trail markers that open to another region once an admin approves them, and later ferries and rail routes between regions.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Admin-approved trail markers are merged. Rail journeys between lands can be planned at station boards. Cars, trucks, traction engines, motorcycles, forklifts, small boats, carriages, every aircraft model and more kinds of train cross linked borders with their cargo and running engines. Player-made ferries between regions are planned.",
+      "availability_note": "Admin-approved trail markers are merged. Rail journeys between lands can be planned at station boards. Cars, trucks, tanks, armoured cars, traction engines, motorcycles, forklifts, small boats, carriages, every aircraft model, frame ships, surfaced submarines and more kinds of train cross linked borders with their cargo, crates and running engines. Player-made ferries between regions are planned.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -1152,6 +1152,38 @@
           "label": "More vehicle families cross with cargo and state",
           "state": "merged",
           "merge_sha": "bcf405b4318afad88c055e72be79d2a0c4604812"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8835,
+          "role": "implementation",
+          "label": "Crossing planes arrive under power with passengers seated",
+          "state": "merged",
+          "merge_sha": "911c52461a7aa9401e1e1ecc02ab4629e88b430f"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8837,
+          "role": "implementation",
+          "label": "Crates and closets ride crossing cars and planes",
+          "state": "merged",
+          "merge_sha": "751e5a026331e9b3b22bc1c093425c5b9605da00"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8838,
+          "role": "implementation",
+          "label": "Tanks and armoured cars cross with their turrets",
+          "state": "merged",
+          "merge_sha": "4d52bfedbe9f2b2e19b93eb6e43b716e3d1ec5ec"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8843,
+          "role": "implementation",
+          "label": "Frame ships and surfaced submarines cross sea edges",
+          "state": "merged",
+          "merge_sha": "ac75fdec9482c01a1383c43fa52a82352d7b73b2"
         }
       ],
       "completion": null,
@@ -1180,6 +1212,11 @@
           "repository": "Civ13/civ13-wiki",
           "number": 1208,
           "label": "Vehicles crossing to neighbouring lands"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1209,
+          "label": "Tanks, crates on planes and frame ships cross"
         }
       ]
     },
