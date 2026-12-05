@@ -1365,7 +1365,7 @@
       "summary": "Cooking grows past the three pot stews. Season dishes with salt, pepper, dried herbs, vinegar and oils, finish them with garnishes such as fresh mint, pickles, jam or roasted seeds, and cook new dishes on the grill, griddle, oven and fryer. A well-seasoned, garnished dish tastes better, earns a higher meal quality and lifts mood more than plain roasted food.",
       "status": "completed",
       "availability": "unverified",
-      "availability_note": "Merged: grills, griddles, fryers and ovens cook ten dishes of their own, and cooked food takes salt, pepper, dried herbs, vinegar or oil and a garnish of mint, parsley, pickles, roasted seeds or jam, for a dish quality that lifts mood like a prepared stew.",
+      "availability_note": "Merged: grills, griddles, fryers and ovens cook thirteen dishes of their own, griddles, fryers and electric stoves are built from steel once Electricity is known, and cooked food takes salt, pepper, dried herbs, vinegar or oil and a garnish of mint, parsley, pickles, roasted seeds or jam, for a dish quality that lifts mood like a prepared stew.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -1388,6 +1388,16 @@
           "repository": "Civ13/Civ13",
           "number": 3597,
           "label": "Groundwork: balanced diet and learned tastes"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8848,
+          "label": "Craftable griddle, fryer and electric stove; schnitzel, griddled crab, chicken katsu"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8851,
+          "label": "Raw cutlets floured into schnitzel"
         }
       ]
     },
