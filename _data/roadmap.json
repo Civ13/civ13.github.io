@@ -1119,7 +1119,7 @@
       "summary": "Players build trail markers that open to another region once an admin approves them, and later ferries and rail routes between regions.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Admin-approved trail markers are merged. Rail journeys between lands can be planned at station boards, and cars, trucks and other vehicles can be driven across linked map borders. Player-made ferries between regions are planned.",
+      "availability_note": "Admin-approved trail markers are merged. Rail journeys between lands can be planned at station boards. Cars, trucks, traction engines, motorcycles, forklifts, small boats, carriages, every aircraft model and more kinds of train cross linked borders with their cargo and running engines. Player-made ferries between regions are planned.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -1144,6 +1144,14 @@
           "label": "Vehicles driven across linked borders",
           "state": "merged",
           "merge_sha": "2d304dc879f62ef19615b9fa29c1ec1b2d02462f"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8831,
+          "role": "implementation",
+          "label": "More vehicle families cross with cargo and state",
+          "state": "merged",
+          "merge_sha": "bcf405b4318afad88c055e72be79d2a0c4604812"
         }
       ],
       "completion": null,
@@ -1167,6 +1175,11 @@
           "repository": "Civ13/civ13-wiki",
           "number": 1153,
           "label": "Trains round bends"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1208,
+          "label": "Vehicles crossing to neighbouring lands"
         }
       ]
     },
