@@ -1364,7 +1364,7 @@
       "summary": "Draw a ship tile by tile on a ship's draught: her floors, deck above, masts, rowing benches, anchors, cabin walls and helm, with her size, cost and speed worked out as you draw. Share designs as codes, copy the lines of a ship you admire, then build her on a slipway on the shore with your crew, piece by piece, and launch her down the ways ready to sail. Every designer, from cars and planes to airships, submarines, trains and spacecraft, also shows how the finished vehicle will perform: fuel, endurance, speed and range.",
       "status": "completed",
       "availability": "unverified",
-      "availability_note": "Merged: ship’s draughts, ready-made designs, slipway construction and launching. The redesigned window shows in-game pictures and checks ship and submarine designs. Ships can include pumps, steam engines, cannons, torpedo tubes and steel fittings. Draw and hand-build cars, trucks, tanks and planes from a vehicle sheet, or use the automobile workshop or aircraft hangar; the hangar also builds helicopters. Draw crewed airships in the airship designer and build them at the airship yard. Ship sheets also take fuel tanks coupled to their engines, deck gear and warship fittings, and plane sheets take rocket pods, crop duster hoppers, a flare dispenser and an ejection seat. See Guide to Boats.",
+      "availability_note": "Merged: ship’s draughts, ready-made designs, slipway construction and launching. The redesigned window shows in-game pictures and checks ship and submarine designs. Ships can include pumps, steam engines, cannons, torpedo tubes and steel fittings. Build cars, trucks, tanks, planes and submarines from a sheet by hand or at a workshop, hangar or pen, at once or piece by piece; the hangar also builds helicopters. Draw crewed airships in the airship designer and build them at the airship yard. Ship sheets also take fuel tanks coupled to their engines, deck gear and warship fittings, and plane sheets take rocket pods, crop duster hoppers, a flare dispenser and an ejection seat. See Guide to Boats.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -1517,6 +1517,14 @@
           "label": "Plane sheets: rocket pods, crop duster hoppers, flare dispensers and ejection seats",
           "state": "merged",
           "merge_sha": "74e95f02c4d81c5d848184b9fd0706c17e5f77b3"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8823,
+          "role": "implementation",
+          "label": "Workshop, hangar and submarine pen build sheets piece by piece, like the slipway",
+          "state": "merged",
+          "merge_sha": "5d28b1237181c2fb9ce915d86dfd3e02283a5a3c"
         }
       ],
       "completion": {
@@ -1568,6 +1576,11 @@
           "repository": "Civ13/civ13-wiki",
           "number": 1200,
           "label": "Stores and fittings on a plane sheet"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1207,
+          "label": "Guide: building sheets piece by piece at the presses"
         }
       ]
     },
