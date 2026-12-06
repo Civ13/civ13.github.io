@@ -3786,10 +3786,10 @@
     {
       "id": "poisons-coatings",
       "title": "Poisons and weapon coatings",
-      "summary": "Poisons from plants, venom, minerals and chemicals can coat blades and arrows or go into food and drink. Antidotes, handbook signs, lab tests and residue swabs name them, and the findings can serve as court evidence.",
+      "summary": "Poisons from plants, venom, minerals and chemicals can coat blades and arrows or go into food and drink. Poison plants grow from seed and spores, and venomous snakes and poison frogs can be kept and bred for venom. Antidotes, handbook signs, lab tests and residue swabs name them, and the findings can serve as court evidence.",
       "status": "completed",
       "availability": "unverified",
-      "availability_note": "Merged: poisons and their sources, weapon coatings, poisoned food and drink, antidotes and treatment, poison detection and lab reports as court evidence, with a Guide to Poisons on the wiki. Not yet checked in a live game.",
+      "availability_note": "Merged: poisons and their sources, farmed poison plants, kept snakes and frogs, weapon coatings, poisoned food and drink, antidotes and treatment, poison detection and lab reports as court evidence, with a Guide to Poisons on the wiki. Not yet checked in a live game.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -3830,6 +3830,22 @@
           "label": "Lab reports as court evidence",
           "state": "merged",
           "merge_sha": "ed1264d5b7249aee0b1daa84c4da52f0bc3cfe81"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9007,
+          "role": "implementation",
+          "label": "Farmed poison plants",
+          "state": "merged",
+          "merge_sha": "f1e445e76db7cafecc33728739d393507f19a674"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9012,
+          "role": "implementation",
+          "label": "Kept snakes and poison frogs",
+          "state": "merged",
+          "merge_sha": "028a01f7df1f9629eb6e1786f8b4f74f690a96a8"
         }
       ],
       "completion": {
@@ -3853,6 +3869,16 @@
           "repository": "Civ13/Civ13",
           "number": 8307,
           "label": "Help re-pin for the Guide to Poisons"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1248,
+          "label": "Guide to Poisons: growing poison plants, keeping snakes and frogs"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9023,
+          "label": "Help re-pin for the farming and keeping sections"
         }
       ]
     },
