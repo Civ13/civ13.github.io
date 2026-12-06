@@ -339,7 +339,7 @@
     {
       "id": "industrialization",
       "title": "Industrialization: factories, pipes and foundries",
-      "summary": "Run automated factories with belts, feeder and sorting arms, fabricators and a factory monitor; move liquids through pipe networks with pumps, tanks and reaction vessels; and pour molten metal straight into tools at a casting foundry. Steam-era belts open earlier, and factory arms can load vehicle cargo holds.",
+      "summary": "Run automated factories with belts, feeder and sorting arms, fabricators and a factory monitor; move liquids through pipe networks with pumps, tanks and reaction vessels; and pour molten metal straight into tools at a casting foundry. Steam-era belts open earlier, and factory arms can load vehicle cargo holds. Mill wheels, windmills and engines drive machines through torque-rated shafts, dynamos and electric motors convert between shaft and cable power, and belt lines can run off a shaft from the mill age.",
       "status": "completed",
       "availability": "unverified",
       "availability_note": "Factory automation, chemistry pipelines and the casting foundry are merged. A balance pass on player-built production lines comes later.",
@@ -375,6 +375,31 @@
           "repository": "Civ13/Civ13",
           "number": 8327,
           "label": "Blast furnace ash in one pile per firing"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8997,
+          "label": "Torque and power on mechanical drives"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9008,
+          "label": "Engine torque curves, belt pulley and steel shaft"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9019,
+          "label": "Dynamo and electric motor"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9027,
+          "label": "Vehicles pull by engine torque"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9032,
+          "label": "Factory belts on shaft power"
         }
       ]
     },
