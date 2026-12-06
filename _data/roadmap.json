@@ -3604,10 +3604,10 @@
     {
       "id": "crafting-benches",
       "title": "Crafting benches: tool heads, the bowyer, the armourer and the joiner",
-      "summary": "The tool assembly workbench makes nine tools from anvil-forged or stone heads and can rehaft a worn tool. A bowyer's bench makes bows whose draw comes from the stave, the string and a bone-and-sinew backing, including a new composite bow. An armourer's bench fits armour to its wearer so they move more easily in it, and rebuilds worn armour with the metal it was made from. A joiner's bench builds pegged tables, chairs, beds, stools and drawers from loaded wood and dowels, takes any new joinery furniture added to its list, and builds furniture up from a base, such as a stool upgraded into a chair.",
+      "summary": "The tool assembly workbench makes nine tools from anvil-forged or stone heads and can rehaft a worn tool. A bowyer's bench makes bows whose draw comes from the stave, string and backing, including a composite bow. An armourer's bench fits armour to its wearer and rebuilds worn armour. A joiner's bench builds pegged furniture from loaded wood and dowels, and upgrades a stool into a chair. A parts cabinet stores machine parts, heads, handles, dowels and bindings and hands them out by kind, and crafting and the benches' Load from storage reach the contents of containers beside the crafter.",
       "status": "completed",
       "availability": "unverified",
-      "availability_note": "Merged: tool heads and rehafting, the bowyer's bench and composite bow, the armourer's bench and the joiner's bench, with Crafting, Weapons and Armor guides on the wiki. Not yet checked in a live game.",
+      "availability_note": "Merged: tool heads and rehafting, the bowyer's bench and composite bow, the armourer's bench the joiner's bench, and the parts cabinet with crafting from nearby storage, with Crafting, Weapons and Armor guides on the wiki. Not yet checked in a live game.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -3624,14 +3624,23 @@
           "label": "Joiner's bench",
           "state": "merged",
           "merge_sha": "24ad8708e6f406ce44afecd8cdeab6eb41c56d06"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8999,
+          "role": "implementation",
+          "label": "Parts cabinet and crafting from storage",
+          "state": "merged",
+          "merge_sha": "0df3beee04c013fb766bb92ac4222155ef731af9"
         }
       ],
       "completion": {
         "acceptance_verified": true,
-        "basis": "Val asked to expand the tool bench or add similar benches and chose all three benches (2026-12-01), then approved the armourer's bench plan with its recommendations. The merged PRs listed here, ending with Civ13/Civ13#8290, cover all three. Val then asked for a furniture crafting table for joinery furniture (2026-12-06), built in Civ13/Civ13#8950.",
+        "basis": "Val asked to expand the tool bench or add similar benches and chose all three benches (2026-12-01), then approved the armourer's bench plan with its recommendations. The merged PRs listed here, ending with Civ13/Civ13#8290, cover all three. Val then asked for a furniture crafting table for joinery furniture (2026-12-06), built in Civ13/Civ13#8950. Val then asked for a parts cabinet dispenser, crafting from nearby containers and autopilot fetching (2026-12-06), built in Civ13/Civ13#8999.",
         "required_prs": [
           "Civ13/Civ13#8290",
-          "Civ13/Civ13#8950"
+          "Civ13/Civ13#8950",
+          "Civ13/Civ13#8999"
         ]
       },
       "references": [
@@ -3684,6 +3693,16 @@
           "repository": "Civ13/civ13-wiki",
           "number": 1241,
           "label": "Stool-to-chair upgrade guide"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1246,
+          "label": "Parts cabinet and crafting from storage guide"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9009,
+          "label": "Help re-pin for the crafting guide"
         }
       ]
     },
