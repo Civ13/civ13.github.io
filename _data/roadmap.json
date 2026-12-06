@@ -3604,10 +3604,10 @@
     {
       "id": "crafting-benches",
       "title": "Crafting benches: tool heads, the bowyer, the armourer and the joiner",
-      "summary": "The tool assembly workbench makes nine tools from anvil-forged or stone heads and can rehaft a worn tool. A bowyer's bench makes bows whose draw comes from the stave, string and backing, including a composite bow. An armourer's bench fits armour to its wearer and rebuilds worn armour. A joiner's bench builds pegged furniture from loaded wood and dowels, and upgrades a stool into a chair. A parts cabinet stores machine parts, heads, handles, dowels and bindings and hands them out by kind, and crafting and the benches' Load from storage reach the contents of containers beside the crafter.",
+      "summary": "The tool assembly workbench makes nine tools from anvil-forged or stone heads and can rehaft a worn tool. A bowyer's bench makes bows whose draw comes from the stave, string and backing, including a composite bow. An armourer's bench fits armour to its wearer and rebuilds worn armour. A joiner's bench builds pegged furniture from loaded wood and dowels, and upgrades a stool into a chair. A parts cabinet stores machine parts, heads, handles, dowels and bindings and hands them out by kind, and crafting and the benches' Load from storage reach the contents of containers beside the crafter. Benches, bookcases, filing cabinets, writing desks and the parts cabinet can be fixed to a wall beside them with a hammer, so people walk past them.",
       "status": "completed",
       "availability": "unverified",
-      "availability_note": "Merged: tool heads and rehafting, the bowyer's bench and composite bow, the armourer's bench the joiner's bench, and the parts cabinet with crafting from nearby storage, with Crafting, Weapons and Armor guides on the wiki. Not yet checked in a live game.",
+      "availability_note": "Merged: tool heads and rehafting, the bowyer's bench and composite bow, the armourer's bench the joiner's bench, and the parts cabinet with crafting from nearby storage, and fixing furniture to a wall, with Crafting, Weapons and Armor guides on the wiki. Not yet checked in a live game.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -3632,15 +3632,24 @@
           "label": "Parts cabinet and crafting from storage",
           "state": "merged",
           "merge_sha": "0df3beee04c013fb766bb92ac4222155ef731af9"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9028,
+          "role": "implementation",
+          "label": "Fix benches and furniture to walls",
+          "state": "merged",
+          "merge_sha": "e0936e162a3c85dd6bd912d88a87e3e6c846c031"
         }
       ],
       "completion": {
         "acceptance_verified": true,
-        "basis": "Val asked to expand the tool bench or add similar benches and chose all three benches (2026-12-01), then approved the armourer's bench plan with its recommendations. The merged PRs listed here, ending with Civ13/Civ13#8290, cover all three. Val then asked for a furniture crafting table for joinery furniture (2026-12-06), built in Civ13/Civ13#8950. Val then asked for a parts cabinet dispenser, crafting from nearby containers and autopilot fetching (2026-12-06), built in Civ13/Civ13#8999.",
+        "basis": "Val asked to expand the tool bench or add similar benches and chose all three benches (2026-12-01), then approved the armourer's bench plan with its recommendations. The merged PRs listed here, ending with Civ13/Civ13#8290, cover all three. Val then asked for a furniture crafting table for joinery furniture (2026-12-06), built in Civ13/Civ13#8950. Val then asked for a parts cabinet dispenser, crafting from nearby containers and autopilot fetching (2026-12-06), built in Civ13/Civ13#8999. Val then asked for benches and furniture that can be fixed to walls so players walk past them (2026-12-06), built in Civ13/Civ13#9028.",
         "required_prs": [
           "Civ13/Civ13#8290",
           "Civ13/Civ13#8950",
-          "Civ13/Civ13#8999"
+          "Civ13/Civ13#8999",
+          "Civ13/Civ13#9028"
         ]
       },
       "references": [
@@ -3703,6 +3712,11 @@
           "repository": "Civ13/Civ13",
           "number": 9009,
           "label": "Help re-pin for the crafting guide"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1252,
+          "label": "Fixing furniture to a wall guide"
         }
       ]
     },
