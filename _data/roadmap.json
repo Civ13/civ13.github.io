@@ -3604,7 +3604,7 @@
     {
       "id": "crafting-benches",
       "title": "Crafting benches: tool heads, the bowyer, the armourer and the joiner",
-      "summary": "The tool assembly workbench makes nine tools from anvil-forged or stone heads and can rehaft a worn tool. A bowyer's bench makes bows whose draw comes from the stave, the string and a bone-and-sinew backing, including a new composite bow. An armourer's bench fits armour to its wearer so they move more easily in it, and rebuilds worn armour with the metal it was made from. A joiner's bench builds pegged tables, chairs, beds, stools and drawers from loaded wood and dowels, and takes any new joinery furniture added to its list.",
+      "summary": "The tool assembly workbench makes nine tools from anvil-forged or stone heads and can rehaft a worn tool. A bowyer's bench makes bows whose draw comes from the stave, the string and a bone-and-sinew backing, including a new composite bow. An armourer's bench fits armour to its wearer so they move more easily in it, and rebuilds worn armour with the metal it was made from. A joiner's bench builds pegged tables, chairs, beds, stools and drawers from loaded wood and dowels, takes any new joinery furniture added to its list, and builds furniture up from a base, such as a stool upgraded into a chair.",
       "status": "completed",
       "availability": "unverified",
       "availability_note": "Merged: tool heads and rehafting, the bowyer's bench and composite bow, the armourer's bench and the joiner's bench, with Crafting, Weapons and Armor guides on the wiki. Not yet checked in a live game.",
@@ -3674,6 +3674,16 @@
           "repository": "Civ13/Civ13",
           "number": 8957,
           "label": "Help re-pin for the crafting guide"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8983,
+          "label": "Stool-to-chair upgrade"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1241,
+          "label": "Stool-to-chair upgrade guide"
         }
       ]
     },
