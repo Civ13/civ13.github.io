@@ -3595,11 +3595,11 @@
     },
     {
       "id": "crafting-benches",
-      "title": "Crafting benches: tool heads, the bowyer and the armourer",
-      "summary": "The tool assembly workbench makes nine tools from anvil-forged or stone heads and can rehaft a worn tool. A bowyer's bench makes bows whose draw comes from the stave, the string and a bone-and-sinew backing, including a new composite bow. An armourer's bench fits armour to its wearer so they move more easily in it, and rebuilds worn armour with the metal it was made from.",
+      "title": "Crafting benches: tool heads, the bowyer, the armourer and the joiner",
+      "summary": "The tool assembly workbench makes nine tools from anvil-forged or stone heads and can rehaft a worn tool. A bowyer's bench makes bows whose draw comes from the stave, the string and a bone-and-sinew backing, including a new composite bow. An armourer's bench fits armour to its wearer so they move more easily in it, and rebuilds worn armour with the metal it was made from. A joiner's bench builds pegged tables, chairs, beds, stools and drawers from loaded wood and dowels, and takes any new joinery furniture added to its list.",
       "status": "completed",
       "availability": "unverified",
-      "availability_note": "Merged: tool heads and rehafting, the bowyer's bench and composite bow, and the armourer's bench, with Crafting, Weapons and Armor guides on the wiki. Not yet checked in a live game.",
+      "availability_note": "Merged: tool heads and rehafting, the bowyer's bench and composite bow, the armourer's bench and the joiner's bench, with Crafting, Weapons and Armor guides on the wiki. Not yet checked in a live game.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -3608,13 +3608,22 @@
           "label": "Armourer's bench",
           "state": "merged",
           "merge_sha": "195e89d74c9d9d4781e8961531d87d70784519b6"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8950,
+          "role": "implementation",
+          "label": "Joiner's bench",
+          "state": "merged",
+          "merge_sha": "24ad8708e6f406ce44afecd8cdeab6eb41c56d06"
         }
       ],
       "completion": {
         "acceptance_verified": true,
-        "basis": "Val asked to expand the tool bench or add similar benches and chose all three benches (2026-12-01), then approved the armourer's bench plan with its recommendations. The merged PRs listed here, ending with Civ13/Civ13#8290, cover all three.",
+        "basis": "Val asked to expand the tool bench or add similar benches and chose all three benches (2026-12-01), then approved the armourer's bench plan with its recommendations. The merged PRs listed here, ending with Civ13/Civ13#8290, cover all three. Val then asked for a furniture crafting table for joinery furniture (2026-12-06), built in Civ13/Civ13#8950.",
         "required_prs": [
-          "Civ13/Civ13#8290"
+          "Civ13/Civ13#8290",
+          "Civ13/Civ13#8950"
         ]
       },
       "references": [
@@ -3647,6 +3656,16 @@
           "repository": "Civ13/Civ13",
           "number": 8292,
           "label": "Help re-pin for the armour and crafting guides"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1231,
+          "label": "Joiner's bench guide"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8957,
+          "label": "Help re-pin for the crafting guide"
         }
       ]
     },
