@@ -3825,7 +3825,7 @@
     {
       "id": "poisons-coatings",
       "title": "Poisons and weapon coatings",
-      "summary": "Poisons from plants, venom, minerals and chemicals can coat blades and arrows or go into food and drink. Poison plants grow from seed and spores, and venomous snakes and poison frogs can be kept and bred for venom. Antidotes, handbook signs, lab tests and residue swabs name them, and the findings can serve as court evidence.",
+      "summary": "Poisons from plants, venom, minerals and chemicals can coat blades and arrows or go into food and drink. Poison plants, including the castor oil plant and its ricin, grow from seed and spores, and venomous snakes and poison frogs can be kept and bred for venom. Antidotes, handbook signs, lab tests and residue swabs name them, and the findings can serve as court evidence.",
       "status": "completed",
       "availability": "unverified",
       "availability_note": "Merged: poisons and their sources, farmed poison plants, kept snakes and frogs, weapon coatings, poisoned food and drink, antidotes and treatment, poison detection and lab reports as court evidence, with a Guide to Poisons on the wiki. Not yet checked in a live game.",
@@ -3885,6 +3885,14 @@
           "label": "Kept snakes and poison frogs",
           "state": "merged",
           "merge_sha": "028a01f7df1f9629eb6e1786f8b4f74f690a96a8"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9045,
+          "role": "implementation",
+          "label": "Castor beans and ricin",
+          "state": "merged",
+          "merge_sha": "be1bd4394f2ce356d53edea8499167c7fc3bdf8d"
         }
       ],
       "completion": {
@@ -3918,6 +3926,16 @@
           "repository": "Civ13/Civ13",
           "number": 9023,
           "label": "Help re-pin for the farming and keeping sections"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1253,
+          "label": "Guide to Poisons: castor oil plant and ricin"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9046,
+          "label": "Help re-pin for castor and ricin"
         }
       ]
     },
