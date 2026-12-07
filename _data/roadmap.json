@@ -4876,6 +4876,38 @@
       ]
     },
     {
+      "id": "squad-camera",
+      "title": "Squad camera: watch a teammate's helmet camera",
+      "summary": "Anyone wearing headgear with a helmet camera fitted can open a small picture in the corner of the screen that shows what a teammate's camera sees, while still moving and fighting. Switch it on and off from the hat or helmet, and step through your fire team, your squad and the rest of your side with the arrows or a click on the picture. It shows only what that teammate can see, dark places stay dark, and the label names whose camera is up. The officer's overwatch laptop works as before.",
+      "status": "completed",
+      "availability": "unverified",
+      "availability_note": "Merged with the Team Combat guide on the wiki. Not yet checked in a live game.",
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9133,
+          "role": "implementation",
+          "label": "Squad camera picture, controls and tests",
+          "state": "merged",
+          "merge_sha": "cc7557b0608c970a100e90f2661262bf3501986e"
+        }
+      ],
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "The squad camera Val asked for on 2026-12-07 (a picture toggled on and off and between team members) is merged in the PR listed here.",
+        "required_prs": [
+          "Civ13/Civ13#9133"
+        ]
+      },
+      "references": [
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1261,
+          "label": "Team Combat guide: squad camera"
+        }
+      ]
+    },
+    {
       "id": "steam-release",
       "title": "Civ13 on Steam",
       "summary": "Install and play Civ13 through Steam. Steam installs the Civ13 launcher, and the first time you click Play the launcher's Set up BYOND step downloads the official BYOND installer straight from byond.com, checks it against the checksum built into the launcher and runs it with the normal installer prompts. Installing BYOND by hand stays an option.",
