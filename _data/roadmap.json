@@ -386,10 +386,10 @@
     {
       "id": "modular-aircraft",
       "title": "Aircraft that take off and land",
-      "summary": "Build aircraft from parts, taxi down runways and fly over the map, seeing the ground below and casting a shadow. Hangars and research let players build planes, helicopters and jets with bombs, guns and parachutes. Every runway shows up in the ILS, the autopilot flies approaches down to a landing, and flight plans fly runway to runway across lands.",
+      "summary": "Build aircraft from parts, taxi down runways and fly over the map, seeing the ground below and casting a shadow. Hangars and research let players build planes, helicopters and jets with bombs, guns and parachutes. Every runway shows up in the ILS, the autopilot flies approaches down to a landing, and flight plans fly runway to runway across lands. Pop-out cockpit displays show the flight instruments, the ILS and the autopilot.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Merged: hangars and research make planes, helicopters and jets buildable by players, with bombs, a nose gun, bailing out with a craftable parachute pack, and a 40mm anti-aircraft gun whose flak reaches planes at cruise height. Runway approaches in the ILS, autopilot landings and runway-to-runway flight plans across lands are merged. Not yet checked in a live game. See Guide to Aircraft.",
+      "availability_note": "Merged: hangars and research make planes, helicopters and jets buildable by players, with bombs, a nose gun, bailing out with a craftable parachute pack, and a 40mm anti-aircraft gun whose flak reaches planes at cruise height. Runway approaches in the ILS, autopilot landings and runway-to-runway flight plans across lands are merged, and so are pop-out cockpit displays (FLIGHT, ILS and AUTO pages). Not yet checked in a live game. See Guide to Aircraft.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -414,6 +414,14 @@
           "label": "Runway ILS, autopilot landings and flight plans",
           "state": "merged",
           "merge_sha": "931121173220b272ce91276162974315a28a26f6"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9156,
+          "role": "implementation",
+          "label": "Cockpit displays: FLIGHT, ILS and AUTO",
+          "state": "merged",
+          "merge_sha": "9fc782b87583970df24887fba53684d68636017e"
         }
       ],
       "completion": null
