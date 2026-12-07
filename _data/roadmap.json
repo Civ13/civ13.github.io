@@ -4966,7 +4966,7 @@
       "summary": "Vehicles get optional multi-function displays: bigger instrument windows that open beside the game and can be dragged onto a second monitor, each turning between pages with keys that work the controls. Ships and boats have helm, hull, watch and chart pages; cars, trucks and tanks have driving, hull, gunnery and crew pages by seat; airships have helm and gas cell pages; submarines and the personal submersible have dive pages; trains and aircraft have their own.",
       "status": "completed",
       "availability": "unverified",
-      "availability_note": "Merged: the shared display frame with the train pages, then ship and boat helm displays, crew displays for cars, trucks, APCs and tanks, airship helm displays, and dive displays for submarines and the personal submersible. Not yet checked in a live game. See Guide to Boats, Guide to Tanks and Guide to Aircraft.",
+      "availability_note": "Merged: the shared display frame with the train pages (driving, line ahead, stopping and the train list), then ship and boat helm displays, crew displays for cars, trucks, APCs and tanks, airship helm displays, and dive displays for submarines and the personal submersible. Not yet checked in a live game. See Guide to Trains, Guide to Boats, Guide to Tanks and Guide to Aircraft.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -4975,6 +4975,22 @@
           "label": "Shared vehicle display frame with train DRIVE and LINE",
           "state": "merged",
           "merge_sha": "5e4ab1955de18ed3c147d458aab2856a21329712"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9148,
+          "role": "implementation",
+          "label": "Train STOP page for buffering up and station stops",
+          "state": "merged",
+          "merge_sha": "23fa91246b4b9db2ac737fd30e7a42ef68fa88ea"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9152,
+          "role": "implementation",
+          "label": "Train TRAIN page and the guard's journal",
+          "state": "merged",
+          "merge_sha": "e533d69ba275c2841d001c5625a1267b41fb68ad"
         },
         {
           "repository": "Civ13/Civ13",
@@ -5014,6 +5030,8 @@
         "basis": "Val asked on 2026-12-07 for MFDs on every vehicle where they make sense. The ship, car and tank, airship and diving displays are merged in the PRs listed here; trains and aircraft have theirs from their own work.",
         "required_prs": [
           "Civ13/Civ13#9144",
+          "Civ13/Civ13#9148",
+          "Civ13/Civ13#9152",
           "Civ13/Civ13#9157",
           "Civ13/Civ13#9162",
           "Civ13/Civ13#9166",
@@ -5025,6 +5043,11 @@
           "repository": "Civ13/civ13-wiki",
           "number": 1268,
           "label": "Vehicle displays in the Boats, Tanks and Aircraft guides"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1271,
+          "label": "Cab displays in the Guide to Trains"
         }
       ]
     },
