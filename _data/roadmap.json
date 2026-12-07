@@ -184,10 +184,10 @@
     {
       "id": "orbital-stations",
       "title": "Rockets and space stations in orbit",
-      "summary": "Launch into orbit from 1969 with modular rockets drawn on a sheet, built on steel, aluminium, titanium or composite frames with strap-on boosters, and capsules; work outside on EVA with handholds and safety tethers, and found a station through a launch complex project, as the starter layout or a station you plan yourself. Every station has a docking airlock: a rocket's crew choose a free port that welcomes them before launch, dock against the hatch and walk aboard, and either side can bar the port. Stations grow with modular pods, extra decks and upkeep, with reusable rockets and wider station networks from 2026.",
+      "summary": "Launch into orbit from 1969 with modular rockets drawn on a sheet, built on steel, aluminium, titanium or composite frames with strap-on boosters, and capsules; work outside on EVA with handholds and safety tethers, and found a station through a launch complex project, as the starter layout or a station you plan yourself. Every station has a docking airlock: a rocket's crew choose a free port that welcomes them before launch, dock against the hatch and walk aboard, and either side can bar the port. Pods and satellites turn to any angle and drift; magboots let you fly a pod, and stations hold their facing with RCS jets and gyroscopes. Stations grow with modular pods, extra decks and upkeep, with reusable rockets and wider station networks from 2026.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Merged: orbital flight, EVA, starter stations, module pods and docking, the station designer, rockets docking at station ports, spacecraft with up to four decks and a spacecraft planner that checks a plan and builds to it. Docking spacecraft built in orbit firmly to a station is still to come. Not yet checked in a live game.",
+      "availability_note": "Merged: orbital flight, EVA, starter stations, module pods and docking, the station designer, rockets docking at station ports, spacecraft with up to four decks and a spacecraft planner that checks a plan and builds to it. Also merged: pods and satellites at any angle with drift, magboots, the turning sky, and station attitude hold. Docking spacecraft built in orbit firmly to a station is still to come. Not yet checked in a live game.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -236,6 +236,54 @@
           "label": "Titanium and composite rocket frames, built boosters",
           "state": "merged",
           "merge_sha": "cbb26f828751cffd0b60cf12da5ded358fb7897b"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9075,
+          "role": "implementation",
+          "label": "Free-angle headings and pixel drift in orbit",
+          "state": "merged",
+          "merge_sha": "1241972fa6f4195ab8016f57eabef64ed4a8e401"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9080,
+          "role": "implementation",
+          "label": "Pods at any angle, flown in magboots",
+          "state": "merged",
+          "merge_sha": "90735eab9c58758cb344af94e584231eba9ed32a"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9082,
+          "role": "implementation",
+          "label": "Satellites as objects in orbit",
+          "state": "merged",
+          "merge_sha": "ef1ba71b606303bb62e904294bd39427beac3c15"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9084,
+          "role": "implementation",
+          "label": "Station attitude hold, RCS jets and gyroscopes",
+          "state": "merged",
+          "merge_sha": "767b644fa4ba0e1c218bdc04150861b0f00e1910"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9087,
+          "role": "implementation",
+          "label": "Turning sky and compass",
+          "state": "merged",
+          "merge_sha": "f047c8340869458d36dcbc374baacc9982f83111"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9098,
+          "role": "implementation",
+          "label": "Craftable magboots",
+          "state": "merged",
+          "merge_sha": "51ecf650903af525471478f1733d59b0fc5a72d8"
         }
       ],
       "completion": null,
@@ -264,6 +312,11 @@
           "repository": "Civ13/civ13-wiki",
           "number": 1210,
           "label": "Rockets guide: frames and boosters"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1260,
+          "label": "Space Stations guide: pods, magboots, attitude hold"
         }
       ]
     },
