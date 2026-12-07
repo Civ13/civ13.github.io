@@ -1004,6 +1004,22 @@
           "label": "Animals move freely near players",
           "state": "merged",
           "merge_sha": "2143aad52426734d8773fec5eeb1a1412d8a8eaf"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9131,
+          "role": "implementation",
+          "label": "Free steering for one-tile vehicles",
+          "state": "merged",
+          "merge_sha": "c7ddf572dc63139760af22b01fd81b99add3a971"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9135,
+          "role": "implementation",
+          "label": "Riders stay on their seats as vehicles turn",
+          "state": "merged",
+          "merge_sha": "971d0c40564939d9bc6bc79ea1366c1eb1654a88"
         }
       ],
       "completion": {
