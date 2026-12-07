@@ -2977,6 +2977,104 @@
       "references": []
     },
     {
+      "id": "armour-parts-matchups",
+      "title": "Armour from parts, crafting quality and armour matchups",
+      "summary": "Lamellar is laced by hand from leather or metal lames, mail is riveted from forged rings and rivets, and a gambeson, coat of plates and brigandine are made from parts, so leather samurai armour is no longer the easy default. Crafted work carries its maker's skill: better crafters make armour and tools that protect a little more and wear more slowly, and the best make masterworks. Designs have small strengths and weaknesses of their own, swords and polearms switch between slashing, thrusting and bashing to beat the armour in front of them, and armour against guns is soft, steel or ceramic, each best against different rounds. Worn lamellar can be re-laced by hand.",
+      "status": "completed",
+      "availability": "unverified",
+      "availability_note": "Merged with the Armor guide on the wiki. Not yet checked in a live game.",
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8987,
+          "role": "implementation",
+          "label": "Crafting quality from the maker's skill",
+          "state": "merged",
+          "merge_sha": "5574dc6141accaf8e9a493aac86d7df751bae6a8"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9005,
+          "role": "implementation",
+          "label": "Lamellar laced by hand from lames",
+          "state": "merged",
+          "merge_sha": "2f28c304f123503b4621c03a029b0cd4801c9ba1"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9021,
+          "role": "implementation",
+          "label": "Mail riveted by hand from rings and rivets",
+          "state": "merged",
+          "merge_sha": "07a0ffa09b55057e2a07183c9c460c7bee36b0bf"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9029,
+          "role": "implementation",
+          "label": "Gambeson, coat of plates and brigandine from parts",
+          "state": "merged",
+          "merge_sha": "7ae27418e9456fc33316c9316c7f2df026fccb50"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9035,
+          "role": "implementation",
+          "label": "Every bullet has a kind",
+          "state": "merged",
+          "merge_sha": "7b6bbb4b4c0cebc54726a906b3b9885e1ad3bbe6"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9039,
+          "role": "implementation",
+          "label": "Soft, steel and ceramic ballistic armour by bullet kind",
+          "state": "merged",
+          "merge_sha": "fcc85a5a58781016a7d0b619f1876cedfc028cc3"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9043,
+          "role": "implementation",
+          "label": "Attack styles: slash, thrust or bash",
+          "state": "merged",
+          "merge_sha": "30bfcecf033169e179ac955fb6d094bf744ffd56"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9047,
+          "role": "implementation",
+          "label": "Design traits per armour design",
+          "state": "merged",
+          "merge_sha": "5117d47d3cea16948ef7208cc2d372fc8ce4badf"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9053,
+          "role": "implementation",
+          "label": "Re-lace worn lamellar by hand",
+          "state": "merged",
+          "merge_sha": "c8aea01e01dc415a7e6f334eced04f2d9852eaa7"
+        }
+      ],
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Both armour plans Val approved on 2026-12-06 are merged in the PRs listed here.",
+        "required_prs": [
+          "Civ13/Civ13#8987",
+          "Civ13/Civ13#9005",
+          "Civ13/Civ13#9021",
+          "Civ13/Civ13#9029",
+          "Civ13/Civ13#9035",
+          "Civ13/Civ13#9039",
+          "Civ13/Civ13#9043",
+          "Civ13/Civ13#9047",
+          "Civ13/Civ13#9053"
+        ]
+      },
+      "references": []
+    },
+    {
       "id": "resin-materials",
       "title": "Resins, silk and modern fabrics",
       "summary": "Players tap pines for resin and trees for lacquer, raise silkworms for silk, and coat cloth into tarred canvas, oilcloth, waxed cloth and rubberised cloth that shed rain. Spirit varnish brushes a finish that slows wear. Later the bakelizer cooks phenolic resin for pressed resin laminate and spins nylon thread for nylon cloth, epoxy binds glass cloth into fiberglass and aramid laminate, and a resin 3D printer prints parts from photopolymer resin. Resin laminate and steel make the First World War body armor.",
