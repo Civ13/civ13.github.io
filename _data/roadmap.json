@@ -4961,6 +4961,74 @@
       ]
     },
     {
+      "id": "vehicle-displays",
+      "title": "Pop-out vehicle displays",
+      "summary": "Vehicles get optional multi-function displays: bigger instrument windows that open beside the game and can be dragged onto a second monitor, each turning between pages with keys that work the controls. Ships and boats have helm, hull, watch and chart pages; cars, trucks and tanks have driving, hull, gunnery and crew pages by seat; airships have helm and gas cell pages; submarines and the personal submersible have dive pages; trains and aircraft have their own.",
+      "status": "completed",
+      "availability": "unverified",
+      "availability_note": "Merged: the shared display frame with the train pages, then ship and boat helm displays, crew displays for cars, trucks, APCs and tanks, airship helm displays, and dive displays for submarines and the personal submersible. Not yet checked in a live game. See Guide to Boats, Guide to Tanks and Guide to Aircraft.",
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9144,
+          "role": "implementation",
+          "label": "Shared vehicle display frame with train DRIVE and LINE",
+          "state": "merged",
+          "merge_sha": "5e4ab1955de18ed3c147d458aab2856a21329712"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9157,
+          "role": "implementation",
+          "label": "Ship and boat helm displays: HELM, HULL, WATCH, CHART",
+          "state": "merged",
+          "merge_sha": "ee6006a290571726bcb16a19c2ba6c97e7c51f89"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9162,
+          "role": "implementation",
+          "label": "Crew displays for cars, trucks, APCs and tanks",
+          "state": "merged",
+          "merge_sha": "eb905b0d96a59db97ece3eb520ba3aeee93b952b"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9166,
+          "role": "implementation",
+          "label": "Airship helm displays: HELM, GAS",
+          "state": "merged",
+          "merge_sha": "ba30130fdbcf775d92e0572843e190ac97196402"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9170,
+          "role": "implementation",
+          "label": "Dive displays for submarines and the personal submersible",
+          "state": "merged",
+          "merge_sha": "f03344d0edd089d85357aadacfe35b6b0da27240"
+        }
+      ],
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Val asked on 2026-12-07 for MFDs on every vehicle where they make sense. The ship, car and tank, airship and diving displays are merged in the PRs listed here; trains and aircraft have theirs from their own work.",
+        "required_prs": [
+          "Civ13/Civ13#9144",
+          "Civ13/Civ13#9157",
+          "Civ13/Civ13#9162",
+          "Civ13/Civ13#9166",
+          "Civ13/Civ13#9170"
+        ]
+      },
+      "references": [
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1268,
+          "label": "Vehicle displays in the Boats, Tanks and Aircraft guides"
+        }
+      ]
+    },
+    {
       "id": "steam-release",
       "title": "Civ13 on Steam",
       "summary": "Install and play Civ13 through Steam. Steam installs the Civ13 launcher, and the first time you click Play the launcher's Set up BYOND step downloads the official BYOND installer straight from byond.com, checks it against the checksum built into the launcher and runs it with the normal installer prompts. Installing BYOND by hand stays an option.",
