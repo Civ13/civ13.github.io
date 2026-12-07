@@ -4525,6 +4525,111 @@
       ]
     },
     {
+      "id": "steam-and-nuclear-power",
+      "title": "Steam and nuclear power",
+      "summary": "Power stations the way they were really built: a heat source fires a boiler, and its steam drives engines, turbines and turbo-alternators. Boilers take heat from furnaces, fireboxes, geothermal wells and reactors, need feedwater, and can boil dry, scale up or burst. Six reactors span 1943 to 2026, from the graphite pile through gas-cooled, heavy water and light water reactors to research reactors and compact sealed cores, with fuel that lasts from ten days to eighteen months of running. The fuel cycle runs from uranium ore to yellowcake, enrichment to reactor grade and canned fuel, with spent fuel pools, dry casks and meltdowns that scatter debris. Naval reactor plants drive ships and submarines, and modern factories draw enough power to make a reactor worth building.",
+      "status": "completed",
+      "availability": "unverified",
+      "availability_note": "Merged: boilers and steam lines, turbines, early steam engines, all six reactors with their fuel cycle, naval reactor plants on ship designs and higher power draws for modern factory machines, with the Steam & Nuclear Power guide on the wiki. Not yet checked in a live game.",
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9003,
+          "role": "implementation",
+          "label": "Boilers, steam lines and condensers",
+          "state": "merged",
+          "merge_sha": "77a49f6909ef0fddd6051f2ab61abc5a734651f2"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9020,
+          "role": "implementation",
+          "label": "Turbo-alternator, steam turbine, cooling tower, geothermal well and supercritical boiler",
+          "state": "merged",
+          "merge_sha": "4c886e3b002ff658c0a20eeeb72a20fac7148ee3"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9031,
+          "role": "implementation",
+          "label": "Atmospheric engine and beam engine",
+          "state": "merged",
+          "merge_sha": "10402b9778f6e8eff7146f7dbe2284ec498c0790"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9038,
+          "role": "implementation",
+          "label": "Graphite pile, uranium fuel cycle, spent fuel and meltdowns",
+          "state": "merged",
+          "merge_sha": "8af1cec10b378226dc0bbcf29ef16e281930b1c9"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9041,
+          "role": "implementation",
+          "label": "Gas-cooled and heavy water reactors",
+          "state": "merged",
+          "merge_sha": "1342de99be4c821332fa1027313bfd22f33e5788"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9048,
+          "role": "implementation",
+          "label": "Light water reactor and uranium enrichment",
+          "state": "merged",
+          "merge_sha": "28a5d574f2cc299123023f11ee702aa420c3af8a"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9051,
+          "role": "implementation",
+          "label": "Research reactor and isotope heat sources",
+          "state": "merged",
+          "merge_sha": "55b76ddb38c4a0cae1fccdd1e0d662c6287acb87"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9054,
+          "role": "implementation",
+          "label": "Compact sealed reactor and naval reactor plant",
+          "state": "merged",
+          "merge_sha": "8fd765b3988f3ea23a3572474c2a0c6c0914d861"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9058,
+          "role": "implementation",
+          "label": "Modern factory machines draw more power",
+          "state": "merged",
+          "merge_sha": "2452f3b1dcbe07f63387633f43e55457f64c17fa"
+        }
+      ],
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Val approved the nuclear and steam power plan, and the extra PR raising modern machines' power draw, on 2026-12-06; the merged PRs listed here cover all of it.",
+        "required_prs": [
+          "Civ13/Civ13#9003",
+          "Civ13/Civ13#9020",
+          "Civ13/Civ13#9031",
+          "Civ13/Civ13#9038",
+          "Civ13/Civ13#9041",
+          "Civ13/Civ13#9048",
+          "Civ13/Civ13#9051",
+          "Civ13/Civ13#9054",
+          "Civ13/Civ13#9058"
+        ]
+      },
+      "availability_evidence": null,
+      "references": [
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1255,
+          "label": "Steam & Nuclear Power guide"
+        }
+      ]
+    },
+    {
       "id": "steam-release",
       "title": "Civ13 on Steam",
       "summary": "Install and play Civ13 through Steam. Steam installs the Civ13 launcher, and the first time you click Play the launcher's Set up BYOND step downloads the official BYOND installer straight from byond.com, checks it against the checksum built into the launcher and runs it with the normal installer prompts. Installing BYOND by hand stays an option.",
