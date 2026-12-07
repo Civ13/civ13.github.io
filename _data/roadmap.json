@@ -4728,6 +4728,101 @@
       ]
     },
     {
+      "id": "component-wear-repairs",
+      "title": "Component-level wear and part-by-part repairs",
+      "summary": "Everything built from parts wears part by part, so a repair means replacing the one piece that gave out. Machines, carts, locks, closers, clocks, traps, power tools and hand-worked pumps wear the parts that do their work, and fat or oil greases gears, shafts, bushings and wheels. Hafted tools wear head, handle and lashing apart and are re-lashed by hand. Guns wear their action and feed too, and a worn one stops without losing the round. Armour built from parts is refitted with fresh lames, rings and rivets. Pegged furniture works loose: a chair loses its back and leaves its stool, a table sheds its top, and a dowel set re-pegs them. Engines can be retrofitted into a sister type. Who made and fitted a part decides how long it lasts.",
+      "status": "completed",
+      "availability": "unverified",
+      "availability_note": "Merged with the Repairs & Wear guide on the wiki. Not yet checked in a live game.",
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8982,
+          "role": "implementation",
+          "label": "Part slots, wear and fitting parts by hand",
+          "state": "merged",
+          "merge_sha": "d36b66442c15987352a172b034cb88c7d8aacdbf"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8989,
+          "role": "implementation",
+          "label": "Workshop machines and greasing",
+          "state": "merged",
+          "merge_sha": "489b29f2bd8112a9c7c034b5b31e7503f91fb5db"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 8995,
+          "role": "implementation",
+          "label": "Carts, locks, closers, clocks, traps, power tools and hand-worked machines",
+          "state": "merged",
+          "merge_sha": "d5f12454050f965803d04e40aef9d295aca87daf"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9067,
+          "role": "implementation",
+          "label": "Tool head, handle and lashing wear apart",
+          "state": "merged",
+          "merge_sha": "285f3f52dde632521e404dca4c1c97b51c824a19"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9069,
+          "role": "implementation",
+          "label": "Gun action and feed wear and stoppages",
+          "state": "merged",
+          "merge_sha": "0c15159f99914d08907821bb821b0cafac32c549"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9071,
+          "role": "implementation",
+          "label": "Armour refitted from fresh parts",
+          "state": "merged",
+          "merge_sha": "0f8407427e7aec146faadd0a673cb82321dd5b3a"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9073,
+          "role": "implementation",
+          "label": "Pegged furniture wears at its joints",
+          "state": "merged",
+          "merge_sha": "8d8b4e34f2b8e354b1aeaaff8615979ef3991271"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9074,
+          "role": "implementation",
+          "label": "Engine retrofits by swapping fuel and valve parts",
+          "state": "merged",
+          "merge_sha": "fc143179fc367cd059be2c31b84365f213b6b83c"
+        }
+      ],
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "The component-wear plan Val approved on 2026-12-06, with grease maintenance and the armour, furniture and retrofit additions, is merged in the PRs listed here.",
+        "required_prs": [
+          "Civ13/Civ13#8982",
+          "Civ13/Civ13#8989",
+          "Civ13/Civ13#8995",
+          "Civ13/Civ13#9067",
+          "Civ13/Civ13#9069",
+          "Civ13/Civ13#9071",
+          "Civ13/Civ13#9073",
+          "Civ13/Civ13#9074"
+        ]
+      },
+      "references": [
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1259,
+          "label": "Repairs & Wear guide"
+        }
+      ]
+    },
+    {
       "id": "steam-release",
       "title": "Civ13 on Steam",
       "summary": "Install and play Civ13 through Steam. Steam installs the Civ13 launcher, and the first time you click Play the launcher's Set up BYOND step downloads the official BYOND installer straight from byond.com, checks it against the checksum built into the launcher and runs it with the normal installer prompts. Installing BYOND by hand stays an option.",
