@@ -184,10 +184,10 @@
     {
       "id": "orbital-stations",
       "title": "Rockets and space stations in orbit",
-      "summary": "Launch into orbit from 1969 with modular rockets drawn on a sheet, built on steel, aluminium, titanium or composite frames with strap-on boosters, and capsules; work outside on EVA with handholds and safety tethers, and found a station through a launch complex project, as the starter layout or a station you plan yourself. Every station has a docking airlock: a rocket's crew choose a free port that welcomes them before launch, dock against the hatch and walk aboard, and either side can bar the port. Pods and satellites turn to any angle and drift; magboots let you fly a pod, and stations hold their facing with RCS jets and gyroscopes. Stations grow with modular pods, extra decks and upkeep, with reusable rockets and wider station networks from 2026.",
+      "summary": "Launch into orbit from 1969 with modular rockets drawn on a sheet, built on steel, aluminium, titanium or composite frames with strap-on boosters, and capsules; work outside on EVA with handholds and safety tethers, and found a station through a launch complex project, as the starter layout or a station you plan yourself. Every station has a docking airlock: a rocket's crew choose a free port that welcomes them before launch, dock against the hatch and walk aboard, and either side can bar the port. Pods and satellites turn to any angle and drift; magboots let you fly a pod, and stations hold their facing with RCS jets and gyroscopes. Pods and spacecraft have a docking view and on-screen instrument panels, and a spacecraft can hard dock to a station port so crews walk across. Stations grow with modular pods, extra decks and upkeep, with reusable rockets and wider station networks from 2026.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Merged: orbital flight, EVA, starter stations, module pods and docking, the station designer, rockets docking at station ports, spacecraft with up to four decks and a spacecraft planner that checks a plan and builds to it. Also merged: pods and satellites at any angle with drift, magboots, the turning sky, and station attitude hold. Docking spacecraft built in orbit firmly to a station is still to come. Not yet checked in a live game.",
+      "availability_note": "Merged: orbital flight, EVA, starter stations, module pods and docking, the station designer, rockets docking at station ports, spacecraft with up to four decks and a spacecraft planner that checks a plan and builds to it. Also merged: pods and satellites at any angle with drift, magboots, the turning sky, and station attitude hold. Also merged: the docking view, helm and pod instrument panels, and spacecraft hard docking to station ports. Not yet checked in a live game.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -284,6 +284,30 @@
           "label": "Craftable magboots",
           "state": "merged",
           "merge_sha": "51ecf650903af525471478f1733d59b0fc5a72d8"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9129,
+          "role": "implementation",
+          "label": "Docking view for pods and spacecraft",
+          "state": "merged",
+          "merge_sha": "3dcdcf91488ce0317cfc724f2ee5310f448ae161"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9136,
+          "role": "implementation",
+          "label": "Helm and pod instrument panels",
+          "state": "merged",
+          "merge_sha": "b14a859a647ef5b545c30b8db958d93e08fb8edb"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9139,
+          "role": "implementation",
+          "label": "Spacecraft hard docking to station ports",
+          "state": "merged",
+          "merge_sha": "bc0f1e4bca8911cc5f41f554dbdc449f5f79be27"
         }
       ],
       "completion": null,
@@ -317,6 +341,11 @@
           "repository": "Civ13/civ13-wiki",
           "number": 1260,
           "label": "Space Stations guide: pods, magboots, attitude hold"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1264,
+          "label": "Space Stations guide: docking view, instrument panels, hard docking"
         }
       ]
     },
