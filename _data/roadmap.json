@@ -1024,7 +1024,7 @@
       "summary": "Smooth walking, diagonal moves, prone crawling, vendor NPCs and pulling crates and stacks, without changing movement speed or costs.",
       "status": "completed",
       "availability": "unverified",
-      "availability_note": "Player, crawl, vendor and pulling movement are merged and on by default, and wild animals move freely while a player is near them.",
+      "availability_note": "Player, crawl, vendor and pulling movement are merged and on by default, and wild animals move freely while a player is near them. Bikes, motorcycles, rafts, cars, trucks, buses and tanks steer to any angle and slide along walls.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -1057,6 +1057,38 @@
           "label": "Riders stay on their seats as vehicles turn",
           "state": "merged",
           "merge_sha": "971d0c40564939d9bc6bc79ea1366c1eb1654a88"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9154,
+          "role": "implementation",
+          "label": "Tank-style keys for free steering",
+          "state": "merged",
+          "merge_sha": "fd3218d32b500af5873222e7440065ddd718414c"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9191,
+          "role": "implementation",
+          "label": "Corner sliding for one-tile vehicles",
+          "state": "merged",
+          "merge_sha": "2b079a115dde13c3e4cff4a40fb10077156050e4"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9193,
+          "role": "implementation",
+          "label": "Free steering for cars, trucks, buses and tanks",
+          "state": "merged",
+          "merge_sha": "49b25734be614f4e62623f81c25630a3f850fbf1"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9197,
+          "role": "implementation",
+          "label": "Corner sliding for cars, trucks, buses and tanks",
+          "state": "merged",
+          "merge_sha": "48a860599b9d006c1a758626ab6722f34cfb7b33"
         }
       ],
       "completion": {
