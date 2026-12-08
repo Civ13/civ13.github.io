@@ -1834,7 +1834,7 @@
       "summary": "Sail between ocean maps, build and maintain offshore oil rigs, and build submarines and underwater bases with pressure, air, flooding and power.",
       "status": "completed",
       "availability": "unverified",
-      "availability_note": "Merged: voyages between lands on the world chart, plotted from sea charts, with rations, storms and sightings; offshore oil from survey to export; underwater bases on Gaia with watertight hatches, moon pools, airlocks, bilge pumps and shore power by subsea cable; watertight compartments, and slipway steel hulls that dive as submarines and are hunted with hydrophones and depth charges. Divers meet seabed predators, a two-seat personal submersible docks in a moon pool or a large submarine's bay, a cable drum lays subsea cable, and interconnector stations trade power and carry mail between lands. See Guide to Underwater Bases and Guide to Boats.",
+      "availability_note": "Merged: voyages between lands on the world chart, plotted from sea charts, with rations, storms and sightings; offshore oil from survey to export; underwater bases on Gaia with watertight hatches, moon pools, airlocks, bilge pumps and shore power by subsea cable; watertight compartments, and slipway steel hulls that dive as submarines and are hunted with hydrophones and depth charges. Divers meet seabed predators, a two-seat personal submersible docks in a moon pool or a large submarine's bay, a cable drum lays subsea cable, and interconnector stations trade power and carry mail between lands. Built hulls dive with decks above and below her main deck: each sealed deck keeps its own air, water runs down open hatches between decks, watertight hatches and scuttles shut decks off, a periscope on her highest deck shows the surface, divers and docking collars work from any deck, and a berth can add a deck at a time, each dearer than the last. See Guide to Underwater Bases and Guide to Boats.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -2040,6 +2040,46 @@
           "repository": "Civ13/civ13-wiki",
           "number": 1149,
           "label": "Guide: carrying a personal submersible"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9210,
+          "label": "Submarine decks: sealed storeys dive"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9215,
+          "label": "Submarine decks: air per deck and watertight hatches"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9221,
+          "label": "Water between storeys"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9226,
+          "label": "Submarine periscope"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9229,
+          "label": "Lock-out and docking from any deck"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9232,
+          "label": "Add a storey at a berth"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9295,
+          "label": "Periscope and watertight hatch sprites"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1282,
+          "label": "Guide: decks above and below a submarine"
         }
       ]
     },
