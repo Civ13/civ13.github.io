@@ -1236,10 +1236,10 @@
     {
       "id": "diet-preferences-and-food-discovery",
       "title": "Diet, preferences and food discovery",
-      "summary": "Balanced meals build nutrient reserves and energy, characters learn hidden tastes, and varied recipes pay off. Food is counted in calories: a body stores days of energy, hard work burns it and sleep does not, a full stomach is separate from the body's store, and going short leaves a character malnourished.",
+      "summary": "Balanced meals build nutrient reserves and energy, characters learn hidden tastes, and varied recipes pay off. Food is counted in calories: a body stores days of energy, hard work burns it and sleep does not, a full stomach is separate from the body's store, and going short leaves a character malnourished. Eating well pays off: a well-fed character learns practice skills faster and tires less mining and chopping, and getting your breath back costs food.",
       "status": "completed",
       "availability": "unverified",
-      "availability_note": "Balanced diet and hidden tastes are merged, and so is the calorie rework: a calorie store, a stomach that can be stuffed, malnourishment, digestion and waste that follow what you eat, and a Body Status window. Grow lights and greenhouse climate controllers let ordinary crops grow in caves and out of season, every plantable seed has a renewable wild source, and the mild stamina penalty for a long narrow diet is on for the Nomads maps, where every nutrient group can be grown or hunted in every season. Not yet checked in a live game.",
+      "availability_note": "Balanced diet and hidden tastes are merged, and so is the calorie rework: a calorie store, a stomach that can be stuffed, malnourishment, digestion and waste that follow what you eat, and a Body Status window. Grow lights and greenhouse climate controllers let ordinary crops grow in caves and out of season, every plantable seed has a renewable wild source, and the mild stamina penalty for a long narrow diet is on for the Nomads maps, where every nutrient group can be grown or hunted in every season. Being well fed now gives up to 10% faster practice skill gain and up to 10% stamina back on finished mining and chopping, and nutrient reserves last longer. Not yet checked in a live game.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -1256,6 +1256,14 @@
           "label": "Calories, stomach and malnourishment",
           "state": "merged",
           "merge_sha": "160d237cd6d6b2db6d63ac9e52c1ba1cf9e7ba84"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9327,
+          "role": "implementation",
+          "label": "Well-fed practice and work bonuses",
+          "state": "merged",
+          "merge_sha": "9be312ac9aa2ddeb3dd16e5ce9cb32f0ba5ba206"
         }
       ],
       "completion": {
@@ -1275,6 +1283,16 @@
           "repository": "Civ13/civ13-wiki",
           "number": 1179,
           "label": "Calories, hunger and Body Status guide"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9329,
+          "label": "Refilling stamina burns calories"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1283,
+          "label": "Well fed guide"
         }
       ]
     },
