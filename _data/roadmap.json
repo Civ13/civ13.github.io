@@ -5154,6 +5154,92 @@
       ]
     },
     {
+      "id": "context-display",
+      "title": "Context Display that follows your character",
+      "summary": "One pop-out display that follows what your character is doing: the pages of the vehicle or station you work, your current work and what holds it up, the room you stand in, or the way ahead outdoors with your finds and the places you remember. Outdoors it tells you only what your character could know: a compass gives distances, a thermometer the temperature and a radio your group's marks. Your own status is one key away, and you can pin a page.",
+      "status": "completed",
+      "availability": "unverified",
+      "availability_note": "Merged: the display frame and vehicle handoff, the ROOM, TRAVEL, WORK and DOCK pages, gear-gated travel readings with remembered places, and a HUD key with an open-on-login option. Not yet checked in a live game. See Customizing Your HUD.",
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9316,
+          "role": "implementation",
+          "label": "Context Display frame: follows the vehicle you work, STATUS and PIN",
+          "state": "merged",
+          "merge_sha": "a70363383f310e4298968e7be1f79ad305389244"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9319,
+          "role": "implementation",
+          "label": "ROOM page: the room you are in, its ways out and fixtures",
+          "state": "merged",
+          "merge_sha": "b9bcb76713f5f5fac959ca5ed5610d1860955d9a"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9321,
+          "role": "implementation",
+          "label": "TRAVEL page and finds",
+          "state": "merged",
+          "merge_sha": "15829b88a2b3d6a2780a23919bef95b226375fb0"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9325,
+          "role": "implementation",
+          "label": "WORK page: timed work and the station you work",
+          "state": "merged",
+          "merge_sha": "2e5a795377471d049d13c489e91ab0cde1059853"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9331,
+          "role": "implementation",
+          "label": "Travel knowledge needs gear; remembered places",
+          "state": "merged",
+          "merge_sha": "0f9997c8945410d90ade6272957808de5259afcd"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9335,
+          "role": "implementation",
+          "label": "DOCK page for orbital pods and spacecraft helms",
+          "state": "merged",
+          "merge_sha": "1804323d441bff8e7c3d3d2cdfb42626ba1ba0c1"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9338,
+          "role": "implementation",
+          "label": "HUD key and open on login",
+          "state": "merged",
+          "merge_sha": "326832328987e741d800f12031a2936baac6b779"
+        }
+      ],
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Val asked on 2026-12-08 for one display that follows the character through vehicles, buildings, the outdoors and work, and approved all five phases; on review Val asked that travel knowledge be gated by equipment. Every phase, the gear rule and the opening options are merged in the PRs listed here.",
+        "required_prs": [
+          "Civ13/Civ13#9316",
+          "Civ13/Civ13#9319",
+          "Civ13/Civ13#9321",
+          "Civ13/Civ13#9325",
+          "Civ13/Civ13#9331",
+          "Civ13/Civ13#9335",
+          "Civ13/Civ13#9338"
+        ]
+      },
+      "references": [
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1284,
+          "label": "The context display in Customizing Your HUD"
+        }
+      ]
+    },
+    {
       "id": "steam-release",
       "title": "Civ13 on Steam",
       "summary": "Install and play Civ13 through Steam. Steam installs the Civ13 launcher, and the first time you click Play the launcher's Set up BYOND step downloads the official BYOND installer straight from byond.com, checks it against the checksum built into the launcher and runs it with the normal installer prompts. Installing BYOND by hand stays an option.",
