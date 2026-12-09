@@ -5330,10 +5330,10 @@
     {
       "id": "underground-storeys",
       "title": "Underground storeys in the rock",
-      "summary": "Dig down storey by storey under any land instead of onto separate cave levels. Below the cellars lies solid rock: cut steps with a pickaxe and break rock faces for stone and ore, with richer veins deeper down. Galleries are dark except for the lights you bring, and the rock holds the land's average yearly temperature. Natural caverns open whole when you break in, with underground pools, bats and the odd bear's den, and, very deep, lava. Earth tubes and heat pumps use the ground's steady temperature to even out a room. Later phases add oil and gas at depth, ocean depths down to the seabed, and moving existing caves and the bases in them onto storeys.",
+      "summary": "Dig down storey by storey under any land instead of onto separate cave levels. Below the cellars lies solid rock: cut steps with a pickaxe and break rock faces for stone and ore, with richer veins deeper down. Galleries are dark except for the lights you bring, and the rock holds the land's average yearly temperature. Natural caverns open whole when you break in, with underground pools, bats and the odd bear's den, and, very deep, lava. Earth tubes and heat pumps use the ground's steady temperature to even out a room. Later phases add gas at depth, ocean depths down to the seabed, and moving existing caves and the bases in them onto storeys.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Merged: rock storeys under the cellars, dug with a pickaxe, with rock faces that only appear beside dug rock, seeded ore veins by depth, rock steps, dark galleries lit only by their own lights, steady ground temperature on every storey under the ground, natural caverns with pools, deep lava and cave bats and bears, animals that take stairs, shared groundwater basins under wells and springs, brine wells and rock salt seams over salt beds, flooded passages drained with pumps, and earth tubes and heat pumps. Not yet checked in a live game. See Construction, Galleries in the rock and Keeping a building warm.",
+      "availability_note": "Merged: rock storeys under the cellars, dug with a pickaxe, with rock faces that only appear beside dug rock, seeded ore veins by depth, rock steps, dark galleries lit only by their own lights, steady ground temperature on every storey under the ground, natural caverns with pools, deep lava and cave bats and bears, animals that take stairs, shared groundwater basins under wells and springs, brine wells and rock salt seams over salt beds, flooded passages drained with pumps, oil fields at depth reached by rig tier, and earth tubes and heat pumps. Not yet checked in a live game. See Construction, Galleries in the rock, Keeping a building warm and Resource Extraction, Finding oil.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -5382,6 +5382,14 @@
           "label": "Flooded cave passages in the rock storeys",
           "state": "merged",
           "merge_sha": "f0d4c2982e7a3475e817f18c769c952a5f3a37dd"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9400,
+          "role": "implementation",
+          "label": "Land oil fields lie at depth; rig tier sets reach",
+          "state": "merged",
+          "merge_sha": "e2c2f6f7bfc12025b187a874ea71650f5935c0e1"
         }
       ],
       "completion": null,
@@ -5415,6 +5423,11 @@
           "repository": "Civ13/civ13-wiki",
           "number": 1298,
           "label": "Flooded passages in the rock"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1299,
+          "label": "Oil fields at depth"
         }
       ]
     }
