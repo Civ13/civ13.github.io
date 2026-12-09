@@ -5240,6 +5240,65 @@
       ]
     },
     {
+      "id": "knowing-people",
+      "title": "Knowing people: masked names and investigations",
+      "summary": "On worlds where characters live on, a stranger is known only by how they look until they give their name or someone points them out. Faces are what you recognise, so a mask hides you, except from friends who watch you put it on. Point at things to give them a tag others can say and click, remember people and objects, keep notes on paper that others can read, clip fingerprint cards to them for the microscope to match, and lay out a case on the Evidence Display's board. Every fact keeps when it was learned, so old notes never overwrite newer knowledge, and everything you know travels with your character between regions.",
+      "status": "completed",
+      "availability": "unverified",
+      "availability_note": "Merged: masked names and introductions, masks seen going on, object tags and remembered things, the Evidence Display with its case board, person records with fingerprint matching, and Point Out. Not yet checked in a live game. See Knowing People.",
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9340,
+          "role": "implementation",
+          "label": "Masked names, recognition by face, introductions and the name shorthand",
+          "state": "merged",
+          "merge_sha": "657f9795444a02abc27b943601eaae4715b389ad"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9343,
+          "role": "implementation",
+          "label": "Masks seen going on, object tags, remembered things",
+          "state": "merged",
+          "merge_sha": "4a99ed54db1df7a0725f1cb9ef45c0b34c1dac56"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9347,
+          "role": "implementation",
+          "label": "Evidence Display, person records, fingerprint matching, case board, Point Out",
+          "state": "merged",
+          "merge_sha": "e4541b261ac4bd752a68ac947af320d445f9e9ff"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9348,
+          "role": "implementation",
+          "label": "Help pins the Knowing People guide; travel checks for records",
+          "state": "merged",
+          "merge_sha": "41c7fecc60bf84acd569a2f9f65396a266cee7b2"
+        }
+      ],
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Val asked on 2026-12-08 for names masked until learned in character, recognition by face, partial introductions and shorthand, records about people on paper with timestamps so stale data never overwrites newer, temporary object references with Remember and Forget, and People I Know as part of an evidence display, then asked to complete all phases. Every phase is merged in the PRs listed here.",
+        "required_prs": [
+          "Civ13/Civ13#9340",
+          "Civ13/Civ13#9343",
+          "Civ13/Civ13#9347",
+          "Civ13/Civ13#9348"
+        ]
+      },
+      "references": [
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1285,
+          "label": "Knowing People guide and person records in Criminal Investigation"
+        }
+      ]
+    },
+    {
       "id": "steam-release",
       "title": "Civ13 on Steam",
       "summary": "Install and play Civ13 through Steam. Steam installs the Civ13 launcher, and the first time you click Play the launcher's Set up BYOND step downloads the official BYOND installer straight from byond.com, checks it against the checksum built into the launcher and runs it with the normal installer prompts. Installing BYOND by hand stays an option.",
