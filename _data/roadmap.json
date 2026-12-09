@@ -5326,6 +5326,32 @@
       "completion": null,
       "availability_evidence": null,
       "references": []
+    },
+    {
+      "id": "underground-storeys",
+      "title": "Underground storeys in the rock",
+      "summary": "Dig down storey by storey under any land instead of onto separate cave levels. Below the cellars lies solid rock: cut steps down with a pickaxe and break rock faces for stone and ore, with the deeper caves' veins further down. Undug rock costs nothing until someone digs beside it. Galleries are dark except for the lights you bring, and the rock holds the land's average yearly temperature, warming slowly deeper down. Later phases add natural caverns, groundwater basins, springs, brine and salt, flooded passages, oil and gas at depth, ocean depths that reach down to the seabed, ground heat machinery, and moving existing caves and the bases in them onto storeys.",
+      "status": "in_progress",
+      "availability": "unverified",
+      "availability_note": "Merged: rock storeys under the cellars, dug with a pickaxe, with rock faces that only appear beside dug rock, seeded ore veins by depth, rock steps, dark galleries lit only by their own lights, and steady ground temperature on every storey under the ground. Not yet checked in a live game. See Construction, Galleries in the rock.",
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9388,
+          "role": "implementation",
+          "label": "Rock storeys: digging, rock faces, veins, darkness and ground temperature",
+          "state": "merged",
+          "merge_sha": "7f58a568270bb018e5019d608e4dbf008494660f"
+        }
+      ],
+      "completion": null,
+      "references": [
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1293,
+          "label": "Galleries in the rock guide and ground temperature"
+        }
+      ]
     }
   ]
 }
