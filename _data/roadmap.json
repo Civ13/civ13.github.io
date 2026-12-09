@@ -5330,10 +5330,10 @@
     {
       "id": "underground-storeys",
       "title": "Underground storeys in the rock",
-      "summary": "Dig down storey by storey under any land instead of onto separate cave levels. Below the cellars lies solid rock: cut steps with a pickaxe and break rock faces for stone and ore, with richer veins deeper down. Galleries are dark except for the lights you bring, and the rock holds the land's average yearly temperature. Natural caverns open whole when you break in, with underground pools and, very deep, lava. Earth tubes and heat pumps use the ground's steady temperature to even out a room. Later phases add groundwater basins, springs, brine and salt, flooded passages, oil and gas at depth, ocean depths down to the seabed, and moving existing caves and the bases in them onto storeys.",
+      "summary": "Dig down storey by storey under any land instead of onto separate cave levels. Below the cellars lies solid rock: cut steps with a pickaxe and break rock faces for stone and ore, with richer veins deeper down. Galleries are dark except for the lights you bring, and the rock holds the land's average yearly temperature. Natural caverns open whole when you break in, with underground pools, bats and the odd bear's den, and, very deep, lava. Earth tubes and heat pumps use the ground's steady temperature to even out a room. Later phases add groundwater basins, springs, brine and salt, flooded passages, oil and gas at depth, ocean depths down to the seabed, and moving existing caves and the bases in them onto storeys.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Merged: rock storeys under the cellars, dug with a pickaxe, with rock faces that only appear beside dug rock, seeded ore veins by depth, rock steps, dark galleries lit only by their own lights, steady ground temperature on every storey under the ground, natural caverns with pools and deep lava, and earth tubes and heat pumps. Not yet checked in a live game. See Construction, Galleries in the rock and Keeping a building warm.",
+      "availability_note": "Merged: rock storeys under the cellars, dug with a pickaxe, with rock faces that only appear beside dug rock, seeded ore veins by depth, rock steps, dark galleries lit only by their own lights, steady ground temperature on every storey under the ground, natural caverns with pools, deep lava and cave bats and bears, animals that take stairs, and earth tubes and heat pumps. Not yet checked in a live game. See Construction, Galleries in the rock and Keeping a building warm.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -5350,6 +5350,14 @@
           "label": "Ground heat (earth tubes, heat pumps) and natural caverns with pools and lava",
           "state": "merged",
           "merge_sha": "dc63ea71336a4b01e13fb1987d1ab5a12572b440"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9392,
+          "role": "implementation",
+          "label": "Animals walk storeys; cave bats and bears in caverns",
+          "state": "merged",
+          "merge_sha": "7209b9be4c4d99e32f7ecb65ab8aabaf07eb1ec5"
         }
       ],
       "completion": null,
@@ -5363,6 +5371,11 @@
           "repository": "Civ13/civ13-wiki",
           "number": 1294,
           "label": "Earth tubes, heat pumps and natural caverns guide"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1295,
+          "label": "Cave animals and animals on stairs"
         }
       ]
     }
