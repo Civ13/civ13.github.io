@@ -5330,10 +5330,10 @@
     {
       "id": "underground-storeys",
       "title": "Underground storeys in the rock",
-      "summary": "Dig down storey by storey under any land instead of onto separate cave levels. Below the cellars lies solid rock: cut steps with a pickaxe and break rock faces for stone and ore, with richer veins deeper down. Galleries are dark except for the lights you bring, and the rock holds the land's average yearly temperature. Natural caverns open whole when you break in, with underground pools, bats and the odd bear's den, and, very deep, lava. Earth tubes and heat pumps use the ground's steady temperature to even out a room. Later phases add gas at depth, ocean depths down to the seabed, and moving existing caves and the bases in them onto storeys.",
+      "summary": "Dig down storey by storey under any land instead of onto separate cave levels. Below the cellars lies solid rock: cut steps with a pickaxe and break rock faces for stone and ore, with richer veins deeper down. Galleries are dark except for the lights you bring, and the rock holds the land's average yearly temperature. Natural caverns open whole when you break in, with underground pools, bats and the odd bear's den, and, very deep, lava. Earth tubes and heat pumps use the ground's steady temperature to even out a room. Deep water reaches down to a seabed some storeys below, and you can dig under it. Later phases add diving and submarines down the water storeys, and moving existing caves and the bases in them onto storeys.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Merged: rock storeys under the cellars dug with a pickaxe, seeded ore veins, rock steps, dark galleries, steady ground temperature, caverns with pools, deep lava, cave bats and bears, groundwater basins, brine wells and rock salt, flooded passages, oil at depth, hot ground and springs, earth tubes and heat pumps, gas pockets and gas wellheads, strata beds from clay to granite, props against roof falls in soft rock, and cave life (guano, cave mushrooms, blind fish). Not yet checked in a live game. See Construction, Galleries in the rock; Mines, Bad air; Resource Extraction, Finding oil and Striking gas.",
+      "availability_note": "Merged: rock storeys under the cellars dug with a pickaxe, seeded ore veins, rock steps, dark galleries, steady ground temperature, caverns with pools, deep lava, cave bats and bears, groundwater basins, brine wells and rock salt, flooded passages, oil at depth, hot ground and springs, earth tubes and heat pumps, gas pockets and gas wellheads, strata beds from clay to granite, props against roof falls in soft rock, cave life (guano, cave mushrooms, blind fish), and seabeds under deep water with galleries below them. Not yet checked in a live game. See Construction, Galleries in the rock; Mines, Bad air; Resource Extraction, Finding oil and Striking gas.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -5438,6 +5438,14 @@
           "label": "Cave life: guano heaps, cave mushrooms and blind cave fish",
           "state": "merged",
           "merge_sha": "57bb8f1bf41571a62883d366914c593067e4c5f0"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9426,
+          "role": "implementation",
+          "label": "Water columns: seabeds under deep water, galleries below",
+          "state": "merged",
+          "merge_sha": "f7269a647420916570d70fd6d4c23704bc3175b0"
         }
       ],
       "completion": null,
@@ -5481,6 +5489,11 @@
           "repository": "Civ13/civ13-wiki",
           "number": 1300,
           "label": "Hot springs and hot ground"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1306,
+          "label": "Galleries under the sea, lakes and rivers"
         }
       ]
     }
