@@ -5333,7 +5333,7 @@
       "summary": "Dig down storey by storey under any land instead of onto separate cave levels. Below the cellars lies solid rock: cut steps with a pickaxe and break rock faces for stone and ore, with richer veins deeper down. Galleries are dark except for the lights you bring, and the rock holds the land's average yearly temperature. Natural caverns open whole when you break in, with underground pools, bats and the odd bear's den, and, very deep, lava. Earth tubes and heat pumps use the ground's steady temperature to even out a room. Later phases add gas at depth, ocean depths down to the seabed, and moving existing caves and the bases in them onto storeys.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Merged: rock storeys under the cellars dug with a pickaxe, rock faces only beside dug rock, seeded ore veins by depth, rock steps, dark galleries, steady ground temperature, natural caverns with pools, deep lava, cave bats and bears, animals that take stairs, shared groundwater basins, brine wells and rock salt, flooded passages drained with pumps, oil fields at depth by rig tier, hot ground with warm springs, earth tubes and heat pumps, gas pockets that release firedamp, and gas wellheads struck by oil rigs. Not yet checked in a live game. See Construction, Galleries in the rock, Mines, Bad air and Resource Extraction, Finding oil and Striking gas.",
+      "availability_note": "Merged: rock storeys under the cellars dug with a pickaxe, rock faces only beside dug rock, seeded ore veins by depth, rock steps, dark galleries, steady ground temperature, natural caverns with pools, deep lava, cave bats and bears, animals that take stairs, shared groundwater basins, brine wells and rock salt, flooded passages drained with pumps, oil fields at depth by rig tier, hot ground with warm springs, earth tubes and heat pumps, gas pockets that release firedamp, gas wellheads struck by oil rigs, and strata beds of clay, sandstone, limestone, shale and marble over granite or basalt. Not yet checked in a live game. See Construction, Galleries in the rock, Mines, Bad air and Resource Extraction, Finding oil and Striking gas.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -5414,6 +5414,14 @@
           "label": "Oil rigs strike natural gas: gas wellheads",
           "state": "merged",
           "merge_sha": "30e58d081a60fb9c9e80c0852b39221a91dbb509"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9410,
+          "role": "implementation",
+          "label": "Strata beds in the rock storeys",
+          "state": "merged",
+          "merge_sha": "3f15236795e74576540ece663238d41b3cdf0519"
         }
       ],
       "completion": null,
