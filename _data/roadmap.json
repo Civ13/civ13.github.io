@@ -5349,7 +5349,7 @@
       "summary": "Dig down storey by storey under any land instead of onto separate cave levels. Below the cellars lies solid rock: cut steps with a pickaxe and break rock faces for stone and ore, with richer veins deeper down. Galleries are dark except for the lights you bring, and the rock holds the land's average yearly temperature. Natural caverns open whole when you break in, with pools, bats, the odd bear's den and, very deep, lava. Deep water reaches down to a seabed some storeys below. Off every land but Gaia, divers, submarines and submersibles go down through the water storey by storey, bases stand on the bottom, and sunken ships lie there as wrecks. A later phase moves existing caves, and the bases in them, onto storeys.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Merged: rock storeys dug with a pickaxe, seeded ore, dark galleries, steady ground temperature, caverns, pools, lava, cave animals and cave life, groundwater, brine and rock salt, flooded passages, oil and gas at depth, hot ground, earth tubes and heat pumps, strata beds and props, seabeds under deep water, and off every land but Gaia diving, submarines, seabed bases, wrecks, seabed cable and data risers. Not yet checked in a live game. See Construction, Galleries in the rock; Boats, Diving off other lands and Submarines off other lands; Underwater Bases, Bases off other lands; Resource Extraction.",
+      "availability_note": "Merged: rock storeys dug with a pickaxe, seeded ore, dark galleries, steady ground temperature, caverns, pools, lava, cave animals and cave life, groundwater, brine and rock salt, flooded passages, oil and gas at depth, hot ground, earth tubes and heat pumps, strata beds and props, ground that sinks over wide unpropped halls near the surface, seabeds under deep water, and off every land but Gaia diving, submarines, seabed bases, wrecks, seabed cable and data risers. Not yet checked in a live game. See Construction, Galleries in the rock; Boats, Diving off other lands and Submarines off other lands; Underwater Bases, Bases off other lands; Resource Extraction.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -5510,6 +5510,14 @@
           "label": "Wrecks, data risers and offshore reach on the water storeys",
           "state": "merged",
           "merge_sha": "85b33d22a993acbeb9d9a18154e8a87a563cdfcf"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9616,
+          "role": "implementation",
+          "label": "Land sinks over wide unpropped shallow workings",
+          "state": "merged",
+          "merge_sha": "c934e5f327a0012f4669c712a4cffad8809355d4"
         }
       ],
       "completion": null,
