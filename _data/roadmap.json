@@ -1005,7 +1005,7 @@
       "summary": "Keep zones and spawn points stable through saves and export a saved world back into Civ13 map source for mappers.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Zone persistence and whole-world map export are merged, and byond-devtools now edits maps visually in VS Code. A mapper guide on the wiki is still to come.",
+      "availability_note": "Zone persistence and whole-world map export are merged, the area teleporter now moves its whole zone or nobody, and byond-devtools now edits maps visually in VS Code. A mapper guide on the wiki is still to come.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -1022,6 +1022,14 @@
           "label": "Visual map editor in VS Code",
           "state": "merged",
           "merge_sha": "69e37c5eb0b380038345dc7ddb726a933f92bc2b"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9576,
+          "role": "implementation",
+          "label": "Area teleporter moves its whole zone or nobody",
+          "state": "merged",
+          "merge_sha": "adc4b0333aca49bce526356a2e1d7f1cb0c73846"
         }
       ],
       "completion": null
@@ -5341,7 +5349,7 @@
       "summary": "Dig down storey by storey under any land instead of onto separate cave levels. Below the cellars lies solid rock: cut steps with a pickaxe and break rock faces for stone and ore, with richer veins deeper down. Galleries are dark except for the lights you bring, and the rock holds the land's average yearly temperature. Natural caverns open whole when you break in, with underground pools, bats and the odd bear's den, and, very deep, lava. Earth tubes and heat pumps use the ground's steady temperature to even out a room. Deep water reaches down to a seabed some storeys below, and you can dig under it. Off every land but Gaia, divers go down through the water storey by storey. Later phases add submarines, seabed bases, and moving existing caves and the bases in them onto storeys.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Merged: rock storeys under the cellars dug with a pickaxe, seeded ore veins, rock steps, dark galleries, steady ground temperature, caverns with pools, deep lava, cave bats and bears, groundwater basins, brine wells and rock salt, flooded passages, oil at depth, hot ground and springs, earth tubes and heat pumps, gas pockets and gas wellheads, strata beds from clay to granite, props against roof falls in soft rock, cave life (guano, cave mushrooms, blind fish), seabeds under deep water with galleries below them, and diving down the water storeys. Not yet checked in a live game. See Construction, Galleries in the rock; Boats, Diving off other lands; Resource Extraction, Finding oil and Striking gas.",
+      "availability_note": "Merged: rock storeys under the cellars dug with a pickaxe, seeded ore veins, rock steps, dark galleries, steady ground temperature, caverns with pools, deep lava, cave bats and bears, groundwater basins, brine wells and rock salt, flooded passages, oil at depth, hot ground and springs (rock under hot ground warms with depth), earth tubes and heat pumps, gas pockets and gas wellheads, strata beds from clay to granite, props against roof falls in soft rock, cave life (guano, cave mushrooms, blind fish), seabeds under deep water with galleries below them, and diving down the water storeys. Not yet checked in a live game. See Construction, Galleries in the rock; Boats, Diving off other lands; Resource Extraction, Finding oil and Striking gas.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -5406,6 +5414,14 @@
           "label": "Hot ground: warm springs, baths, warmer storeys",
           "state": "merged",
           "merge_sha": "f1219eb7ed858cdfe5743255f0564e27413b9ba1"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9573,
+          "role": "implementation",
+          "label": "Rock under hot ground warms with depth",
+          "state": "merged",
+          "merge_sha": "ac1d9f290b5a8e17cef24e981cdb6e6eecd0db16"
         },
         {
           "repository": "Civ13/Civ13",
