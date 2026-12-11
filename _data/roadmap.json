@@ -187,7 +187,7 @@
       "summary": "Launch into orbit from 1969 with modular rockets drawn on a sheet, built on steel, aluminium, titanium or composite frames with strap-on boosters, and capsules; work outside on EVA with tethers, and found a station through a launch complex project, as the starter layout or a station you plan yourself. Every station has a docking airlock: a rocket's crew pick a free port that welcomes them, dock at its hatch and walk aboard. Pods and satellites turn to any angle and drift, magboots let you fly a pod, and stations hold their facing with RCS jets and gyroscopes. Pods and ships have a docking view and instruments, and ships hard dock to station ports. Stations grow with modular pods, extra decks and upkeep, with reusable rockets and wider station networks from 2026.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Merged: orbital flight, EVA, starter stations, module pods and docking, the station designer, rockets docking at station ports, spacecraft with up to four decks and a spacecraft planner that checks a plan and builds to it. Also merged: pods and satellites at any angle with drift, magboots, the turning sky, and station attitude hold. Also the docking view, instrument panels and spacecraft hard docking. Not yet checked in a live game.",
+      "availability_note": "Merged: orbital flight, EVA, starter stations, module pods and docking, the station designer, rockets docking at station ports, spacecraft with up to four decks and a spacecraft planner that checks a plan and builds to it. Also merged: pods and satellites at any angle with drift, magboots, the turning sky, and station attitude hold. Also the docking view, instrument panels and spacecraft hard docking. Flights home from a station, the Moon or Mars now land beside a mainland launch pad. Not yet checked in a live game.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -308,6 +308,14 @@
           "label": "Spacecraft hard docking to station ports",
           "state": "merged",
           "merge_sha": "bc0f1e4bca8911cc5f41f554dbdc449f5f79be27"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9546,
+          "role": "implementation",
+          "label": "Flights home land beside a launch pad",
+          "state": "merged",
+          "merge_sha": "d843f1194f7055336d789d185ca312ef87978733"
         }
       ],
       "completion": null,
