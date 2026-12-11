@@ -5346,10 +5346,10 @@
     {
       "id": "underground-storeys",
       "title": "Underground storeys in the rock",
-      "summary": "Dig down storey by storey under any land instead of onto separate cave levels. Below the cellars lies solid rock: cut steps with a pickaxe and break rock faces for stone and ore, with richer veins deeper down. Galleries are dark except for the lights you bring, and the rock holds the land's average yearly temperature. Natural caverns open whole when you break in, with underground pools, bats and the odd bear's den, and, very deep, lava. Earth tubes and heat pumps use the ground's steady temperature to even out a room. Deep water reaches down to a seabed some storeys below, and you can dig under it. Off every land but Gaia, divers go down through the water storey by storey. Later phases add submarines, seabed bases, and moving existing caves and the bases in them onto storeys.",
+      "summary": "Dig down storey by storey under any land instead of onto separate cave levels. Below the cellars lies solid rock: cut steps with a pickaxe and break rock faces for stone and ore, with richer veins deeper down. Galleries are dark except for the lights you bring, and the rock holds the land's average yearly temperature. Natural caverns open whole when you break in, with pools, bats, the odd bear's den and, very deep, lava. Deep water reaches down to a seabed some storeys below. Off every land but Gaia, divers, submarines and submersibles go down through the water storey by storey, bases stand on the bottom, and sunken ships lie there as wrecks. A later phase moves existing caves, and the bases in them, onto storeys.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Merged: rock storeys under the cellars dug with a pickaxe, seeded ore veins, rock steps, dark galleries, steady ground temperature, caverns with pools, deep lava, cave bats and bears, groundwater basins, brine wells and rock salt, flooded passages, oil at depth, hot ground and springs (rock under hot ground warms with depth), earth tubes and heat pumps, gas pockets and gas wellheads, strata beds from clay to granite, props against roof falls in soft rock, cave life (guano, cave mushrooms, blind fish), seabeds under deep water with galleries below them, and diving down the water storeys. Not yet checked in a live game. See Construction, Galleries in the rock; Boats, Diving off other lands; Resource Extraction, Finding oil and Striking gas.",
+      "availability_note": "Merged: rock storeys dug with a pickaxe, seeded ore, dark galleries, steady ground temperature, caverns, pools, lava, cave animals and cave life, groundwater, brine and rock salt, flooded passages, oil and gas at depth, hot ground, earth tubes and heat pumps, strata beds and props, seabeds under deep water, and off every land but Gaia diving, submarines, seabed bases, wrecks, seabed cable and data risers. Not yet checked in a live game. See Construction, Galleries in the rock; Boats, Diving off other lands and Submarines off other lands; Underwater Bases, Bases off other lands; Resource Extraction.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -5478,6 +5478,30 @@
           "label": "Storey diving: dive down the water storeys to the seabed",
           "state": "merged",
           "merge_sha": "f42aba59d1cbbe55683106430cd26e83681f68bb"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9445,
+          "role": "implementation",
+          "label": "Submarines down the water storeys: built hulls, frame subs, submersibles, moon pool, torpedoes",
+          "state": "merged",
+          "merge_sha": "b06f4b7619da22eccfbdb9664f0b5fc68ed5d754"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9486,
+          "role": "implementation",
+          "label": "Seabed bases on the water storeys and docking",
+          "state": "merged",
+          "merge_sha": "d4a22531e6890cda87ee0d88518db38c5a48cc2a"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9501,
+          "role": "implementation",
+          "label": "Wrecks, data risers and offshore reach on the water storeys",
+          "state": "merged",
+          "merge_sha": "85b33d22a993acbeb9d9a18154e8a87a563cdfcf"
         }
       ],
       "completion": null,
@@ -5531,6 +5555,11 @@
           "repository": "Civ13/civ13-wiki",
           "number": 1307,
           "label": "Diving off other lands"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1310,
+          "label": "Submarines, seabed bases and wrecks off other lands"
         }
       ]
     }
