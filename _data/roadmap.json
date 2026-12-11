@@ -5361,6 +5361,14 @@
         },
         {
           "repository": "Civ13/Civ13",
+          "number": 9613,
+          "role": "implementation",
+          "label": "Seeded rock faces left out of the save and made again after load",
+          "state": "merged",
+          "merge_sha": "0bfd67845cf286d27caad320302c935cd8d969a0"
+        },
+        {
+          "repository": "Civ13/Civ13",
           "number": 9390,
           "role": "implementation",
           "label": "Ground heat (earth tubes, heat pumps) and natural caverns with pools and lava",
