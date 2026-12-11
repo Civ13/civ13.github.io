@@ -5346,10 +5346,10 @@
     {
       "id": "underground-storeys",
       "title": "Underground storeys in the rock",
-      "summary": "Dig down storey by storey under any land instead of onto separate cave levels. Below the cellars lies solid rock: cut steps with a pickaxe and break rock faces for stone and ore, with richer veins deeper down. Galleries are dark except for the lights you bring, and the rock holds the land's average yearly temperature. Natural caverns open whole when you break in, with pools, bats, the odd bear's den and, very deep, lava. Deep water reaches down to a seabed some storeys below. Off every land but Gaia, divers, submarines and submersibles go down through the water storey by storey, bases stand on the bottom, and sunken ships lie there as wrecks. A later phase moves existing caves, and the bases in them, onto storeys.",
+      "summary": "Dig down storey by storey under any land instead of onto separate cave levels. Below the cellars lies solid rock: cut steps with a pickaxe and break rock faces for stone and ore, with richer veins deeper down. Galleries are dark except for the lights you bring, and the rock holds the land's average yearly temperature. Natural caverns open whole when you break in, with pools, bats, the odd bear's den and, very deep, lava. Deep water reaches down to a seabed some storeys below. Off every land but Gaia, divers, submarines and submersibles go down through the water storey by storey, bases stand on the bottom, and sunken ships lie there as wrecks. Server tools move existing caves, their bases and Gaia's sea layer onto storeys and retire the old cave levels.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Merged: rock storeys dug with a pickaxe, seeded ore, dark galleries, steady ground temperature, caverns, pools, lava, cave animals and cave life, groundwater, brine and rock salt, flooded passages, oil and gas at depth, hot ground, earth tubes and heat pumps, strata beds and props, ground that sinks over wide unpropped halls near the surface, deep mine shafts sunk from galleries 25 storeys down, seabeds under deep water, off every land but Gaia diving, submarines, seabed bases, wrecks, seabed cable and data risers, and a server tool that moves Gaia's sea layer onto them. Not yet run or checked live. See Construction, Galleries in the rock; Boats, Diving off other lands and Submarines off other lands; Underwater Bases, Bases off other lands; Resource Extraction; Mines.",
+      "availability_note": "Merged: rock storeys dug with a pickaxe, seeded ore, dark galleries, steady ground temperature, caverns, pools, lava, cave animals and cave life, groundwater, brine and rock salt, flooded passages, oil and gas at depth, hot ground, earth tubes and heat pumps, strata beds and props, ground that sinks over wide unpropped halls near the surface, deep mine shafts sunk from galleries 25 storeys down, seabeds under deep water, off every land but Gaia diving, submarines, seabed bases, wrecks, cable and data risers, and server tools that move caves and Gaia's sea onto them and retire old levels. Not yet run or checked live. See Construction, Galleries in the rock; Boats, Diving off other lands and Submarines off other lands; Underwater Bases, Bases off other lands; Resource Extraction; Mines.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -5542,6 +5542,22 @@
           "label": "Server tool that moves Gaia's sea layer onto the water storeys",
           "state": "merged",
           "merge_sha": "ecab160b4658d69a7d0ebbd87baf5430a69c56eb"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9603,
+          "role": "implementation",
+          "label": "Server tool that moves cave levels onto rock storeys",
+          "state": "merged",
+          "merge_sha": "f65026bf0bd7d1b002835c2d6df68a23e4e1c034"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9656,
+          "role": "implementation",
+          "label": "Server tool that retires the old cave levels after the moves",
+          "state": "merged",
+          "merge_sha": "459e8585160a2a9796be60a87a8c6aa969a9b116"
         }
       ],
       "completion": null,
