@@ -5349,7 +5349,7 @@
       "summary": "Dig down storey by storey under any land instead of onto separate cave levels. Below the cellars lies solid rock: cut steps with a pickaxe and break rock faces for stone and ore, with richer veins deeper down. Galleries are dark except for the lights you bring, and the rock holds the land's average yearly temperature. Natural caverns open whole when you break in, with pools, bats, the odd bear's den and, very deep, lava. Deep water reaches down to a seabed some storeys below. Off every land but Gaia, divers, submarines and submersibles go down through the water storey by storey, bases stand on the bottom, and sunken ships lie there as wrecks. A later phase moves existing caves, and the bases in them, onto storeys.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Merged: rock storeys dug with a pickaxe, seeded ore, dark galleries, steady ground temperature, caverns, pools, lava, cave animals and cave life, groundwater, brine and rock salt, flooded passages, oil and gas at depth, hot ground, earth tubes and heat pumps, strata beds and props, ground that sinks over wide unpropped halls near the surface, seabeds under deep water, and off every land but Gaia diving, submarines, seabed bases, wrecks, seabed cable and data risers. Not yet checked in a live game. See Construction, Galleries in the rock; Boats, Diving off other lands and Submarines off other lands; Underwater Bases, Bases off other lands; Resource Extraction.",
+      "availability_note": "Merged: rock storeys dug with a pickaxe, seeded ore, dark galleries, steady ground temperature, caverns, pools, lava, cave animals and cave life, groundwater, brine and rock salt, flooded passages, oil and gas at depth, hot ground, earth tubes and heat pumps, strata beds and props, ground that sinks over wide unpropped halls near the surface, deep mine shafts sunk from galleries 25 storeys down, seabeds under deep water, and off every land but Gaia diving, submarines, seabed bases, wrecks, seabed cable and data risers. Not yet checked in a live game. See Construction, Galleries in the rock; Boats, Diving off other lands and Submarines off other lands; Underwater Bases, Bases off other lands; Resource Extraction; Mines.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -5518,6 +5518,22 @@
           "label": "Land sinks over wide unpropped shallow workings",
           "state": "merged",
           "merge_sha": "c934e5f327a0012f4669c712a4cffad8809355d4"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9617,
+          "role": "implementation",
+          "label": "Deep mine shafts sunk from rock galleries at storey -25 and deeper",
+          "state": "merged",
+          "merge_sha": "0bca2da267d45fd66f8148d3f0a5f47864b666c9"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9648,
+          "role": "implementation",
+          "label": "Deep shaft heads in the rock keep clear of fourth-level cave heads",
+          "state": "merged",
+          "merge_sha": "851b3fbe0a291ffaee614c355f2cd37b0377a975"
         }
       ],
       "completion": null,
