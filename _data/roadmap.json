@@ -5391,7 +5391,7 @@
       "summary": "Dig down storey by storey under any land instead of onto separate cave levels. Below the cellars lies solid rock: cut steps with a pickaxe and break rock faces for stone and ore, with richer veins deeper down. Galleries are dark except for the lights you bring, and the rock holds the land's average yearly temperature. Natural caverns open whole when you break in, with pools, bats, the odd bear's den and, very deep, lava. Deep water reaches down to a seabed some storeys below. Off every land but Gaia, divers, submarines and submersibles go down through the water storey by storey, bases stand on the bottom, and sunken ships lie there as wrecks. Every land's old caves and Gaia's sea layer were moved onto storeys, and the old cave and sea levels are gone.",
       "status": "completed",
       "availability": "unverified",
-      "availability_note": "Merged: rock storeys dug with a pickaxe, seeded ore, dark galleries, steady ground temperature, caverns, pools, lava, cave animals and cave life, groundwater, brine and rock salt, flooded passages, oil and gas at depth, hot ground, earth tubes and heat pumps, strata beds and props, ground that sinks over wide unpropped halls near the surface, deep mine shafts sunk from galleries 25 storeys down, seabeds under deep water, off every land but Gaia diving, submarines, seabed bases, wrecks, and cable and data risers. Every region's caves and sea layer were moved onto storeys, and the old cave and sea level code is retired. Not yet checked in a live game. See Construction, Galleries in the rock; Boats; Underwater Bases; Resource Extraction; Mines.",
+      "availability_note": "Merged: rock storeys dug with a pickaxe, seeded ore, dark galleries, steady ground temperature, caverns, pools, lava, cave animals and cave life, groundwater, brine and rock salt, flooded passages, oil and gas at depth, hot ground, earth tubes and heat pumps, strata beds and props, ground that sinks over wide unpropped halls near the surface, deep mine shafts sunk from galleries 25 storeys down, seabeds under deep water, off every land but Gaia diving, submarines, seabed bases, wrecks, and cable and data risers. Every region's caves and sea layer were moved onto storeys, and the old cave and sea level code is retired. Gaia's map dropped its empty old cave level. Not yet checked in a live game. See Construction, Galleries in the rock; Boats; Underwater Bases; Resource Extraction; Mines.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -5616,6 +5616,14 @@
           "label": "Old dug cave level code retired; underground levels on mines only",
           "state": "merged",
           "merge_sha": "d0ed3fd39f111ceec04817597f7a1fed586c5f2a"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9664,
+          "role": "implementation",
+          "label": "Gaia's map file loses its empty old cave level; the surface is level 1",
+          "state": "merged",
+          "merge_sha": "fd080652a6f92d8f5bfe7bc5658f54a5fb887443"
         }
       ],
       "completion": {
