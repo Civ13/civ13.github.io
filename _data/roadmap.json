@@ -2172,7 +2172,7 @@
       "summary": "Give players reasons to decorate and keep up their homes and towns. A comfortable, varied, well-kept room lifts mood and lets you wake well rested; walls and floors take limewash, paint and stain; furniture fabric and curtains take dyes. Woven rugs and tapestries, player-designed pottery, furniture and statues, named towns with ranks that new players can choose to start near, and crafts such as mosaics, stained glass, jewellery, topiary gardens and sheet music complete it. Ducted heating, cooling and ventilation warm and air rooms across a house, and wide crawlway ducts let people crawl between rooms and floors. Sinks, toilets, urinals, showers and baths draw on aqueducts and water pipes and drain to sewers, cesspits and septic tanks; water towers, slow sand filters and chlorinators store and clean the town's water, and leach fields, trickling filters and aeration basins treat its sewage.",
       "status": "completed",
       "availability": "unverified",
-      "availability_note": "Merged: home comfort and Judge This Room, finishes and dyes, new floors, pottery, rugs and tapestries, designed furniture, town ranks and starting near a town with towns listed on Discord, posed statues and figurines, mosaics, stained glass, jewellery, hedges, topiary and flower beds, and sheet music Air ducts, vent grilles, warm-air furnaces and electric air handlers, with crawlway ducts people can crawl through, are merged too (see Guide to Construction). Decorative Crafts guide on the wiki. Fixtures on the water mains and water and sewage works are merged too (2026-12-13, see Guide to Floods).",
+      "availability_note": "Merged: home comfort and Judge This Room, finishes and dyes, new floors, pottery, rugs and tapestries, designed furniture, town ranks and starting near a town with towns listed on Discord, posed statues and figurines, mosaics, stained glass, jewellery, hedges, topiary and flower beds, and sheet music Air ducts, vent grilles, warm-air furnaces and electric air handlers, with crawlway ducts people can crawl through, are merged too (see Guide to Construction). Decorative Crafts guide on the wiki. Fixtures on the water mains and water and sewage works are merged too (2026-12-13, see Guide to Floods). Cob and adobe walls from clay and straw, and walls that trade insulation against thermal mass, are merged too (2026-12-13, see Guide to Construction).",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -2354,6 +2354,16 @@
           "repository": "Civ13/civ13-wiki",
           "number": 1318,
           "label": "Air ducts and crawling through ducts guide"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9703,
+          "label": "Cob and adobe walls; heavy walls even out day and night"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1327,
+          "label": "Cob and adobe and heavy and light walls guide"
         }
       ]
     },
