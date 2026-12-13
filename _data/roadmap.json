@@ -2137,10 +2137,10 @@
     {
       "id": "homes-towns-and-crafts",
       "title": "Homes, towns and player crafts",
-      "summary": "Give players reasons to decorate and keep up their homes and towns. A comfortable, varied, well-kept room lifts mood and lets you wake well rested; walls and floors take limewash, paint and stain; furniture fabric and curtains take dyes. Woven rugs and tapestries, player-designed pottery, furniture and statues, named towns with ranks that new players can choose to start near, and crafts such as mosaics, stained glass, jewellery, topiary gardens and sheet music complete it.",
+      "summary": "Give players reasons to decorate and keep up their homes and towns. A comfortable, varied, well-kept room lifts mood and lets you wake well rested; walls and floors take limewash, paint and stain; furniture fabric and curtains take dyes. Woven rugs and tapestries, player-designed pottery, furniture and statues, named towns with ranks that new players can choose to start near, and crafts such as mosaics, stained glass, jewellery, topiary gardens and sheet music complete it. Ducted heating, cooling and ventilation warm and air rooms across a house, and wide crawlway ducts let people crawl between rooms and floors.",
       "status": "completed",
       "availability": "unverified",
-      "availability_note": "Merged: home comfort and Judge This Room, finishes and dyes, new floors, pottery, rugs and tapestries, designed furniture, town ranks and starting near a town with towns listed on Discord, posed statues and figurines, mosaics, stained glass, jewellery, hedges, topiary and flower beds, and sheet music, with a Decorative Crafts guide on the wiki.",
+      "availability_note": "Merged: home comfort and Judge This Room, finishes and dyes, new floors, pottery, rugs and tapestries, designed furniture, town ranks and starting near a town with towns listed on Discord, posed statues and figurines, mosaics, stained glass, jewellery, hedges, topiary and flower beds, and sheet music Air ducts, vent grilles, warm-air furnaces and electric air handlers, with crawlway ducts people can crawl through, are merged too (see Guide to Construction). Decorative Crafts guide on the wiki.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -2296,6 +2296,16 @@
           "repository": "Civ13/civ13-wiki",
           "number": 1164,
           "label": "Tracing a building onto a house plan"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9671,
+          "label": "Air ducts, vents, furnaces, air handlers and crawlable ducts"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1318,
+          "label": "Air ducts and crawling through ducts guide"
         }
       ]
     },
