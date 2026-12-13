@@ -2537,7 +2537,7 @@
       "summary": "Make castles worth building and hard to take. Cut arrow slits and gun loops through walls to shoot out from cover, build battlements that shield one side, and heat water, oil, pitch, sand or molten lead to pour through murder holes, machicolations and timber hoardings onto attackers below, or drop stones on them. A tar kiln makes pitch. Gateways get drop trapdoors over staked pits worked from a lever, portcullises that crush whoever they land on, caltrops that lame horses, and ladder forks to push siege ladders off the wall.",
       "status": "completed",
       "availability": "unverified",
-      "availability_note": "Arrow slits, gun loops and battlements, pouring and dropping with the murder hole, machicolations, hoardings and the tar kiln, and the gateway traps are merged, with a Defending a Castle wiki guide. Not yet checked in a live game.",
+      "availability_note": "Arrow slits, gun loops and battlements, pouring and dropping with the murder hole, machicolations, hoardings and the tar kiln, and the gateway traps are merged, with a Defending a Castle wiki guide. Not yet checked in a live game. Multi-storey siege towers with a drop bridge onto the wall walk, and pours and drops from tall walls onto the floor below, followed on 2026-12-13.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -2562,6 +2562,22 @@
           "label": "Castle gateway traps: drop trapdoor and lever, crushing portcullis, caltrops, ladder fork",
           "state": "merged",
           "merge_sha": "c4c14dca887051f4af48a5605e79afbba1169d49"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9669,
+          "role": "implementation",
+          "label": "Build multi-storey siege towers with ladders and wall-walk bridges",
+          "state": "merged",
+          "merge_sha": "d6b9b835a91d8e8bc830ef756acc3ea717f35838"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9677,
+          "role": "implementation",
+          "label": "Pour and drop castle defences from storeys onto the storey below",
+          "state": "merged",
+          "merge_sha": "a4b64c470e7ba30f4034c2ccf726110629bc76f1"
         }
       ],
       "completion": {
