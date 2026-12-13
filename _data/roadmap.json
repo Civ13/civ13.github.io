@@ -651,10 +651,10 @@
     {
       "id": "modular-computers",
       "title": "Computers and data networks",
-      "summary": "Build computers from swappable parts: a processor, drives, a diskette drive and a printer, each giving the machine new abilities. A 1969 minicomputer runs a command-line OS; data cable joins computers into networks with mail, chat, boards and terminals. 2013 brings desktops, laptops, routers, web sites, markets and registries, and Wi-Fi; 2026 brings smartphone apps. Modems link networks over telephone lines, region uplinks carry mail to other lands, and chains of data relay satellites link networks across a land.",
+      "summary": "Build computers from swappable parts: a processor, drives, a diskette drive and a printer, each giving the machine new abilities. A 1969 minicomputer runs a command-line OS; data cable joins computers into networks with mail, chat, boards and terminals. 2013 brings desktops, laptops, routers, web sites, markets and registries, and Wi-Fi that walls, floors and rock weaken and that bounces round corners; 2026 brings smartphone apps and mesh access points. Modems link networks over telephone lines, region uplinks carry mail to other lands, and chains of data relay satellites link networks across a land. Microwave dishes on masts link networks by line of sight, backbone routers carry private tunnels over shared fibre trunks, and an operator's switchboard patches telephone calls.",
       "status": "completed",
       "availability": "unverified",
-      "availability_note": "All eight planned phases are merged: wired networks, 2013 computers, wireless and phone apps, modems, region uplinks and satellite data relays. Not yet checked in a live game.",
+      "availability_note": "All eight planned phases are merged: wired networks, 2013 computers, wireless and phone apps, modems, region uplinks and satellite data relays; plus wifi walls and mesh, the telephone switchboard, backbone tunnels and microwave links (2026-12-13). Not yet checked in a live game.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -663,6 +663,38 @@
           "label": "1969 minicomputer and hardware modules",
           "state": "merged",
           "merge_sha": "5363e9a444c891a70c50c565067bb70afe396953"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9680,
+          "role": "implementation",
+          "label": "Wifi through walls and storeys, mesh access point",
+          "state": "merged",
+          "merge_sha": "7f686d3374cbc2224705637d08e3b58345042d8a"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9685,
+          "role": "implementation",
+          "label": "Telephone switchboard",
+          "state": "merged",
+          "merge_sha": "9e419108ed80cdbd355991b7adf25fa40ea51739"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9686,
+          "role": "implementation",
+          "label": "Backbone router tunnels and copper repeaters",
+          "state": "merged",
+          "merge_sha": "1e0e285854d0d136060b958e11ef4267f2ce56fa"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9687,
+          "role": "implementation",
+          "label": "Microwave data links and reflectors",
+          "state": "merged",
+          "merge_sha": "a3fd42c10590bc35961ff901d72bd9099e126850"
         }
       ],
       "completion": {
