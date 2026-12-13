@@ -5828,6 +5828,102 @@
           "label": "Cellars on storeys flood by seepage and down the steps; pumps and bailing"
         }
       ]
+    },
+    {
+      "id": "ac-dc-power-grids",
+      "title": "AC and DC power grids",
+      "summary": "Electricity works like a real grid. Generators make AC or DC, and converters, rectifiers and inverters change one into the other. Low, medium and high voltage cable join only through transformers and substations, and long low-voltage runs lose power. Overloaded cable sparks and burns out unless a fuse or breaker trips first, and isolators split a grid for safe work. Switchgear fixes to walls, and poles and steel pylons stand several storeys tall. AC frequency sags when generators are overloaded, and a synchroscope joins grids in step. Later eras add HVDC links, subsea cable, a grid control panel, inductive charging pads and microwave power beams that burn anyone in their path.",
+      "status": "completed",
+      "availability": "unverified",
+      "availability_note": "Merged: AC and DC current, voltage levels and transformers, cable ratings with fuses, breakers and isolators, high-voltage pylons and substations, AC frequency and the synchroscope, power electronics with HVDC and subsea cable, the grid control panel, wall-mounted switchgear, pole heights and wireless power, with the Electrical Grids guide on the wiki. Not yet checked in a live game.",
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9696,
+          "role": "implementation",
+          "label": "AC and DC current with converters",
+          "state": "merged",
+          "merge_sha": "dbec8c53a0af232e04f177d44a654d764e17cb20"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9698,
+          "role": "implementation",
+          "label": "Voltage levels, step-up transformers and line loss",
+          "state": "merged",
+          "merge_sha": "5349d974a94cb29183148c014a4dcc750950121e"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9705,
+          "role": "implementation",
+          "label": "Cable ratings, fuses, breakers and isolators",
+          "state": "merged",
+          "merge_sha": "a6ae7b9937a66285cf50523d5dc766490e417d11"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9713,
+          "role": "implementation",
+          "label": "High-voltage pylons, substations and mercury-arc rectifiers",
+          "state": "merged",
+          "merge_sha": "b7151824cddea68cf737fca8afdf1ae924fe3acf"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9722,
+          "role": "implementation",
+          "label": "AC frequency, ride-through and synchroscope",
+          "state": "merged",
+          "merge_sha": "6467e0cc33953b9c0b21fb991e51ba8c4b2b93bb"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9736,
+          "role": "implementation",
+          "label": "Power electronics, HVDC, subsea HV cable and grid control panel",
+          "state": "merged",
+          "merge_sha": "9353cc1c572b27487f72939dc3f060df33d16547"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9746,
+          "role": "implementation",
+          "label": "Wall-mounted switchgear and pole heights",
+          "state": "merged",
+          "merge_sha": "c99104660f6b0f3f9e7c4106c485a2e716478ee1"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9754,
+          "role": "implementation",
+          "label": "Wireless power: inductive pads and microwave power beams",
+          "state": "merged",
+          "merge_sha": "02da1b2b83b36a086e528132eec664c6dc1b8e1d"
+        }
+      ],
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Val approved all phases of the AC/DC power grid plan on 2026-12-13, then added wireless power, wall-mounted switchgear and pole heights; the merged PRs listed here cover all of it.",
+        "required_prs": [
+          "Civ13/Civ13#9696",
+          "Civ13/Civ13#9698",
+          "Civ13/Civ13#9705",
+          "Civ13/Civ13#9713",
+          "Civ13/Civ13#9722",
+          "Civ13/Civ13#9736",
+          "Civ13/Civ13#9746",
+          "Civ13/Civ13#9754"
+        ]
+      },
+      "availability_evidence": null,
+      "references": [
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1340,
+          "label": "Electrical Grids guide"
+        }
+      ]
     }
   ]
 }
