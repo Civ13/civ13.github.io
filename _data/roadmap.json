@@ -2172,7 +2172,7 @@
       "summary": "Give players reasons to decorate and keep up their homes and towns. A comfortable, varied, well-kept room lifts mood and lets you wake well rested; walls and floors take limewash, paint and stain; furniture fabric and curtains take dyes. Woven rugs and tapestries, player-designed pottery, furniture and statues, named towns with ranks that new players can choose to start near, and crafts such as mosaics, stained glass, jewellery, topiary gardens and sheet music complete it. Ducted heating, cooling and ventilation warm and air rooms across a house, and wide crawlway ducts let people crawl between rooms and floors. Sinks, toilets, showers and baths run on water pipes and drain to sewers; water towers, sand filters and chlorinators clean a town's water, and sewage works treat its waste.",
       "status": "completed",
       "availability": "unverified",
-      "availability_note": "Merged: home comfort and Judge This Room, finishes and dyes, new floors, pottery, rugs and tapestries, designed furniture, town ranks and starting near a town with towns listed on Discord, posed statues and figurines, mosaics, stained glass, jewellery, hedges, topiary and flower beds, and sheet music Air ducts, vent grilles, warm-air furnaces and electric air handlers, with crawlway ducts people can crawl through, are merged too (see Guide to Construction). Decorative Crafts guide on the wiki. Fixtures on the water mains and water and sewage works are merged too (2026-12-13, see Guide to Floods). Cob and adobe walls from clay and straw, and walls that trade insulation against thermal mass, are merged too (2026-12-13, see Guide to Construction).",
+      "availability_note": "Merged: home comfort and Judge This Room, finishes and dyes, new floors, pottery, rugs and tapestries, designed furniture, town ranks and starting near a town (towns listed on Discord), statues and figurines, mosaics, stained glass, jewellery, hedges, topiary, flower beds and sheet music (Guide to Decorative Crafts). Air ducts, furnaces, air handlers and crawlway ducts (Guide to Construction). Fixtures on the water mains and water and sewage works (Guide to Floods). Cob and adobe walls, and walls that trade insulation against thermal mass (Guide to Construction). Wall upgrades by era: distemper, oil and emulsion paints, linings to foam board, clay, lime and wallboard plaster, wallpaper that peels in damp rooms, and glazed tiles (2026-12-13, Guide to Making a Home).",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -2197,6 +2197,30 @@
           "label": "Water towers, sand filters, chlorinators, leach fields and sewage works",
           "state": "merged",
           "merge_sha": "f5c3de612fb7c055f0a6308f86fe169bcad21f01"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9720,
+          "role": "implementation",
+          "label": "Era paints: distemper, oil and emulsion",
+          "state": "merged",
+          "merge_sha": "db0116f91b7241f4a9e71bf1fdb720a8b3ea5f4b"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9730,
+          "role": "implementation",
+          "label": "Wall linings by era and plaster",
+          "state": "merged",
+          "merge_sha": "a2cdfda117d3cccb2186e6eef144bcd3ec3eb8a4"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9740,
+          "role": "implementation",
+          "label": "Wallpaper and glazed wall tiles",
+          "state": "merged",
+          "merge_sha": "b948e5aee2703e2d0febd97671d693eb874753bd"
         }
       ],
       "completion": {
