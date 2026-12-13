@@ -5346,10 +5346,10 @@
     {
       "id": "underground-storeys",
       "title": "Underground storeys in the rock",
-      "summary": "Dig down storey by storey under any land instead of onto separate cave levels. Below the cellars lies solid rock: cut steps with a pickaxe and break rock faces for stone and ore, with richer veins deeper down. Galleries are dark except for the lights you bring, and the rock holds the land's average yearly temperature. Natural caverns open whole when you break in, with pools, bats, the odd bear's den and, very deep, lava. Deep water reaches down to a seabed some storeys below. Off every land but Gaia, divers, submarines and submersibles go down through the water storey by storey, bases stand on the bottom, and sunken ships lie there as wrecks. Server tools move existing caves, their bases and Gaia's sea layer onto storeys and retire the old cave levels.",
-      "status": "in_progress",
+      "summary": "Dig down storey by storey under any land instead of onto separate cave levels. Below the cellars lies solid rock: cut steps with a pickaxe and break rock faces for stone and ore, with richer veins deeper down. Galleries are dark except for the lights you bring, and the rock holds the land's average yearly temperature. Natural caverns open whole when you break in, with pools, bats, the odd bear's den and, very deep, lava. Deep water reaches down to a seabed some storeys below. Off every land but Gaia, divers, submarines and submersibles go down through the water storey by storey, bases stand on the bottom, and sunken ships lie there as wrecks. Every land's old caves and Gaia's sea layer were moved onto storeys, and the old cave and sea levels are gone.",
+      "status": "completed",
       "availability": "unverified",
-      "availability_note": "Merged: rock storeys dug with a pickaxe, seeded ore, dark galleries, steady ground temperature, caverns, pools, lava, cave animals and cave life, groundwater, brine and rock salt, flooded passages, oil and gas at depth, hot ground, earth tubes and heat pumps, strata beds and props, ground that sinks over wide unpropped halls near the surface, deep mine shafts sunk from galleries 25 storeys down, seabeds under deep water, off every land but Gaia diving, submarines, seabed bases, wrecks, cable and data risers, and server tools that move caves and Gaia's sea onto them and retire old levels. Not yet run or checked live. See Construction, Galleries in the rock; Boats, Diving off other lands and Submarines off other lands; Underwater Bases, Bases off other lands; Resource Extraction; Mines.",
+      "availability_note": "Merged: rock storeys dug with a pickaxe, seeded ore, dark galleries, steady ground temperature, caverns, pools, lava, cave animals and cave life, groundwater, brine and rock salt, flooded passages, oil and gas at depth, hot ground, earth tubes and heat pumps, strata beds and props, ground that sinks over wide unpropped halls near the surface, deep mine shafts sunk from galleries 25 storeys down, seabeds under deep water, off every land but Gaia diving, submarines, seabed bases, wrecks, and cable and data risers. Every region's caves and sea layer were moved onto storeys, and the old cave and sea level code is retired. Not yet checked in a live game. See Construction, Galleries in the rock; Boats; Underwater Bases; Resource Extraction; Mines.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -5558,9 +5558,58 @@
           "label": "Server tool that retires the old cave levels after the moves",
           "state": "merged",
           "merge_sha": "459e8585160a2a9796be60a87a8c6aa969a9b116"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9659,
+          "role": "implementation",
+          "label": "Gaia's old sea layer code retired",
+          "state": "merged",
+          "merge_sha": "ea8e137227b7ca93dabc89a72b4c79f90911d27d"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9660,
+          "role": "implementation",
+          "label": "Old dug cave level code retired; underground levels on mines only",
+          "state": "merged",
+          "merge_sha": "d0ed3fd39f111ceec04817597f7a1fed586c5f2a"
         }
       ],
-      "completion": null,
+      "completion": {
+        "acceptance_verified": true,
+        "basis": "Val asked for the underground storeys plan to be built phase by phase, for the live cave and sea migrations to run on every region, then on 2026-12-12 for Phase 6 to retire the old underground level code. Every phase is merged in the PRs listed here and the live migrations ran on all regions on 2026-12-12 and 2026-12-13.",
+        "required_prs": [
+          "Civ13/Civ13#9388",
+          "Civ13/Civ13#9613",
+          "Civ13/Civ13#9390",
+          "Civ13/Civ13#9392",
+          "Civ13/Civ13#9394",
+          "Civ13/Civ13#9396",
+          "Civ13/Civ13#9397",
+          "Civ13/Civ13#9400",
+          "Civ13/Civ13#9402",
+          "Civ13/Civ13#9573",
+          "Civ13/Civ13#9404",
+          "Civ13/Civ13#9406",
+          "Civ13/Civ13#9410",
+          "Civ13/Civ13#9415",
+          "Civ13/Civ13#9417",
+          "Civ13/Civ13#9426",
+          "Civ13/Civ13#9429",
+          "Civ13/Civ13#9445",
+          "Civ13/Civ13#9486",
+          "Civ13/Civ13#9501",
+          "Civ13/Civ13#9616",
+          "Civ13/Civ13#9617",
+          "Civ13/Civ13#9648",
+          "Civ13/Civ13#9646",
+          "Civ13/Civ13#9603",
+          "Civ13/Civ13#9656",
+          "Civ13/Civ13#9659",
+          "Civ13/Civ13#9660"
+        ]
+      },
       "references": [
         {
           "repository": "Civ13/civ13-wiki",
