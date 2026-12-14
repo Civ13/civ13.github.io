@@ -394,10 +394,10 @@
     {
       "id": "modular-aircraft",
       "title": "Aircraft that take off and land",
-      "summary": "Build aircraft from parts, taxi down runways and fly over the map, seeing the ground below and casting a shadow. Hangars and research let players build planes, helicopters and jets with bombs, guns and parachutes. Every runway shows up in the ILS, the autopilot flies approaches down to a landing, and flight plans fly runway to runway across lands. Pop-out cockpit displays show the flight instruments, the ILS and the autopilot. A radar station's scope draws the land around it as a radar picture, with runways, ILS beams and every aircraft in the air as a tagged blip with its track.",
+      "summary": "Build aircraft from parts, taxi down runways and fly over the map, seeing the ground below and casting a shadow. Hangars and research let players build planes, helicopters and jets with bombs, guns and parachutes. Every runway shows up in the ILS, the autopilot flies approaches down to a landing, and flight plans fly runway to runway across lands. Pop-out cockpit displays show the flight instruments, the ILS and the autopilot. A radar station's scope draws the land around it as a radar picture, with runways, ILS beams and every aircraft in the air with its track; a craftable transponder gives an aircraft its full data tag (name, type, height and speed), and one without shows as a bare blip.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Merged: hangars and research make planes, helicopters and jets buildable by players, with bombs, a nose gun, bailing out with a craftable parachute pack, and a 40mm anti-aircraft gun whose flak reaches planes at cruise height. Runway approaches in the ILS, autopilot landings and runway-to-runway flight plans across lands are merged, and so are pop-out cockpit displays (FLIGHT, ILS and AUTO pages). The radar station's scope picture (dark map, runways, ILS beams, tagged aircraft blips with tracks) is merged. Not yet checked in a live game. See Guide to Aircraft.",
+      "availability_note": "Merged: hangars and research make planes, helicopters and jets buildable by players, with bombs, a nose gun, bailing out with a craftable parachute pack, and a 40mm anti-aircraft gun whose flak reaches planes at cruise height. Runway approaches in the ILS, autopilot landings and runway-to-runway flight plans across lands are merged, and so are pop-out cockpit displays (FLIGHT, ILS and AUTO pages). The radar station's scope picture (dark map, runways, ILS beams, tagged aircraft blips with tracks) is merged, and so is the aircraft transponder that gives a blip its name, type, height and speed tag. Not yet checked in a live game. See Guide to Aircraft.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -438,6 +438,21 @@
           "label": "Radar station scope picture",
           "state": "merged",
           "merge_sha": "317e041da84574f77045f979bdd106a6624809ec"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9829,
+          "role": "implementation",
+          "label": "Aircraft transponders for radar tags",
+          "state": "merged",
+          "merge_sha": "6b606bc392c6551b39e0666a61f01dd9d9ba3aab"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1366,
+          "role": "implementation",
+          "label": "Guide to Aircraft: transponders",
+          "state": "open"
         }
       ],
       "completion": null
