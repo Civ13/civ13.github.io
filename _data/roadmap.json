@@ -2699,7 +2699,7 @@
       "summary": "Build upward and downward on every persistent land. Each roof adds a floor above, four underground levels lie under every map, and you can see down through open air. Taller buildings need stronger supports and foundations: earth walls carry two storeys, timber four, clay brick six, stone ten and concrete twenty, so a founded concrete tower rises twenty storeys to a roof terrace. Every floor earns its place: cellars stay cool and keep food, mice and floods never reach upstairs, lofts dry food faster, a chimney carries the hearth's warmth up to the bedrooms, lifts, ramps, scaffolding and iron fire escapes carry people between floors, railings keep people from walking off balconies, a quiet upstairs bedroom adds comfort, and from the roof you can shoot down and send smoke signals further.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Upper storeys with foundations and support rules, seeing down through open air, floors over upper-floor gaps, and storey limits by building material, up to twenty-storey concrete towers, are merged. Four underground levels under every map get slower to dig and richer in ores, and reinforced charges can quarry fresh stone at the bottom level. Stairs down from upper floors, cellars, lofts, shooting down, upstairs bedrooms, rooftop signals, chimneys, lifts through storeys, cranes, ramps, stair loads, railings, gates, fire escapes, scaffolding and fires that burn on their own storey are also merged. A Building Plan display shows each storey with its supports, services, water, exits and a held house plan, and house plans can lay storeys as lofts. Not yet checked in a live game.",
+      "availability_note": "Upper storeys with foundations and support rules, seeing down through open air, floors over upper-floor gaps, and storey limits by building material, up to twenty-storey concrete towers, are merged. Four underground levels under every map get slower to dig and richer in ores, and reinforced charges can quarry fresh stone at the bottom level. Stairs down from upper floors, cellars, cellar windows, lofts, shooting down, upstairs bedrooms, rooftop signals, chimneys, lifts through storeys, cranes, ramps, stair loads, railings, gates, fire escapes, scaffolding and fires that burn on their own storey are also merged. A Building Plan display shows each storey with its supports, services, water, exits and a held house plan, and house plans can lay storeys as lofts. Not yet checked in a live game.",
       "evidence": [],
       "completion": null,
       "references": [
@@ -2838,6 +2838,14 @@
         {
           "repository": "Civ13/civ13-wiki",
           "number": 1332
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9764
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1344
         }
       ]
     },
