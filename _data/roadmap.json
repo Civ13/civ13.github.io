@@ -5854,6 +5854,16 @@
           "repository": "Civ13/Civ13",
           "number": 9704,
           "label": "Cellars on storeys flood by seepage and down the steps; pumps and bailing"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9783,
+          "label": "Shelter hatches lead into the cellar under them; air filters work in dug cellars"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1350,
+          "label": "Shelter hatches over cellars in the Radiation guide"
         }
       ]
     },
