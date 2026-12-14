@@ -4440,10 +4440,10 @@
     {
       "id": "medicine-through-the-ages",
       "title": "Medicine through the ages",
-      "summary": "Medicine grows with the age your land has reached. The handbook gives honest first-aid advice for each ailment with what your people can actually supply, from rinsing wounds with spirits and setting bones to clean sickrooms, sterile operating rooms, saline drips, blood and stomach tests, antidotes, patient monitors, X-rays, ventilators and dialysis. Hook hands and jointed arms, medical records and supply manifests, and modern dentistry round it out.",
+      "summary": "Medicine grows with the age your land has reached. The handbook gives honest first-aid advice for each ailment with what your people can actually supply, from rinsing wounds with spirits and setting bones to clean sickrooms, sterile operating rooms, saline drips, blood and stomach tests, antidotes, patient monitors, X-rays, ventilators and dialysis. Hook hands and jointed arms, artificial organs from glass eyes and pacemakers to artificial hearts, cochlear and retinal implants, medical records and supply manifests, and modern dentistry round it out.",
       "status": "completed",
       "availability": "unverified",
-      "availability_note": "Merged: the treatment matrix and handbook advice, first aid and bone setting, sickroom care, pain care and amputation stumps, clean surgery, pulse checks and saline, stomach samples, open fractures, the medical analyzer and patient monitor, antidotes, prostheses, medical records and manifests, late-age machines and modern dentistry, with a Treatments by Ailment table and Medical guide on the wiki. Not yet checked in a live game.",
+      "availability_note": "Merged: the treatment matrix and handbook advice, first aid and bone setting, sickroom care, pain care and amputation stumps, clean surgery, pulse checks and saline, stomach samples, open fractures, the medical analyzer and patient monitor, antidotes, prostheses, artificial organs (which travel with the character, like prostheses), medical records and manifests, late-age machines and modern dentistry, with a Treatments by Ailment table and Medical guide on the wiki. Not yet checked in a live game.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -4580,6 +4580,22 @@
           "label": "Modern dentistry",
           "state": "merged",
           "merge_sha": "75599d4364eb7945133487b1ac302c85d274b5df"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9792,
+          "role": "implementation",
+          "label": "Artificial organs",
+          "state": "merged",
+          "merge_sha": "b9db8153867f940219de59059c6edaf278d7339b"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9800,
+          "role": "implementation",
+          "label": "Prostheses and artificial organs travel between lands",
+          "state": "merged",
+          "merge_sha": "b1278ca1e3e0c630233ebcc24dc8921d8e766731"
         }
       ],
       "completion": {
@@ -4602,7 +4618,9 @@
           "Civ13/Civ13#7778",
           "Civ13/Civ13#7942",
           "Civ13/Civ13#8205",
-          "Civ13/Civ13#8168"
+          "Civ13/Civ13#8168",
+          "Civ13/Civ13#9792",
+          "Civ13/Civ13#9800"
         ]
       },
       "availability_evidence": null,
@@ -4691,6 +4709,11 @@
           "repository": "Civ13/civ13-wiki",
           "number": 1156,
           "label": "Modern dentistry"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1357,
+          "label": "Artificial organs"
         }
       ]
     },
