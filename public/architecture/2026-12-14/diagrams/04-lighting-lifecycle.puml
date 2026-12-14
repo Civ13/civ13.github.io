@@ -1,0 +1,33 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+title Lighting lifecycle and startup barrier
+[*] --> StartupHook
+StartupHook --> SharedCorners : hook/startup setup_lighting -> create_lighting
+SharedCorners --> OverlaySweeps : corners created with activity deferred
+OverlaySweeps --> CompatibilitySweep : excluded / dynamic sites
+CompatibilitySweep --> FreshActivation : activate fresh corners\n(yielding batches)
+FreshActivation --> Fullbright : sync fullbright coverage
+Fullbright --> ActiveCorners : activate existing corners
+ActiveCorners --> RuntimeQueues : release barrier flags
+SharedCorners --> FailedStartup : exception
+OverlaySweeps --> FailedStartup : exception
+CompatibilitySweep --> FailedStartup : exception
+FreshActivation --> FailedStartup : exception
+ActiveCorners --> FailedStartup : exception
+FailedStartup --> [*] : readiness flags false; rethrow
+RuntimeQueues --> SourceWork : sources process
+SourceWork --> CornerChanges : contribution update
+CornerChanges --> OverlayWork : queued change
+OverlayWork --> RuntimeQueues
+RuntimeQueues --> RestoredDaylight : saved round import
+RestoredDaylight --> RuntimeQueues : apply_restored_lighting via\ntime-of-day worker; sun shadows;\nstained-glass daylight
+note right of SharedCorners
+Neighbouring turfs share corner identity.
+Yielding startup must keep barrier ownership.
+end note
+legend bottom
+code/modules/lighting/lighting_system.dm:108-167
+Pinned c03394dcc22ab0f8d19a013fe5d58efa4d6c4135
+endlegend
+@enduml

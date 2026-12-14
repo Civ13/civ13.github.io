@@ -20,7 +20,9 @@ Source pin: [c03394dcc22ab0f8d19a013fe5d58efa4d6c4135](https://github.com/Civ13/
 
 Executed: the October inventory scripts re-ran over all 4,391 tracked DM files in about 45 seconds, with the same accounting checks passing (unique paths, every literal include exists, four declaration anchors, three call anchors, the two excluded-feature anchors). The research and process extractor found 183 research nodes, 234 prerequisite edges, no unresolved or duplicate ids, and 48 direct process setups. Python AST parsing covered 39,374 function/class declarations with zero parse errors. The research graph was re-rendered with Graphviz and the PDF re-packaged.
 
-Not done: the 18 UML diagrams and the two narrative reports were **not** re-traced. A mechanical comparison of the 215 October report links against the new pin found most line ranges moved, so those pages stay labeled as the October trace. No compiler, DreamDaemon, server or client was run.
+Re-trace, same day: every claim in the 18 UML diagrams and the audit, runtime and persistence reports was checked against the new pin and rewritten where the code changed. The reports now carry 150 source links pinned to c03394dcc22a; each was checked for an existing file and a valid line range, with zero errors. The 17 hand-traced diagrams were redrawn as PlantUML and rendered to SVG and PNG with PlantUML 1.2025.10 and Graphviz with no renderer syntax-error output; the lighting call-candidate graph was regenerated from the new inventory and the research graph is the one generated for the refresh. The PDF atlas and evidence bundle were rebuilt with the new views and reports. No compiler, DreamDaemon, server or client was run.
+
+The 20 October trace is kept unchanged under `/public/architecture/2026-10-20/`, with its original source links to 5bf351248de6.
 
 Reproduce with the scripts in the new bundle's `tools/` folder, using the same commands as below.
 

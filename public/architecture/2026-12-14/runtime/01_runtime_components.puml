@@ -1,0 +1,52 @@
+@startuml
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+title Civ13 startup and runtime owners
+component "Native globals / map creation" as Native
+component "global_init.New\nconfig, references, chemistry" as GI
+component "world.New\nhandover exit, zones, dimensions,\nrestart / standby detection before yield" as World
+component "Save validator boot\n(validate_save=1): preflight, then stop" as Validate
+component "startup hooks\ndynamic proc enumeration" as Hook
+component "Materials / research registry /\nspawn catalogue" as Reg
+component "Master.start_timer_loop\nSStimer only" as Timer
+component "spawn: scheduler.setup\nthen setup_everything" as Setup
+component "processScheduler\n/process subtype discovery" as PS
+component "Jobs / atoms / areas / access lists /\nrecipes / persistence restore decision" as Init
+component "process/ticker.setup" as TP
+component "gameticker.pregame" as Pre
+component "Serverswap watchdog loop" as Watch
+component "Server data / messaging /\npersistence / wall-clock loops" as Loops
+component "processScheduler.start\nrun token / queues / tick budget\n(ceiling lowered by map_cpu)" as Run
+component "movementMachine\nindependent sleeping loop" as MM
+component "Life / process_interval / map.tick\nticker / projectile / research\nscheduled_task / 48 process setups" as Work
+component "addtimer callbacks" as TimerWork
+component "client.Move / mob.Move\nnative collision" as Move
+Native --> GI
+Native --> World
+World ..> Validate : validate-only boot returns early
+World --> Hook
+World --> Reg
+World --> Timer
+World --> Setup
+Timer --> TimerWork
+Setup --> PS
+Setup --> Init
+PS --> TP
+TP --> Pre
+TP --> Watch
+TP --> Loops
+Watch --> Run
+Watch --> MM
+Run --> Work
+MM --> Move
+note bottom of Work
+Polymorphic dispatch to registered objects.
+is_subsystem_member is never overridden;
+deferSetupFor is recorded but never read.
+end note
+legend bottom
+code/world.dm:34-43,82-199,787-817; code/setup.dm:2-231; code/processes/ticker.dm:6-27;
+code/processes/__processScheduler.dm:76-218; code/controllers/mc/master.dm:246-280
+Pinned c03394dcc22ab0f8d19a013fe5d58efa4d6c4135
+endlegend
+@enduml

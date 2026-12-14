@@ -1,0 +1,49 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+title Civ13 movement and collision ownership
+actor Player
+participant "Human mob" as H
+participant movementMachine as M
+participant "client.Move" as C
+participant "living / movable / native Move" as N
+participant "Collision target" as T
+participant "pickaxe_mining_action" as A
+Player -> H : held direction start/stop (or click route)
+loop independent movement loop
+M -> H : held_movement_ready: axes, canmove, delay, fine glide
+M -> C : asynchronous Move (human_input = FALSE)
+C -> C : save freeze / handover arrival / travel hold gates
+C -> C : canmove / moving / delay / submersible / duct
+opt first eligible input
+C -> H : human_subtile_initialize_default -> sub-tile on
+end
+C -> C : loft storey / vehicle deck / region edge / steep terrain
+C -> N : polymorphic movement (sub-tile pulse when enabled)
+N -> T : native passability / collision
+opt human collision
+T -> H : Bump
+H -> H : football / sprint collision
+H -> A : try_bump_mining; reserve actor/turf
+alt eligible mining
+A -> A : perform / do_after(mining_context)
+A -> A : validate actor, tool, turf, offsets
+A -> T : effects only after wait and revalidation
+else chopping or ordinary collision
+H -> N : try_bump_chopping, else inherited Bump
+end
+end
+M -> M : remove busy client; sleep to delay; re-add
+M -> C : sub-tile humans chain the next held step in the same tick
+end
+note over Player,C
+Native movement verbs also enter client.Move.
+The 0.01 s loop setting is not a measured frequency.
+end note
+legend bottom
+code/movementMachine.dm:30-156; code/game/mob/mob_movement.dm:418-1195;
+code/game/mob/living/carbon/carbon.dm:430-445; subtile_movement.dm:600-730;
+code/game/turfs/floor_attackby.dm:763-879
+Pinned c03394dcc22ab0f8d19a013fe5d58efa4d6c4135
+endlegend
+@enduml

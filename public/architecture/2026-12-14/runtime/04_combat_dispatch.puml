@@ -1,0 +1,64 @@
+@startuml
+skinparam backgroundColor white
+skinparam componentStyle rectangle
+skinparam shadowing false
+title Civ13 default item and combat dispatch
+component "atom.Click -> los_click_target -> usr.ClickOn\nclock, target, travel hold, modifier gates" as Click
+component "Modifier / special action" as Mod
+component "Hand / self / adjacency / reach" as Context
+component "item.attack_self" as Self
+component "UnarmedAttack / RangedAttack" as Unarmed
+component "item.resolve_attackby" as Resolve
+component "Pre-hooks: tool work, struck-by-tool,\nfood test, machine upkeep, power adapter" as Hooks
+component "Turf: item.resolve_attack_turf" as Turf
+component "target.attackby" as AB
+component "Object: item.attack_obj\nif unresolved" as AO
+component "Living: offline sleeper / tree refusal" as Refuse
+component "Living surgery branch" as Surgery
+component "resolve_attack_zone\n(combat stance)" as Zone
+component "item.attack\nstamina effort, logs, cooldown" as Attack
+component "target.resolve_item_attack" as Hit
+component "item.apply_hit_effect\nmartial practice x force\n-> target.hit_with_weapon" as Effect
+component "item.afterattack\nif unresolved or ranged" as After
+component "gun: PreFire (aiming) / Fire" as Gun
+component "consume_next_projectile\nweapon-specific ammo / burst" as Ammo
+component "process_projectile\n-> projectile.launch" as Launch
+component "projectile_list / process.projectile\ncap 1000, oldest dropped" as Queue
+component "projectile.process -> handleTurf" as Travel
+component "attack_mob / do_bullet_act\n-> target.bullet_act\npenetration / deletion" as Impact
+Click --> Mod
+Click --> Context
+Context --> Self
+Context --> Unarmed
+Context --> Resolve
+Resolve --> Hooks
+Hooks --> Turf : not taken
+Turf --> AB : not resolved / not turf
+AB --> AO : object, not resolved
+AB --> Refuse : living
+Refuse --> Surgery
+Surgery --> Zone : no surgery
+Zone --> Attack
+Attack --> Hit
+Hit --> Effect : resolved hit
+AO --> After : unresolved
+Context --> After : ranged item
+After --> Gun
+Gun --> Ammo
+Ammo --> Launch
+Launch --> Queue
+Queue --> Travel
+Travel --> Impact
+note bottom of Effect
+Receiver methods are polymorphic.
+A truthy result suppresses later default steps.
+Thrown items, explosions and special weapons
+extend this skeleton rather than following every edge.
+end note
+legend bottom
+code/_onclick/click.dm:7-367; code/_onclick/item_attack.dm:31-164;
+code/modules/projectiles/gun.dm:139-576; projectile.dm:202-952;
+code/processes/projectile.dm:3-45
+Pinned c03394dcc22ab0f8d19a013fe5d58efa4d6c4135
+endlegend
+@enduml

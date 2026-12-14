@@ -13,8 +13,8 @@ ROUTES = ('', 'diagrams', 'audit', 'runtime', 'persistence', 'coverage', 'valida
 ASSET = 'public/architecture/2026-10-20'
 NEW_ASSET = 'public/architecture/2026-12-14'
 NEW_DOWNLOADS = {
-    'Civ13-architecture-UML-atlas.pdf': 'aab1d0fd0d25095d316fab8ef643614ded033d02a0fc483b804c437932fee779',
-    'Civ13-architecture-audit-evidence.zip': 'f49b2ee82d51734fca3561564d1b71ffba9ee35f0f9990712dd7663d7b58a86e',
+    'Civ13-architecture-UML-atlas.pdf': '723235c73602884c632dbc7e0e913893cef12a2cc867ed456f3d7e729ee991ee',
+    'Civ13-architecture-audit-evidence.zip': '83a1588c22481a6509efc151b8bce33d97e7ab264fe5847788e63b7830d06a52',
 }
 DOWNLOADS = {
     'Civ13-architecture-UML-atlas.pdf': '78c375999da1a1fffe40f7c3f9eefdba5b596d2598ab7c9475d2524f8bc3abf7',
@@ -71,6 +71,8 @@ def check(root):
         assert bundle.testzip() is None
         assert 'inventory/call-sites.csv' in bundle.namelist()
         assert 'README.md' in bundle.namelist()
+        for report in ('AUDIT.md', 'runtime/report.md', 'persistence-services/report.md'):
+            assert report in bundle.namelist(), report + ': re-traced report absent from ZIP'
     assert not (root / NEW_ASSET / 'inventory/call-sites.csv').exists(), 'large raw table should stay in ZIP'
     assert not list((root / NEW_ASSET).rglob('*.md')), 'raw Markdown must remain in ZIP only'
     with zipfile.ZipFile(root / ASSET / 'Civ13-architecture-audit-evidence.zip') as bundle:
@@ -84,7 +86,10 @@ def check(root):
     svgs = list((root / ASSET).rglob('*.svg'))
     assert len(svgs) == 20, 'expected 18 UML and 2 graph views'
     svgs += list((root / NEW_ASSET).rglob('*.svg'))
-    assert len(svgs) == 21, 'expected the research graph SVG in the 14 December folder'
+    assert not list((root / NEW_ASSET).rglob('*.html')), 'asset directory must not generate extra Pages documents'
+    new_svgs = list((root / NEW_ASSET).rglob('*.svg'))
+    assert len(new_svgs) == 20, 'expected 18 re-traced UML and 2 graph views in the 14 December folder'
+    svgs += new_svgs
     for path in svgs:
         svg = ET.parse(path)
         for element in svg.iter():

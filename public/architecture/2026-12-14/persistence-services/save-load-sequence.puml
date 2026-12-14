@@ -1,0 +1,58 @@
+@startuml
+!theme plain
+title Save and full ticker-load sequence
+actor "Admin, timer or host" as Caller
+participant "gameticker" as T
+participant "Operation owner" as O
+participant "map_storage" as M
+database "Generation files" as F
+participant "World and clients" as W
+Caller -> T : savemap()
+T -> T : refuse lobby / unloaded standby / failed-load world
+T -> T : wait for lighting, season or weather sweep (up to 10 min)
+T -> O : begin(save)
+alt Busy, dimension, recovery, ship-placement or tutorial hold
+ O --> T : reject without replacing owner
+else Admitted
+ T -> M : run_world_operation(save, owner)
+ M -> W : capture ownership / seats / round / durable metadata
+ M -> F : back up previous completed generation (marker last)
+ M -> F : invalidate active completion marker
+ loop Every z
+  M -> W : freeze players on this level only
+  M -> W : hooks / recursive fields and contents
+  M -> F : typed entries (sparse baseline cells skipped)
+  M -> W : release this level
+ end
+ note over M,W : Tick checks yield; other levels keep playing during capture
+ M -> F : round.json (transfer, visited, death records), then marker
+ T -> O : finish(success) or cleanup + finish(failure)
+ opt failure on a moving animal
+  T -> T : bounded retry
+ end
+end
+== Full load ==
+Caller -> T : loadmap()
+T -> O : begin(load)
+T -> M : prepare dimensions; validate save\n(or trust matching validation record)
+alt Preflight rejection
+ T -> O : finish(false); no map clear
+else Accepted
+ T -> W : elevation profile; zone restore; mark mutation; suspend; ClearMap
+ T -> M : run_world_operation(load, owner)
+ M -> W : allocate all turfs (sparse levels reset to baseline); restore entries
+ M -> W : after_load; registry; opacity and lights
+ alt Mutation or restoration fails
+  T -> O : cleanup; recovery hold; no rollback
+ else Restored
+  T -> W : metadata; durable world; book research; round state;\nzone spawns; dug levels; rock faces
+  T -> W : reclaim players unless a restart owns deferment
+  T -> O : finish(true)
+ end
+end
+legend bottom
+code/modules/persistence/functions.dm:884-903,1290-1546; saving.dm:57-320;
+loading.dm:632-650,1079-1091
+Pinned c03394dcc22ab0f8d19a013fe5d58efa4d6c4135
+endlegend
+@enduml

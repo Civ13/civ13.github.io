@@ -1,0 +1,66 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+left to right direction
+title Core domain types (selected, not every subtype)
+class datum
+class atom
+class area
+class turf
+class "atom/movable" as movable
+class obj
+class mob
+class "mob/living" as living
+class human
+class simple_animal
+class item
+class structure
+class map_metadata
+class reagents
+class nanoui
+class "nanoui/tgui" as tgui
+class research_node
+class client
+class lighting_overlay
+class lighting_corner
+class lighting_source
+class gameticker
+class map_storage
+class persistence_world_operation
+datum <|-- atom
+atom <|-- area
+atom <|-- turf
+atom <|-- movable
+movable <|-- obj
+movable <|-- mob
+mob <|-- living
+living <|-- human
+living <|-- simple_animal
+obj <|-- item
+obj <|-- structure
+obj <|-- map_metadata
+datum <|-- reagents
+datum <|-- nanoui
+nanoui <|-- tgui
+datum <|-- research_node
+datum <|-- map_storage
+datum <|-- persistence_world_operation
+atom "1" o-- "0..1" reagents : optional holder
+client --> mob : controlled body
+turf --> lighting_overlay : renderer
+turf --> lighting_corner : shared references
+lighting_source --> lighting_corner : contributions
+map_metadata --> gameticker : round policy
+map_storage --> persistence_world_operation : one active owner
+note bottom of human
+/mob/living/human is the path at this commit;
+the carbon folder name is historical.
+end note
+note bottom of datum
+Selected native + source hierarchy.
+The lexical table records reopenings and parent_type overrides.
+end note
+legend bottom
+Pinned c03394dcc22ab0f8d19a013fe5d58efa4d6c4135
+endlegend
+@enduml
