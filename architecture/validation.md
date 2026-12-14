@@ -14,7 +14,17 @@ image:
 
 # Validation and reproducibility
 
-Source pin: 5bf351248de6050876fe5b53f91209a970cc5668. Audit date: 2026-10-20.
+## 14 December 2026 refresh
+
+Source pin: [c03394dcc22ab0f8d19a013fe5d58efa4d6c4135](https://github.com/Civ13/Civ13/tree/c03394dcc22ab0f8d19a013fe5d58efa4d6c4135).
+
+Executed: the October inventory scripts re-ran over all 4,391 tracked DM files in about 45 seconds, with the same accounting checks passing (unique paths, every literal include exists, four declaration anchors, three call anchors, the two excluded-feature anchors). The research and process extractor found 183 research nodes, 234 prerequisite edges, no unresolved or duplicate ids, and 48 direct process setups. Python AST parsing covered 39,374 function/class declarations with zero parse errors. The research graph was re-rendered with Graphviz and the PDF re-packaged.
+
+Not done: the 18 UML diagrams and the two narrative reports were **not** re-traced. A mechanical comparison of the 215 October report links against the new pin found most line ranges moved, so those pages stay labeled as the October trace. No compiler, DreamDaemon, server or client was run.
+
+Reproduce with the scripts in the new bundle's `tools/` folder, using the same commands as below.
+
+October trace: source pin 5bf351248de6050876fe5b53f91209a970cc5668, audit date 2026-10-20. The sections below describe that trace.
 
 ## Executed successfully
 
