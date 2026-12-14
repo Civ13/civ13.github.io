@@ -14,6 +14,11 @@ image:
 
 # Persistence and service architecture audit
 
+<div class="architecture-notice" role="note">
+<strong>Traced 20 October 2026.</strong> This page describes the hand-traced review at Civ13 commit [`5bf351248de6`](https://github.com/Civ13/Civ13/tree/5bf351248de6050876fe5b53f91209a970cc5668); its source links point at that commit and stay valid. The code has grown since: it was not re-traced for the 14 December refresh, so treat line-level detail as an October view. Current counts and the changes since are on the [atlas home]({{ '/architecture/' | relative_url }}).
+</div>
+
+
 Scope: static read-only audit of Civ13 master commit `5bf351248de6050876fe5b53f91209a970cc5668`. No compilation, native runtime, paid model request, service action, or deployment was performed. Diagrams describe selected architecture-level paths and explicit branch families, not an exhaustive dynamic execution proof. Files present in the repository do not establish deployment. Mermaid component-like flowcharts are not formal UML component syntax.
 
 ## Production boundary and ownership

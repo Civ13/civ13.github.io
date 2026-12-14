@@ -14,6 +14,11 @@ image:
 
 # Architecture diagrams
 
+<div class="architecture-notice" role="note">
+<strong>Traced 20 October 2026.</strong> This page describes the hand-traced review at Civ13 commit [`5bf351248de6`](https://github.com/Civ13/Civ13/tree/5bf351248de6050876fe5b53f91209a970cc5668); its source links point at that commit and stay valid. The code has grown since: it was not re-traced for the 14 December refresh, so treat line-level detail as an October view. Current counts and the changes since are on the [atlas home]({{ '/architecture/' | relative_url }}).
+</div>
+
+
 Source pin: [`5bf351248de6050876fe5b53f91209a970cc5668`](https://github.com/Civ13/Civ13/tree/5bf351248de6050876fe5b53f91209a970cc5668). These are static abstractions, not exhaustive runtime execution paths. Select an image or SVG link to zoom; editable sources are alongside each view.
 
 ## System overview and boundaries
