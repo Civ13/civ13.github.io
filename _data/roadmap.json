@@ -5864,6 +5864,16 @@
           "repository": "Civ13/civ13-wiki",
           "number": 1350,
           "label": "Shelter hatches over cellars in the Radiation guide"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9785,
+          "label": "Carriers, freighters and cruisers carry their hangar deck and hold as storeys on one-level seas"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1351,
+          "label": "Carriers and slipway ships on one-level lands in the Aircraft Carriers and Boats guides"
         }
       ]
     },
