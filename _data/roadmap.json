@@ -1920,7 +1920,7 @@
       "summary": "Sail between ocean maps, build and maintain offshore oil rigs, and build submarines and underwater bases with pressure, air, flooding and power.",
       "status": "completed",
       "availability": "unverified",
-      "availability_note": "Merged: voyages between lands on the world chart, plotted from sea charts, with rations, storms and sightings; offshore oil from survey to export; underwater bases on Gaia with watertight hatches, moon pools, airlocks, bilge pumps and shore power by subsea cable; watertight compartments, and slipway steel hulls that dive as submarines and are hunted with hydrophones and depth charges. Divers meet seabed predators, a two-seat personal submersible docks in a moon pool or a large submarine's bay, a cable drum lays subsea cable, and interconnector stations trade power and carry mail between lands. Built submarines dive with decks above and below, each with its own air and water, watertight hatches and a periscope. See Guide to Underwater Bases and Guide to Boats.",
+      "availability_note": "Merged: voyages between lands plotted from sea charts, with rations, storms and sightings; offshore oil from survey to export; underwater bases on Gaia with watertight hatches, moon pools, airlocks, bilge pumps and shore power by subsea cable; slipway steel hulls that dive as submarines with decks, compartments and periscopes, hunted with hydrophones and depth charges. Divers meet seabed predators, a personal submersible docks in a moon pool or a submarine's bay, and interconnectors trade power and mail between lands. Divers blend nitrox, helitrox and heliox, reach the abyss in an atmospheric diving suit or by saturation diving from a seabed base, treat the bends in a recompression chamber and read a dive computer. See Guide to Underwater Bases and Guide to Boats.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -2065,6 +2065,38 @@
           "label": "Voyages plotted from sea charts",
           "state": "merged",
           "merge_sha": "dd79ae7cfae7f265db6db462d06f1f08e78132bc"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9793,
+          "role": "implementation",
+          "label": "Diving gas mixes and the gas blending panel",
+          "state": "merged",
+          "merge_sha": "9521ae17c59333a6cab66b65ae905faaf5dbd0c9"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9809,
+          "role": "implementation",
+          "label": "Atmospheric diving suit for the abyss",
+          "state": "merged",
+          "merge_sha": "5ffcb9802f3ac584713bdc6b7afc1a8303626c72"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9810,
+          "role": "implementation",
+          "label": "Saturation diving and heliox",
+          "state": "merged",
+          "merge_sha": "b8a9a4ac171935a146dcf2f97ef629b517732a72"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9814,
+          "role": "implementation",
+          "label": "Recompression chamber and dive computer",
+          "state": "merged",
+          "merge_sha": "b63b51e64c01d967c2626e66acc0b777c420cc4e"
         }
       ],
       "completion": {
@@ -2088,7 +2120,11 @@
           "Civ13/Civ13#8155",
           "Civ13/Civ13#5223",
           "Civ13/Civ13#5263",
-          "Civ13/Civ13#7836"
+          "Civ13/Civ13#7836",
+          "Civ13/Civ13#9793",
+          "Civ13/Civ13#9809",
+          "Civ13/Civ13#9810",
+          "Civ13/Civ13#9814"
         ]
       },
       "references": [
@@ -2166,6 +2202,16 @@
           "repository": "Civ13/civ13-wiki",
           "number": 1282,
           "label": "Guide: decks above and below a submarine"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1359,
+          "label": "Guide: diving gas mixes"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1361,
+          "label": "Guide: the abyss, saturation and recompression"
         }
       ]
     },
