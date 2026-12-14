@@ -1,5 +1,6 @@
 @startuml
 !theme plain
+skinparam componentStyle uml2
 title Persistence components - static production contracts
 component "Admin / persistence loop /\n4-hour checkpoint / startup" as Caller
 component "gameticker\nsavemap / loadmap" as Ticker

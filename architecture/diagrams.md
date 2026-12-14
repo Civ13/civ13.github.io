@@ -80,7 +80,7 @@ This larger graph is provided as a separate zoomable SVG to keep this page light
 
 ### Combat dispatch
 
-<a href="{{ '/public/architecture/2026-12-14/runtime/04_combat_dispatch.svg' | relative_url }}"><img class="architecture-diagram" style="height: auto;" src="{{ '/public/architecture/2026-12-14/runtime/04_combat_dispatch.png' | relative_url }}" loading="lazy" alt="Combat dispatch; full details and source links in the accompanying report" width="809" height="1788"></a>
+<a href="{{ '/public/architecture/2026-12-14/runtime/04_combat_dispatch.svg' | relative_url }}"><img class="architecture-diagram" style="height: auto;" src="{{ '/public/architecture/2026-12-14/runtime/04_combat_dispatch.png' | relative_url }}" loading="lazy" alt="Combat dispatch; full details and source links in the accompanying report" width="864" height="1918"></a>
 
 [SVG]({{ '/public/architecture/2026-12-14/runtime/04_combat_dispatch.svg' | relative_url }}) · [PNG]({{ '/public/architecture/2026-12-14/runtime/04_combat_dispatch.png' | relative_url }}) · [PUML]({{ '/public/architecture/2026-12-14/runtime/04_combat_dispatch.puml' | relative_url }})
 
@@ -98,7 +98,7 @@ This larger graph is provided as a separate zoomable SVG to keep this page light
 
 ### Animal AI states
 
-<a href="{{ '/public/architecture/2026-12-14/runtime/07_animal_ai.svg' | relative_url }}"><img class="architecture-diagram" style="height: auto;" src="{{ '/public/architecture/2026-12-14/runtime/07_animal_ai.png' | relative_url }}" loading="lazy" alt="Animal AI states; full details and source links in the accompanying report" width="2975" height="754"></a>
+<a href="{{ '/public/architecture/2026-12-14/runtime/07_animal_ai.svg' | relative_url }}"><img class="architecture-diagram" style="height: auto;" src="{{ '/public/architecture/2026-12-14/runtime/07_animal_ai.png' | relative_url }}" loading="lazy" alt="Animal AI states; full details and source links in the accompanying report" width="2353" height="770"></a>
 
 [SVG]({{ '/public/architecture/2026-12-14/runtime/07_animal_ai.svg' | relative_url }}) · [PNG]({{ '/public/architecture/2026-12-14/runtime/07_animal_ai.png' | relative_url }}) · [PUML]({{ '/public/architecture/2026-12-14/runtime/07_animal_ai.puml' | relative_url }})
 

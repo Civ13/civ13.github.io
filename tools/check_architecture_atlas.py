@@ -13,8 +13,8 @@ ROUTES = ('', 'diagrams', 'audit', 'runtime', 'persistence', 'coverage', 'valida
 ASSET = 'public/architecture/2026-10-20'
 NEW_ASSET = 'public/architecture/2026-12-14'
 NEW_DOWNLOADS = {
-    'Civ13-architecture-UML-atlas.pdf': '723235c73602884c632dbc7e0e913893cef12a2cc867ed456f3d7e729ee991ee',
-    'Civ13-architecture-audit-evidence.zip': '83a1588c22481a6509efc151b8bce33d97e7ab264fe5847788e63b7830d06a52',
+    'Civ13-architecture-UML-atlas.pdf': '95f038e0c6e1169f68b4ef2a878a60c307c33e13a67a3df77c3530b4520aeee3',
+    'Civ13-architecture-audit-evidence.zip': '55f920518091b6e3ca5ac419253c0ce47384bb487d5eed046b1686c635807f28',
 }
 DOWNLOADS = {
     'Civ13-architecture-UML-atlas.pdf': '78c375999da1a1fffe40f7c3f9eefdba5b596d2598ab7c9475d2524f8bc3abf7',

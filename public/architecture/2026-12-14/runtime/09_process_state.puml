@@ -1,5 +1,5 @@
 @startuml
-skinparam backgroundColor white
+skinparam backgroundColor #FFFFFF
 skinparam shadowing false
 title Civ13 legacy process lifecycle
 [*] --> Idle : construct / setup
