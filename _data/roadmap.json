@@ -5960,7 +5960,7 @@
       "summary": "Electricity works like a real grid. Generators make AC or DC, and converters, rectifiers and inverters change one into the other. Low, medium and high voltage cable join only through transformers and substations, and long low-voltage runs lose power. Overloaded cable sparks and burns out unless a fuse or breaker trips first, and isolators split a grid for safe work. Switchgear fixes to walls, and poles and steel pylons stand several storeys tall. AC frequency sags when generators are overloaded, and a synchroscope joins grids in step. Later eras add HVDC links, subsea cable, a grid control panel, inductive charging pads and microwave power beams that burn anyone in their path. Electric heaters and air conditioners warm or cool whole rooms to a thermostat.",
       "status": "completed",
       "availability": "unverified",
-      "availability_note": "Merged: AC and DC current, voltage levels and transformers, cable ratings with fuses, breakers and isolators, high-voltage pylons and substations, AC frequency and the synchroscope, power electronics with HVDC and subsea cable, the grid control panel, wall-mounted switchgear, pole heights and wireless power, with the Electrical Grids guide on the wiki. Not yet checked in a live game. Electric room heating and air conditioning (2026-12-14, Guide to Construction).",
+      "availability_note": "Merged: AC and DC current, voltage levels and transformers, cable ratings with fuses, breakers and isolators, high-voltage pylons and substations, AC frequency and the synchroscope, power electronics with HVDC and subsea cable, the grid control panel, wall-mounted switchgear, pole heights and wireless power, with the Electrical Grids guide on the wiki. Not yet checked in a live game. Electric room heating and air conditioning (2026-12-14, Guide to Construction). Cables and pipes can be fished through walls from the Building Plan display (2026-12-14).",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -6033,6 +6033,14 @@
           "label": "Electric room heating and air conditioning",
           "state": "merged",
           "merge_sha": "c0e51be0c8f81c862d199b4a2e697e283af44e3a"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9828,
+          "role": "implementation",
+          "label": "Fish cables and pipes through walls from the building plan",
+          "state": "merged",
+          "merge_sha": "23a335f89f220e7b20d95e1cd405dfb8f054ade2"
         }
       ],
       "completion": {
@@ -6055,6 +6063,11 @@
           "repository": "Civ13/civ13-wiki",
           "number": 1340,
           "label": "Electrical Grids guide"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1365,
+          "label": "Construction guide: fishing from the building plan"
         }
       ]
     }
