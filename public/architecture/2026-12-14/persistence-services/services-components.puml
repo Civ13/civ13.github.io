@@ -1,5 +1,6 @@
 @startuml
 !theme plain
+skinparam componentStyle uml2
 title External services and host boundaries
 left to right direction
 actor "BYOND client" as Client

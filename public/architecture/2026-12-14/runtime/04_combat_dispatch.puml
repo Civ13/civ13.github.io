@@ -1,6 +1,5 @@
 @startuml
-skinparam backgroundColor white
-skinparam componentStyle rectangle
+skinparam backgroundColor #FFFFFF
 skinparam shadowing false
 title Civ13 default item and combat dispatch
 component "atom.Click -> los_click_target -> usr.ClickOn\nclock, target, travel hold, modifier gates" as Click
