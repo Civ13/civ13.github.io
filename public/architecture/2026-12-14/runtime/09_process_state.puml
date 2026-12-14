@@ -1,0 +1,32 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+title Civ13 legacy process lifecycle
+[*] --> Idle : construct / setup
+Idle --> Queued : enabled, allowed game state, interval due
+Queued --> Queued : budget admission deferred
+Queued --> Running : relayProcess / started
+Running --> Idle : finished; clear completed snapshot
+Running --> IdleWithWork : budget return and nonempty snapshot\n(resume_pending)
+IdleWithWork --> Queued : next pass, without waiting an interval
+Running --> MaybeHung : elapsed exceeds warning
+MaybeHung --> ProbablyHung : elapsed exceeds alert
+ProbablyHung --> Hung : elapsed exceeds restart threshold
+Hung --> Replaced : update / handleHung / restartProcess
+Replaced --> Idle : same runtime type; copied state; owner replacement
+note right of Idle
+Disabled, paused and game-state gates are separate.
+Paused processes can be admitted but skip fire.
+end note
+note right of Running
+VERY_HIGH uses live lists and skips the budget check.
+Other priorities copy lists and keep unfinished snapshots.
+Tick ceiling: 40-80% of a tick, lowered by map_cpu.
+Scheduler start uses a token to retire prior loops.
+end note
+legend bottom
+code/processes/__processScheduler.dm:102-306; code/processes/_process.dm:155-170;
+code/processes/___defines.dm:25-31
+Pinned c03394dcc22ab0f8d19a013fe5d58efa4d6c4135
+endlegend
+@enduml

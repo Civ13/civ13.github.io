@@ -1,0 +1,49 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+title Player input dispatch (abstracted branches)
+actor Player
+participant "BYOND callback" as Engine
+participant "atom.Click" as Atom
+participant "mob.ClickOn" as Mob
+participant "target subtype" as Target
+participant "held item subtype" as Item
+participant "client.Topic" as Topic
+Player -> Engine : click atom / browser link
+alt Atom click
+Engine -> Atom : Click(location, control, params)
+Atom -> Atom : los_click_target: hidden object -> its tile
+Atom -> Mob : usr.ClickOn(target, params)
+Mob -> Mob : target / click clock / travel hold / modifiers
+alt Modifier shortcut
+Mob -> Target : modifier-specific dispatch
+else Ordinary action
+Mob -> Mob : equipment / state / range gates
+alt Held item and suitable range
+Mob -> Item : resolve_attackby(target)
+Item -> Item : tool work, struck-by-tool,\nmachine and adapter hooks
+Item -> Target : attackby(item, actor)
+Mob -> Item : afterattack(target, actor, adjacency, params)
+else Empty hand or ranged action
+Mob -> Target : UnarmedAttack / RangedAttack routing
+end
+end
+else Browser href
+Engine -> Topic : Topic(href, list, hsrc)
+alt chat ping / ready / translate
+Topic -> Topic : answered for this client only
+else any other route
+Topic -> Topic : require usr == mob
+Topic -> Target : parent / native href target dispatch
+end
+end
+note over Mob,Item
+Overrides, queued callbacks and early returns change actual paths.
+Exact source decides authorization order.
+end note
+legend bottom
+code/_onclick/click.dm:7-367; code/_onclick/item_attack.dm:31-62;
+code/modules/client/client_procs.dm:23-51
+Pinned c03394dcc22ab0f8d19a013fe5d58efa4d6c4135
+endlegend
+@enduml

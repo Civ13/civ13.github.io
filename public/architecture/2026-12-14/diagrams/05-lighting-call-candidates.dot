@@ -1,0 +1,36 @@
+digraph G {
+rankdir=LR;
+graph [label="create_lighting: lexical name candidates only; 0 edges omitted by size limit", labelloc=t];
+node [shape=box,fontname="DejaVu Sans"];
+"code/modules/lighting/lighting_system.dm:114" [label="/create_lighting\ncode/modules/lighting/lighting_system.dm:114",URL="https://github.com/Civ13/Civ13/blob/c03394dcc22ab0f8d19a013fe5d58efa4d6c4135/code/modules/lighting/lighting_system.dm#L114"];
+"code/__defines/time_of_day.dm:25" [label="/pick_TOD\ncode/__defines/time_of_day.dm:25",URL="https://github.com/Civ13/Civ13/blob/c03394dcc22ab0f8d19a013fe5d58efa4d6c4135/code/__defines/time_of_day.dm#L25"];
+"tests/lighting_startup/probe.dm:151" [label="/pick_TOD\ntests/lighting_startup/probe.dm:151",URL="https://github.com/Civ13/Civ13/blob/c03394dcc22ab0f8d19a013fe5d58efa4d6c4135/tests/lighting_startup/probe.dm#L151"];
+"code/modules/lighting/lighting_system.dm:56" [label="/create_all_lighting_corners\ncode/modules/lighting/lighting_system.dm:56",URL="https://github.com/Civ13/Civ13/blob/c03394dcc22ab0f8d19a013fe5d58efa4d6c4135/code/modules/lighting/lighting_system.dm#L56"];
+"code/modules/lighting/lighting_system.dm:14" [label="/create_all_lighting_overlays\ncode/modules/lighting/lighting_system.dm:14",URL="https://github.com/Civ13/Civ13/blob/c03394dcc22ab0f8d19a013fe5d58efa4d6c4135/code/modules/lighting/lighting_system.dm#L14"];
+"code/modules/lighting/lighting_system.dm:43" [label="/create_startup_compatibility_overlays\ncode/modules/lighting/lighting_system.dm:43",URL="https://github.com/Civ13/Civ13/blob/c03394dcc22ab0f8d19a013fe5d58efa4d6c4135/code/modules/lighting/lighting_system.dm#L43"];
+"code/modules/lighting/lighting_corner.dm:118" [label="/datum/lighting_corner/update_active\ncode/modules/lighting/lighting_corner.dm:118",URL="https://github.com/Civ13/Civ13/blob/c03394dcc22ab0f8d19a013fe5d58efa4d6c4135/code/modules/lighting/lighting_corner.dm#L118"];
+"code/_helpers/game.dm:247" [label="/environment_sweep_pause\ncode/_helpers/game.dm:247",URL="https://github.com/Civ13/Civ13/blob/c03394dcc22ab0f8d19a013fe5d58efa4d6c4135/code/_helpers/game.dm#L247"];
+"tests/light_plane_composition/probe.dm:51" [label="/environment_sweep_pause\ntests/light_plane_composition/probe.dm:51",URL="https://github.com/Civ13/Civ13/blob/c03394dcc22ab0f8d19a013fe5d58efa4d6c4135/tests/light_plane_composition/probe.dm#L51"];
+"tests/lighting_startup/probe.dm:155" [label="/environment_sweep_pause\ntests/lighting_startup/probe.dm:155",URL="https://github.com/Civ13/Civ13/blob/c03394dcc22ab0f8d19a013fe5d58efa4d6c4135/tests/lighting_startup/probe.dm#L155"];
+"tests/mountain_seams/probe.dm:136" [label="/environment_sweep_pause\ntests/mountain_seams/probe.dm:136",URL="https://github.com/Civ13/Civ13/blob/c03394dcc22ab0f8d19a013fe5d58efa4d6c4135/tests/mountain_seams/probe.dm#L136"];
+"tests/reserved_lighting/probe.dm:36" [label="/environment_sweep_pause\ntests/reserved_lighting/probe.dm:36",URL="https://github.com/Civ13/Civ13/blob/c03394dcc22ab0f8d19a013fe5d58efa4d6c4135/tests/reserved_lighting/probe.dm#L36"];
+"tests/root_tree_presentation/fixture.dm:165" [label="/environment_sweep_pause\ntests/root_tree_presentation/fixture.dm:165",URL="https://github.com/Civ13/Civ13/blob/c03394dcc22ab0f8d19a013fe5d58efa4d6c4135/tests/root_tree_presentation/fixture.dm#L165"];
+"code/modules/lighting/lighting_composition.dm:45" [label="/sync_fullbright_coverage_world\ncode/modules/lighting/lighting_composition.dm:45",URL="https://github.com/Civ13/Civ13/blob/c03394dcc22ab0f8d19a013fe5d58efa4d6c4135/code/modules/lighting/lighting_composition.dm#L45"];
+"tests/lighting_startup/probe.dm:5" [label="/sync_fullbright_coverage_world\ntests/lighting_startup/probe.dm:5",URL="https://github.com/Civ13/Civ13/blob/c03394dcc22ab0f8d19a013fe5d58efa4d6c4135/tests/lighting_startup/probe.dm#L5"];
+"code/modules/lighting/lighting_system.dm:68" [label="/activate_existing_lighting_corners\ncode/modules/lighting/lighting_system.dm:68",URL="https://github.com/Civ13/Civ13/blob/c03394dcc22ab0f8d19a013fe5d58efa4d6c4135/code/modules/lighting/lighting_system.dm#L68"];
+"code/modules/lighting/lighting_system.dm:114" -> "code/__defines/time_of_day.dm:25" [style=dashed,label="pick_TOD (name candidate)"];
+"code/modules/lighting/lighting_system.dm:114" -> "tests/lighting_startup/probe.dm:151" [style=dashed,label="pick_TOD (name candidate)"];
+"code/modules/lighting/lighting_system.dm:114" -> "code/modules/lighting/lighting_system.dm:56" [style=dashed,label="create_all_lighting_corners (name candidate)"];
+"code/modules/lighting/lighting_system.dm:114" -> "code/modules/lighting/lighting_system.dm:14" [style=dashed,label="create_all_lighting_overlays (name candidate)"];
+"code/modules/lighting/lighting_system.dm:114" -> "code/modules/lighting/lighting_system.dm:43" [style=dashed,label="create_startup_compatibility_overlays (name candidate)"];
+"code/modules/lighting/lighting_system.dm:114" -> "code/modules/lighting/lighting_corner.dm:118" [style=dashed,label="update_active (name candidate)"];
+"code/modules/lighting/lighting_system.dm:114" -> "code/_helpers/game.dm:247" [style=dashed,label="environment_sweep_pause (name candidate)"];
+"code/modules/lighting/lighting_system.dm:114" -> "tests/light_plane_composition/probe.dm:51" [style=dashed,label="environment_sweep_pause (name candidate)"];
+"code/modules/lighting/lighting_system.dm:114" -> "tests/lighting_startup/probe.dm:155" [style=dashed,label="environment_sweep_pause (name candidate)"];
+"code/modules/lighting/lighting_system.dm:114" -> "tests/mountain_seams/probe.dm:136" [style=dashed,label="environment_sweep_pause (name candidate)"];
+"code/modules/lighting/lighting_system.dm:114" -> "tests/reserved_lighting/probe.dm:36" [style=dashed,label="environment_sweep_pause (name candidate)"];
+"code/modules/lighting/lighting_system.dm:114" -> "tests/root_tree_presentation/fixture.dm:165" [style=dashed,label="environment_sweep_pause (name candidate)"];
+"code/modules/lighting/lighting_system.dm:114" -> "code/modules/lighting/lighting_composition.dm:45" [style=dashed,label="sync_fullbright_coverage_world (name candidate)"];
+"code/modules/lighting/lighting_system.dm:114" -> "tests/lighting_startup/probe.dm:5" [style=dashed,label="sync_fullbright_coverage_world (name candidate)"];
+"code/modules/lighting/lighting_system.dm:114" -> "code/modules/lighting/lighting_system.dm:68" [style=dashed,label="activate_existing_lighting_corners (name candidate)"];
+}

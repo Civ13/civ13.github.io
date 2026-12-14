@@ -1,0 +1,77 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+title Civ13 research ownership and dependencies
+class ResearchNode {
+ id
+ tree
+ cost_ticks
+ min_bench_tier
+ mode
+ prereqs
+ era_tier
+}
+class SharedRegistry {
+ research_nodes
+ recipe_node_requirements
+ build_research_tree()
+ get_recipe_node_req()
+}
+class MapMetadata {
+ faction progress entries
+ faction_baseline_era
+ ordinal_age
+ book_research
+ is_node_done()
+ node_prereqs_met()
+ add_research_ticks()
+ complete_node()
+ faction_has_active_researcher()
+}
+class ResearchBench {
+ faction (none in book mode)
+ tier
+ assigned_node
+ research_queue
+ analysis_tick()
+ book_analysis_tick()
+ faction_analysis_tick()
+}
+class ResearchBook {
+ research_chapters
+ research_progress
+}
+class "human (character knowledge)" as CharacterKnowledge {
+ known_recipe_nodes
+ crafting_recipe_allowed() (recipe_gates.dm)
+}
+class ResearchProcess {
+ schedule_interval = 10 seconds
+ resumable bench snapshot
+}
+class Material {
+ generate_recipes_civs()
+}
+SharedRegistry "1" *-- "many" ResearchNode : definitions
+MapMetadata "1" o-- "many" ResearchBench : faction mode
+ResearchBench --> MapMetadata : authorize and credit progress
+ResearchBench --> ResearchBook : book mode: progress written into the book
+ResearchBook ..> CharacterKnowledge : studying a chapter teaches it
+ResearchBench --> SharedRegistry : resolve assigned node
+ResearchProcess --> ResearchBench : registered bench list
+Material --> SharedRegistry : recipe path to node id
+Material --> MapMetadata : node done / era listing
+Material --> CharacterKnowledge : book-research worlds
+ResearchNode --> ResearchNode : prerequisite ids
+note bottom of MapMetadata
+ANALYSIS: study reaches cost.
+PROTOTYPE: study plus submitted prototype (ticks held at cost).
+Main-tree baseline: factionless = current era; faction = era when founded.
+Prototype capstones above the world era advance ordinal_age.
+end note
+legend bottom
+code/modules/research_tree/research_bench.dm:73-117; research_faction.dm:128-315;
+book_research.dm:1-22; character_knowledge.dm:1-12; recipe_gates.dm:100
+Pinned c03394dcc22ab0f8d19a013fe5d58efa4d6c4135
+endlegend
+@enduml

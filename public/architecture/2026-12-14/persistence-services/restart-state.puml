@@ -1,0 +1,48 @@
+@startuml
+!theme plain
+title Generation-bound restart, shutdown and handover recovery
+hide empty description
+[*] --> Running
+Running --> Countdown : execute admitted; durable profile
+Running --> Running : busy / unsupported / allocation rejection
+Countdown --> Running : admin calls it off
+Countdown --> Saving : notice given (or unplayed handover skips save)
+Saving --> Running : save failure; no unresolved intent
+Saving --> IntentPublished : generation validated; intent read back
+IntentPublished --> ReplacingWorld : restart or shutdown (stop marker for host)
+IntentPublished --> HandoverWait : handover: world moving, late arrivals held
+IntentPublished --> Running : returned failure; owned intent consumed
+IntentPublished --> RecoveryHold : intent cleanup fails
+HandoverWait --> Running : host cancels or timeout
+HandoverWait --> ReplacingWorld : host releases; exit marker; reboot out
+state "Standby world" as Standby {
+  [*] --> StandbyBoot : -params standby=PORT
+  StandbyBoot --> StandbyPrepare : clear boot map; shape turfs from last save
+  StandbyPrepare --> StartupHold : standby_load names the save
+}
+ReplacingWorld --> StartupHold : new process detects intent
+StartupHold --> Preflight : intent and dimension validation
+Preflight --> RecoveryHold : malformed / mismatch / budget refusal
+Preflight --> Importing : matching completed generation
+Importing --> RecoveryHold : post-mutation failure
+Importing --> ConsumingIntent : import complete
+ConsumingIntent --> RecoveryHold : intent changed / deletion fails
+ConsumingIntent --> ReclaimPlayers : matching intent consumed
+ReclaimPlayers --> Running : eligible clients restored (standby opens the port)
+RecoveryHold --> Preflight : explicit resume; no partial failed import
+note right of RecoveryHold
+No fresh-round fallback or automatic retry.
+A partial failed import needs a restart from
+the original map with preserved files.
+end note
+note left of HandoverWait
+Play after a level's capture does not reach the
+standby; players are warned. A failed standby load
+leaves the old world running.
+end note
+legend bottom
+code/modules/persistence/restart_transaction.dm:178-188,334-564; standby_prepare.dm;
+nomads_lifecycle.dm:166-200
+Pinned c03394dcc22ab0f8d19a013fe5d58efa4d6c4135
+endlegend
+@enduml

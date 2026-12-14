@@ -1,0 +1,41 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+title NanoUI and tgui interaction boundary
+actor Player
+participant "client.Topic" as C
+participant "datum/nanoui\n(or nanoui/tgui transport)" as UI
+participant "topic_state" as State
+participant "src_object" as O
+participant "GLOB.nanomanager" as Manager
+Player -> C : browser href
+C -> C : validate usr == mob
+C -> UI : native target Topic
+UI -> UI : update_status(0)
+UI -> State : interaction policy
+alt status not interactive or user != usr
+UI --> Player : ignore
+else authorized interaction
+alt fixed owned action (prompt, picker, paper editor)
+UI -> UI : consume_topic handles it after the same checks
+else gameplay action
+UI -> O : Topic(href, href_list, state)
+alt source returns true or map toggle
+UI -> Manager : update_uis(src_object)
+Manager -> UI : update / push data
+UI --> Player : window update
+end
+end
+end
+note over UI,O
+The tgui subclass only changes transport: NanoUI's manager
+and topic states stay authoritative. Other direct Topic
+handlers have their own gates. The Crafting window is a
+src_object here and still owns its own row and reach checks.
+end note
+legend bottom
+code/modules/nano/_nanoui.dm:517-541; code/modules/nano/tgui.dm:1-40;
+code/modules/nano/interaction/
+Pinned c03394dcc22ab0f8d19a013fe5d58efa4d6c4135
+endlegend
+@enduml

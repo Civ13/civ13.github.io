@@ -1,0 +1,36 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+title Civ13 gameticker lifecycle (static abstraction)
+[*] --> StartupGate
+StartupGate --> StartupGate : persistence startup_hold
+StartupGate --> RestoredPhase : round_restored
+StartupGate --> Pregame : fresh round\n(map variations, region autostart)
+Pregame --> Pregame : countdown paused / vote waits
+Pregame --> Held : persistent map or cancelled lobby
+Held --> SettingUp : admin start / region autostart
+Pregame --> SettingUp : countdown reaches zero\n(next tick without a countdown)
+SettingUp --> Pregame : startup hold / save running / too few players
+SettingUp --> RestoredPhase : import completes during admission
+SettingUp --> Playing : characters / minds / equip / TOD / roundstart hook
+RestoredPhase --> Playing : resume saved active round
+Playing --> Playing : persistent round clears finished
+Playing --> Finished : normal round and ticker.finished
+Finished --> Playing : persistence recheck
+Finished --> EndDelayed : admin delay_end
+Finished --> RebootPending : roundend hook / epoch-adjusted timeout
+RebootPending --> EndDelayed : delay_end before reboot
+RebootPending --> Playing : persistence recheck
+RebootPending --> RebootGate : world.Reboot
+RebootGate --> RebootBlocked : save or restart owns recovery
+RebootGate --> [*] : ordinary restart (barracks return on TDM)
+note right of RestoredPhase
+Restored rounds skip character creation,
+equipment and map seeding.
+end note
+legend bottom
+code/game/gameticker.dm:56-293; code/game/objects/map_metadata/_map_metadata.dm:476-519;
+code/world.dm:309-358
+Pinned c03394dcc22ab0f8d19a013fe5d58efa4d6c4135
+endlegend
+@enduml

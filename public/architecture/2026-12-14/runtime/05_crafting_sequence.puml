@@ -1,0 +1,46 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+title Civ13 crafting transaction skeleton
+actor Player
+participant "Crafting window (tgui)\nor classic list Topic" as S
+participant "Material recipes" as M
+participant "Research / era / knowledge" as R
+participant produce_recipe as P
+participant do_after as D
+participant "World objects" as W
+Player -> S : open held stack (or nearby storage)
+S -> M : applicable recipes
+M -> R : node done, book-era listing, personal knowledge,\nera / feature gates; unmapped rows fail closed
+R --> M : allowed records
+M --> S : stack_recipe datums / result_type
+Player -> S : craft row, quantity, answers
+S -> S : row id still matches list; actor / reach gates
+S -> P : can_build_recipe FALSE; produce_recipe(R, qty, actor, options)
+P -> P : source still reachable; recipe allowed for this character
+P -> P : ordered guards; component needs (handles, parts);\nproduct prompts or passed options
+opt timed recipe
+P -> D : adjusted duration
+loop cooperative waits
+D -> D : actor / location / hand / target checks
+end
+D --> P : success or cancellation
+end
+alt cancellation / failed revalidation
+P --> S : branch-specific cleanup and return
+else commit admitted
+P -> P : revalidate special inputs and ownership
+P -> S : use(required, actor)
+P -> W : new recipe.result_type; configure result
+end
+P --> S : return; release can_build_recipe
+note over P,W
+Debit order and cancellation vary by recipe branch.
+This skeleton is not a blanket atomicity guarantee.
+end note
+legend bottom
+code/game/objects/items/stacks/crafting_window.dm; stack.dm:424-,2463-2498;
+civ_recipes.dm:124-202; craft_guards.dm; craft_needs.dm; craft_products.dm; craft_storage.dm
+Pinned c03394dcc22ab0f8d19a013fe5d58efa4d6c4135
+endlegend
+@enduml

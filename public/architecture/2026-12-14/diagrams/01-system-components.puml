@@ -1,0 +1,49 @@
+@startuml
+skinparam backgroundColor white
+skinparam componentStyle rectangle
+skinparam shadowing false
+left to right direction
+title Civ13 conceptual component architecture (source pinned)
+actor "Player / administrator" as U
+component "BYOND client\nverbs, Click, Topic, HUD,\nNanoUI / tgui windows" as C
+component "BYOND runtime\nworld / native callbacks" as E
+component "Global initialization\nworld.New / startup hooks" as B
+component "Legacy processScheduler\nall periodic work" as S
+component "Controller loop\nSStimer only (addtimer)" as T
+component "Ticker / map_metadata\njobs / factions" as R
+component "Mob Life / objects\nweather / chemistry / vehicles" as G
+component "Lighting sources\nshared corners / overlays" as L
+component "Gameplay content\ncrafting / research / storeys" as D
+component "Persistence\nowned save/load, restart,\nhandover, region travel" as P
+database "Per-z saves (formats 3-5)\ndurable graph / markers" as F
+component "File spools / world Topic\nlifecycle + agent control\nwebhooks" as I
+component "Host tooling\nshard group, gateway, relay,\nlauncher, Help bridge, bot" as X
+component "Peer region worlds\n(same host)" as W
+U --> C
+C --> E
+E --> B
+B --> S
+B --> T
+S --> R
+S --> G
+S --> L
+C --> G : input dispatch
+G --> D
+R --> P
+G --> P
+P --> F
+S --> C : UI updates
+E --> I
+I <--> X
+P <--> W : travel via transfer agent
+X --> W : start / update / handover
+note bottom of T
+Started by world.New through Master.start_timer_loop().
+Only SStimer runs here; every /process stays on the legacy scheduler.
+end note
+legend bottom
+code/world.dm:82-199; code/controllers/mc/master.dm:246-280;
+code/modules/persistence/shard_group.dm; scripts/shard-group/
+Pinned c03394dcc22ab0f8d19a013fe5d58efa4d6c4135
+endlegend
+@enduml
