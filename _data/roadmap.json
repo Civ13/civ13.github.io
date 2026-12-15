@@ -452,7 +452,8 @@
           "number": 1366,
           "role": "implementation",
           "label": "Guide to Aircraft: transponders",
-          "state": "open"
+          "state": "merged",
+          "merge_sha": "de0de457debb05d64d5e03882da954840f4233f6"
         }
       ],
       "completion": null
