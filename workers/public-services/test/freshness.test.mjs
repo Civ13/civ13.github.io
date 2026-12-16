@@ -12,7 +12,7 @@ function bodies() {
     status: { state: 'fresh', as_of: iso(NOW), providers: [{ ...snapshot, provider: 'civ13.com',
       state: 'fresh', expires_at: iso(NOW + 30000), source_url: 'https://civ13.com/', last_success_at: iso(NOW) }] },
     launcher: { state: 'fresh', as_of: iso(NOW), expires_at: iso(NOW + 3600000), last_success_at: iso(NOW),
-      launcher: { ...feed, size: 1, published_at: iso(NOW), verification: 'fixture', release_url: 'https://github.com/Civ13/Civ13/releases' } },
+      launcher: { ...feed, size: 1, published_at: iso(NOW), verification: 'fixture', release_url: 'https://github.com/valzargaming/byond-server-manager/releases' } },
   };
 }
 async function harness({ data = bodies(), wallSkew = 0, latency = 0 } = {}) {

@@ -44,7 +44,7 @@ mapping. Names and modes in live rows come only from validated producer data.
 
 The canonical native launcher feed remains owned by Civ13's release workflow:
 
-- [Stable feed](https://raw.githubusercontent.com/Civ13/Civ13/native-launcher-updates/native-launcher-channel.json).
+- [Stable feed](https://raw.githubusercontent.com/valzargaming/byond-server-manager/native-launcher-updates/native-launcher-channel.json).
 - Observed feed commit `1ab32d97cc32ba303ff78259eb8623d0e4428e59`, blob
   `35a12dce7cab5a7c06943c8b40be7e45a18a52e5`.
 - Observed [launcher 1.0.8 release](https://github.com/Civ13/Civ13/releases/tag/launcher-v1.0.8),
