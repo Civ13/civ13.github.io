@@ -6161,6 +6161,86 @@
           "label": "Guide to Explosives and chemistry update"
         }
       ]
+    },
+    {
+      "id": "ocean-navigation",
+      "title": "Ocean navigation: any heading, instruments, currents and tides",
+      "summary": "Ships steer at any heading with rudder orders instead of turning by quarters. The sea pushes back: broad currents and wind drift set a ship off her course, swell rocks her bow in a fresh wind, and near the shore the tide runs in and out. Tides rise a little over once an hour, flood low shore land at high water and bare the flats at low water, where a ship takes the ground until the tide returns. Each era finds north its own way, from reading the sky and a lodestone needle to the compass, the binnacle and the gyrocompass, and a log line and a radio direction finder tell speed, set and bearing. Masts cast sun shadows on the deck.",
+      "status": "in_progress",
+      "availability": "unverified",
+      "availability_note": "Merged: rudder steering at any heading for built hulls and modular ships, sea currents and swell, the heading instruments, the log line and radio direction finder, mast shadows, tides with flats and tidal streams, with the Guide to Boats on the wiki. Still planned: each player choosing how the view lines up with the vehicle they ride, and hiding north at sea on maps that turn it on. Not yet checked in a live game.",
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9860,
+          "role": "implementation",
+          "label": "Sea navigation coverage by era",
+          "state": "merged",
+          "merge_sha": "4bf28dd6f21a48ba213ff2401baad79771f9875a"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9867,
+          "role": "implementation",
+          "label": "Built hulls steer at any heading by rudder orders",
+          "state": "merged",
+          "merge_sha": "044b9bbedfde6e6daebe59d13b3de0cc5dbfbe0f"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9870,
+          "role": "implementation",
+          "label": "Modular ships steer at any heading by their rudder",
+          "state": "merged",
+          "merge_sha": "adc3d8c66a0ae88a69012eab367026384b257b0a"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9878,
+          "role": "implementation",
+          "label": "Sea currents and swell, and an era ladder of heading instruments",
+          "state": "merged",
+          "merge_sha": "f9e9debe35185cc6b67821740e9819fcfd8379b3"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9879,
+          "role": "implementation",
+          "label": "Mast shadows, bow words in Look Around, and tides",
+          "state": "merged",
+          "merge_sha": "d547188e4e0c13c1685285d047e0ad1695c6454a"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9881,
+          "role": "implementation",
+          "label": "Low-water flats where ships take the ground",
+          "state": "merged",
+          "merge_sha": "070bf4c8672a12718a5615591b805de5ac5b5e4f"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9882,
+          "role": "implementation",
+          "label": "Tidal streams near the shore",
+          "state": "merged",
+          "merge_sha": "f1f41f78862f8f50a0459bd7555d698842896feb"
+        }
+      ],
+      "completion": null,
+      "availability_evidence": null,
+      "references": [
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1372,
+          "label": "Guide to Boats: rudder, finding north, currents and tides"
+        },
+        {
+          "repository": "Civ13/civ13-wiki",
+          "number": 1373,
+          "label": "Guide to Boats: flats and tidal streams"
+        }
+      ]
     }
   ]
 }
