@@ -9,11 +9,11 @@ export function directory(provider = 'civ13.com', time = NOW) {
 }
 export const feed = {
   schema: 1, version: '1.0.8', sha256: '7f4d5f508bb324b0458cf0cf3bb76a64d219962ed7e21d4f8a5cd29e4048fe2c',
-  url: 'https://github.com/Civ13/Civ13/releases/download/launcher-v1.0.8/Civ13.exe',
+  url: 'https://github.com/valzargaming/byond-server-manager/releases/download/launcher-v1.0.8/Civ13.exe',
 };
 export function release() {
   return { tag_name: 'launcher-v1.0.8', draft: false, prerelease: false,
-    html_url: 'https://github.com/Civ13/Civ13/releases/tag/launcher-v1.0.8', published_at: '2026-10-26T19:35:59Z',
+    html_url: 'https://github.com/valzargaming/byond-server-manager/releases/tag/launcher-v1.0.8', published_at: '2026-10-26T19:35:59Z',
     assets: [{ name: 'Civ13.exe', state: 'uploaded', size: 35167763,
       browser_download_url: feed.url, digest: `sha256:${feed.sha256}` }] };
 }

@@ -12,7 +12,7 @@ export const page = `<!doctype html>
 <section aria-labelledby="launcher-heading"><h2 id="launcher-heading">Windows launcher</h2><div id="launcher">Launcher metadata has not been loaded.</div>
 <p>Downloads remain on GitHub Releases. This page does not install or run software. Compare the downloaded file's SHA-256 before running it.</p></section>
 <footer><p><a href="https://github.com/Civ13/civ13.github.io/tree/master/workers/public-services">Source and data policy</a> ·
-<a href="https://github.com/Civ13/Civ13/releases">Launcher releases</a></p><p>No player names or account identifiers are shown. Cached data is temporary and may be unavailable.</p></footer>
+<a href="https://github.com/valzargaming/byond-server-manager/releases">Launcher releases</a></p><p>No player names or account identifiers are shown. Cached data is temporary and may be unavailable.</p></footer>
 </main></body></html>`;
 
 export const script = `const byId = id => document.getElementById(id);

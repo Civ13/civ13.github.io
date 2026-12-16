@@ -1,8 +1,8 @@
 export const PROVIDERS = Object.freeze(['civ13.com', 'valzargaming.com']);
 export const STATUS_URLS = Object.freeze(PROVIDERS.map(host =>
   `https://civ13.com/.well-known/civ13/servers.json?provider=${host}`));
-export const FEED_URL = 'https://raw.githubusercontent.com/Civ13/Civ13/native-launcher-updates/native-launcher-channel.json';
-const RELEASE_BASE = 'https://api.github.com/repos/Civ13/Civ13/releases/tags/launcher-v';
+export const FEED_URL = 'https://raw.githubusercontent.com/valzargaming/byond-server-manager/native-launcher-updates/native-launcher-channel.json';
+const RELEASE_BASE = 'https://api.github.com/repos/valzargaming/byond-server-manager/releases/tags/launcher-v';
 const SECOND = 1000;
 const HOUR = 3600 * SECOND;
 const MAX_BODY = 512 * 1024;
@@ -87,9 +87,9 @@ export function validateLauncher(feed, release) {
   if (!record(feed) || feed.schema !== 1 || !/^\d{1,4}\.\d{1,4}\.\d{1,4}$/.test(feed.version ?? '')
     || !/^[a-f0-9]{64}$/.test(feed.sha256 ?? '')) fail('invalid_feed');
   const tag = `launcher-v${feed.version}`;
-  const url = `https://github.com/Civ13/Civ13/releases/download/${tag}/Civ13.exe`;
+  const url = `https://github.com/valzargaming/byond-server-manager/releases/download/${tag}/Civ13.exe`;
   if (feed.url !== url || !record(release) || release.tag_name !== tag || release.draft !== false
-    || release.prerelease !== false || release.html_url !== `https://github.com/Civ13/Civ13/releases/tag/${tag}`
+    || release.prerelease !== false || release.html_url !== `https://github.com/valzargaming/byond-server-manager/releases/tag/${tag}`
     || !Array.isArray(release.assets) || release.assets.length > 32 || !iso(release.published_at)) fail('invalid_release');
   const matches = release.assets.filter(asset => asset.name === 'Civ13.exe');
   const asset = matches[0];
