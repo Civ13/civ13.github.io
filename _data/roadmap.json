@@ -6093,7 +6093,7 @@
       "summary": "Mixtures have a temperature: heat a container over a flame, cool it on ice or snow, and stir it with a rod or spoon. Some reactions need warmth or stirring, and too much heat boils a mixture over or sets it off. Saltpeter is its own reagent for gunpowder. Each era has its own fillers, from corned powder and pitch fire to nitroglycerin, dynamite paste, picric acid, TNT, amatol, ANFO, thermite and plastic explosive. Pack them into thunderclap bombs, grenados, petards, satchel charges, bangalore torpedoes, shaped charges, dynamite or C4, and set them off with a wick, blasting cap, time fuse, wired blasting machine or radio detonator. Nitroglycerin goes off when thrown, wet charges will not light, and a powder magazine keeps stores safe.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Merged: container temperature and stirring, saltpeter, era fillers, fillable charges with craftable C4, blasting caps, time fuses, blasting machines and radio detonators, shock-sensitive handling, damp charges, powder magazines, and a Discord-verified account for large charges on persistent worlds, with the Guide to Explosives on the wiki. New items use stand-in sprites until their art is drawn. Not yet checked in a live game.",
+      "availability_note": "Merged: container temperature and stirring, saltpeter, era fillers, fillable charges with craftable C4, blasting caps, time fuses, blasting machines and radio detonators, shock-sensitive handling, damp charges, powder magazines, and a Discord-verified account for large charges on persistent worlds, with the Guide to Explosives on the wiki. All new items have their own sprites (2026-12-19). Not yet checked in a live game.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -6150,6 +6150,14 @@
           "label": "Verified gate for large charges and remote initiators",
           "state": "merged",
           "merge_sha": "1bc4605d0db7692aad9d18620937e219c5ad90fb"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9925,
+          "role": "implementation",
+          "label": "Sprites for charges, initiators and powder magazine",
+          "state": "merged",
+          "merge_sha": "5badaa4229f8ee5153e30c759f910737367876e6"
         }
       ],
       "completion": null,
