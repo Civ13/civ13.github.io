@@ -13,7 +13,7 @@ Oversized previews keep the jekyll-seo-tag fallback and omit the component tag.
   {%- assign preview_url = page.url | absolute_url -%}
   {%- assign preview_image = page.image.path | default: page.image | absolute_url -%}
   {%- assign preview_alt = page.image.alt | default: preview_title -%}
-  {%- capture preview_json -%}{"component":{"type":17,"components":[{"type":10,"content":{{ preview_text | jsonify }}},{"type":12,"items":[{"media":{"url":{{ preview_image | jsonify }}},"description":{{ preview_alt | jsonify }}}]},{"type":1,"components":[{"type":2,"style":5,"label":"Read more","url":{{ preview_url | jsonify }}},{"type":2,"style":5,"label":"Community","url":"https://discord.gg/hBEtg4x"}]}]}}{%- endcapture -%}
+  {%- capture preview_json -%}{"component":{"type":17,"components":[{"type":10,"content":{{ preview_text | jsonify }}},{"type":12,"items":[{"media":{"url":{{ preview_image | jsonify }}},"description":{{ preview_alt | jsonify }}}]},{"type":1,"components":[{"type":2,"style":5,"label":"Read more","url":{{ preview_url | jsonify }}},{"type":2,"style":5,"label":"Community","url":"https://civ13.com/discord"}]}]}}{%- endcapture -%}
   {%- assign preview_json = preview_json | replace: '<', '\u003c' | replace: '>', '\u003e' | replace: '&', '\u0026' -%}
   {%- assign preview_encoded = preview_json | url_encode -%}
   {%- assign encoded_size = preview_encoded | size -%}
