@@ -81,6 +81,15 @@
     "source": "Player wiki"
   },
   {
+    "id": "pocket-stronghold",
+    "title": "Pocket Stronghold 13",
+    "category": "Modes and scenarios",
+    "description": "Find out how to join the dwarf fortress game, with links to its own wiki and roadmap.",
+    "keywords": "pocket stronghold ps13 fortress dwarf dwarves dwarf fortress embark party lobby vote game mode",
+    "url": "/pocket-stronghold/",
+    "source": "Civ13 website"
+  },
+  {
     "id": "community",
     "title": "Ask the community",
     "category": "Getting started",
