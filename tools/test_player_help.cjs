@@ -13,7 +13,7 @@ test('curated catalog has unique identities and only approved public destination
     for (const field of ['id', 'title', 'category', 'description', 'keywords', 'url', 'source']) assert.equal(typeof row[field], 'string');
     const url = new URL(row.url, 'https://civ13.github.io');
     assert.equal(url.protocol, 'https:');
-    assert.ok(['civ13.github.io', 'discord.gg', 'github.com'].includes(url.host));
+    assert.ok(['civ13.github.io', 'civ13.com', 'github.com'].includes(url.host));
     assert.equal(url.username + url.password + url.search, '');
   }
 });
