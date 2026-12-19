@@ -13,6 +13,8 @@ exclude:
   - Gemfile.lock
   - README.md
   - LICENSE.md
+  - AGENTS.md
+  - CLAUDE.md
 
 author:
   name:           'Civilization 13 Team'
