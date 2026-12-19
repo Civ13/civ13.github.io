@@ -24,7 +24,7 @@ function validate(plan) {
     let url;
     try { url = new URL(target.url); } catch { throw new Error('invalid_public_url'); }
     if (url.protocol !== 'https:' || url.host !== 'civ13.github.io' || url.username || url.password ||
-        url.search || url.hash || !['/', '/civ13-wiki/', '/Civ13/', '/Civ13/crafting/'].includes(url.pathname) ||
+        url.search || url.hash || !['/', '/Civ13/wiki/', '/Civ13/', '/Civ13/crafting/'].includes(url.pathname) ||
         target.url !== url.href || urls.has(url.href)) throw new Error('invalid_public_url');
     ids.add(target.id);
     urls.add(url.href);

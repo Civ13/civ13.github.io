@@ -17,34 +17,34 @@ Civ13's Nomads and TDM servers host modes and maps chosen through votes. Read th
 
 | Mode | What you do | Player guide |
 | --- | --- | --- |
-| Nomads and civilizations | Gather, build, research and form a society with other players. | [Nomads](https://civ13.github.io/civ13-wiki/gamemodes/Civilizations_and_Nomads.html) |
-| Persistence | Keep your character, buildings and belongings in a saved Nomads world, and travel by trail between linked lands. | [Travel Between Lands](https://civ13.github.io/civ13-wiki/guides/Guide_to_Travel.html) |
-| Colony Building RP | Establish a settlement through assigned trades, supplies and cooperation. | [Colony building](https://civ13.github.io/civ13-wiki/gamemodes/Colony_Building.html) |
-| Prison Simulation | Play a prisoner or guard within the selected setting and its roleplay rules. | [Prison roleplay](https://civ13.github.io/civ13-wiki/gamemodes/Prison_Roleplay.html) |
-| The Art of the Deal | Work for a company, negotiate and trade with rivals. | [The Art of the Deal](https://civ13.github.io/civ13-wiki/gamemodes/The_Art_of_the_Deal.html) |
+| Nomads and civilizations | Gather, build, research and form a society with other players. | [Nomads](https://civ13.github.io/Civ13/wiki/gamemodes/Civilizations_and_Nomads.html) |
+| Persistence | Keep your character, buildings and belongings in a saved Nomads world, and travel by trail between linked lands. | [Travel Between Lands](https://civ13.github.io/Civ13/wiki/guides/Guide_to_Travel.html) |
+| Colony Building RP | Establish a settlement through assigned trades, supplies and cooperation. | [Colony building](https://civ13.github.io/Civ13/wiki/gamemodes/Colony_Building.html) |
+| Prison Simulation | Play a prisoner or guard within the selected setting and its roleplay rules. | [Prison roleplay](https://civ13.github.io/Civ13/wiki/gamemodes/Prison_Roleplay.html) |
+| The Art of the Deal | Work for a company, negotiate and trade with rivals. | [The Art of the Deal](https://civ13.github.io/Civ13/wiki/gamemodes/The_Art_of_the_Deal.html) |
 
 ## Compete and survive
 
 | Mode | What you do | Player guide |
 | --- | --- | --- |
-| Team combat | Work towards a map's siege, capture, protection or firefight objective. | [Team combat](https://civ13.github.io/civ13-wiki/gamemodes/Team_Combat.html) |
-| Battle Royale / Hunger Games | Survive an individual competition as playable areas close. | [Battle Royale](https://civ13.github.io/civ13-wiki/gamemodes/Battle_Royale.html) |
-| Gladiators | Take part in organised arena bouts. | [Gladiators](https://civ13.github.io/civ13-wiki/gamemodes/Gladiators.html) |
-| Survival RP, stranded islands and wastelands | Secure supplies and shelter while following the scenario's faction relationships. | [Survival scenarios](https://civ13.github.io/civ13-wiki/gamemodes/Survival_Scenarios.html) |
-| Football | Coordinate positions, passes and defence with your team. | [Football](https://civ13.github.io/civ13-wiki/gamemodes/Football.html) |
+| Team combat | Work towards a map's siege, capture, protection or firefight objective. | [Team combat](https://civ13.github.io/Civ13/wiki/gamemodes/Team_Combat.html) |
+| Battle Royale / Hunger Games | Survive an individual competition as playable areas close. | [Battle Royale](https://civ13.github.io/Civ13/wiki/gamemodes/Battle_Royale.html) |
+| Gladiators | Take part in organised arena bouts. | [Gladiators](https://civ13.github.io/Civ13/wiki/gamemodes/Gladiators.html) |
+| Survival RP, stranded islands and wastelands | Secure supplies and shelter while following the scenario's faction relationships. | [Survival scenarios](https://civ13.github.io/Civ13/wiki/gamemodes/Survival_Scenarios.html) |
+| Football | Coordinate positions, passes and defence with your team. | [Football](https://civ13.github.io/Civ13/wiki/gamemodes/Football.html) |
 
 ## Crew and adventure
 
 | Mode | What you do | Player guide |
 | --- | --- | --- |
-| Voyage | Crew a pirate ship, navigate and manage repairs, supplies and encounters. | [Voyage](https://civ13.github.io/civ13-wiki/gamemodes/Voyage.html) |
-| Subcom13 | Coordinate navigation, sensors, weapons, propulsion and damage control aboard a submarine. | [Subcom13](https://civ13.github.io/civ13-wiki/gamemodes/subcom.html) |
-| Wizard Boy | Join a house, progress through qualifications and learn the academy's magic. | [Wizard Boy quickstart](https://civ13.github.io/civ13-wiki/gamemodes/wizard_boy_quickstart.html) |
+| Voyage | Crew a pirate ship, navigate and manage repairs, supplies and encounters. | [Voyage](https://civ13.github.io/Civ13/wiki/gamemodes/Voyage.html) |
+| Subcom13 | Coordinate navigation, sensors, weapons, propulsion and damage control aboard a submarine. | [Subcom13](https://civ13.github.io/Civ13/wiki/gamemodes/subcom.html) |
+| Wizard Boy | Join a house, progress through qualifications and learn the academy's magic. | [Wizard Boy quickstart](https://civ13.github.io/Civ13/wiki/gamemodes/wizard_boy_quickstart.html) |
 
 ## Events
 
 We sometimes run events around these modes and other scenarios. Check the [community event calendar]({{ '/community-events/' | relative_url }}) for dates published on this website, and follow [Civ13 Discord announcements](https://civ13.com/discord) for the server, map, time, participation instructions and rules. Check the original announcement before joining.
 
-Events can use arena bouts, roleplay settings, crew scenarios or survival objectives. Special scenarios also include **event-city Hunt**, **Player vs NPCs / Cursed Island**, and **Lab breach**. Read the [Events Guide](https://civ13.github.io/civ13-wiki/gamemodes/Events.html) for their public briefings and preparation. Event-city Hunt differs from the shipwrecked-pirate Hunt map's Survival RP.
+Events can use arena bouts, roleplay settings, crew scenarios or survival objectives. Special scenarios also include **event-city Hunt**, **Player vs NPCs / Cursed Island**, and **Lab breach**. Read the [Events Guide](https://civ13.github.io/Civ13/wiki/gamemodes/Events.html) for their public briefings and preparation. Event-city Hunt differs from the shipwrecked-pirate Hunt map's Survival RP.
 
-Use the [wiki's mode overview](https://civ13.github.io/civ13-wiki/gamemodes/Game_Modes.html) and [map catalog](https://civ13.github.io/civ13-wiki/maps_overview.html) to find scenario details. [Server rules](https://civ13.github.io/civ13-wiki/rules/Rules.html) apply during events too.
+Use the [wiki's mode overview](https://civ13.github.io/Civ13/wiki/gamemodes/Game_Modes.html) and [map catalog](https://civ13.github.io/Civ13/wiki/maps_overview.html) to find scenario details. [Server rules](https://civ13.github.io/Civ13/wiki/rules/Rules.html) apply during events too.

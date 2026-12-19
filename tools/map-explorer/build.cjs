@@ -63,7 +63,7 @@ ${data.maps.map(map => `<article class="map-card" data-map="${escape(map.id)}"><
 <p>Wiki snapshot: ${link('https://github.com/Civ13/civ13-wiki/tree/' + data.wiki_commit, data.wiki_commit)}.<br>Game source used for static equivalence verification: ${link('https://github.com/Civ13/Civ13/tree/' + data.verified_game_commit, data.verified_game_commit)}.<br>Original PNG production source: ${link('https://github.com/Civ13/Civ13/tree/' + data.png_production_commit, data.png_production_commit)}.</p>
 <p>The wiki reused existing PNG bytes after checking their static inputs. This prototype reuses those images and does not reproduce or replace the renderer. See ${link(wiki(data.wiki_commit, data.manifest_path), 'the original asset manifest')} for hashes and limitations.</p>
 <p>Credit: Civilization 13 team and original Civ13/Space Station 13 map and sprite contributors. Original copyrights and asset licenses remain with their authors; images are not relicensed under the wiki MIT license. ${link(wiki(data.wiki_commit, ASSETS + 'README.txt'), 'Original credit and reuse statement')} · ${link(wiki(data.wiki_commit, ASSETS + 'LICENSE-Civ13.txt'), 'Civ13 license notice')} · ${link(wiki(data.wiki_commit, ASSETS + 'bark.dmi.LICENSE.txt'), 'Bark sprite credit')}.</p>
-<p>${link('https://civ13.github.io/civ13-wiki/maps_overview.html', 'Browse the existing wiki map index')} · ${link('https://civ13.github.io/Civ13/crafting/', 'Crafting Atlas')}</p></section></main></body></html>
+<p>${link('https://civ13.github.io/Civ13/wiki/maps_overview.html', 'Browse the existing wiki map index')} · ${link('https://civ13.github.io/Civ13/crafting/', 'Crafting Atlas')}</p></section></main></body></html>
 `;
 }
 
