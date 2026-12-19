@@ -510,3 +510,17 @@ Discord Play buttons for this URL before that check.
 Run `python3 tools/test_persistence_join.py` and, after Jekyll build,
 `python3 tools/test_persistence_join.py _site`. Browser-to-BYOND launch behavior
 and real gateway availability are separate operator acceptance checks.
+
+## Radio music files
+
+`civ13-radio/<id>.mp3` holds the MP3s that Civ13's radio desks and jukeboxes
+stream (see `docs/radio-music-prototype.md` in Civ13/Civ13). The game's
+`config/radio-music.json` points at `https://civ13.github.io` and names each
+file by its ID. Files here are public, so add only tracks whose recording and
+song rights are cleared for in-game streaming, and never replace a file in
+place: give a changed track a new ID.
+
+| File | Length | Rights |
+| --- | --- | --- |
+| `calibration-01.mp3` | 180 s | CC0 synthetic tone: 440 Hz with a click each second, for checking sync between listeners |
+| `player-calibration-01.mp3` | 120 s | CC0 synthetic tone: a rising scale, one note every two seconds, for the jukebox check |
