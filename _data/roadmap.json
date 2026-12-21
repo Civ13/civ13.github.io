@@ -1407,10 +1407,10 @@
     {
       "id": "discord-social-integration",
       "title": "Discord presence, friends and invites",
-      "summary": "Show what you are playing on Discord through the launcher, with friends lists, invitations and joining to follow.",
+      "summary": "Show what you are playing on Discord through the launcher, let friends join your server from your Discord profile, and see your Discord friends and messages in the launcher.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Discord activity through the launcher is merged. Friends, invitations and joining are planned.",
+      "availability_note": "Merged, arriving with the next launcher release: an optional Join button on your Discord profile set up in one click, and a Friends window listing friends, where they play, a Join button and direct messages. Players with a linked Discord account also get a Discord message when an admin answers their admin help. Signing in for the Friends window still has to be checked on the live Discord application.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -1419,6 +1419,30 @@
           "label": "Discord activity in the launcher",
           "state": "merged",
           "merge_sha": "80ab1485a75efa37033e763ca89b91cb9fb26e5b"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 9955,
+          "role": "implementation",
+          "label": "Join through Discord in the launcher",
+          "state": "merged",
+          "merge_sha": "ba235a5a5582f11c8dad5539d5703e22667cad41"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10108,
+          "role": "implementation",
+          "label": "Friends and direct messages in the launcher",
+          "state": "merged",
+          "merge_sha": "aa0767afadb878862ab2f025faf4dd910b9c3f26"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10109,
+          "role": "implementation",
+          "label": "One-click Join button setup",
+          "state": "merged",
+          "merge_sha": "d99ba09d43d1ecaa726c705f64546fa3366b061a"
         }
       ],
       "completion": null
