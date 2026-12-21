@@ -5182,10 +5182,10 @@
     {
       "id": "steam-and-nuclear-power",
       "title": "Steam and nuclear power",
-      "summary": "Power stations the way they were really built: a heat source fires a boiler, and its steam drives engines, turbines and turbo-alternators. Boilers take heat from furnaces, fireboxes, geothermal wells and reactors, need feedwater, and can boil dry, scale up or burst. Six reactors span 1943 to 2026, from the graphite pile through gas-cooled, heavy water and light water reactors to research reactors and compact sealed cores, with fuel that lasts from ten days to eighteen months of running. The fuel cycle runs from uranium ore to yellowcake, enrichment to reactor grade and canned fuel, with spent fuel pools, dry casks and meltdowns that scatter debris. Naval reactor plants drive ships and submarines, and modern factories draw enough power to make a reactor worth building.",
+      "summary": "Power stations the way they were really built: a heat source fires a boiler, and its steam drives engines, turbines and turbo-alternators. Boilers take heat from furnaces, fireboxes, geothermal wells and reactors, need feedwater, and can boil dry, scale up or burst. Seven reactors span 1943 to 2026, from the graphite pile through gas-cooled, heavy water and light water reactors to research, compact and thorium molten-salt reactors, with fuel that lasts from ten days to eighteen months of running. The fuel cycle runs from uranium ore to yellowcake, enrichment to reactor grade and canned fuel, with spent fuel pools, dry casks and meltdowns that scatter debris. Naval reactor plants drive ships and submarines, and modern factories draw enough power to make a reactor worth building.",
       "status": "completed",
       "availability": "unverified",
-      "availability_note": "Merged: boilers and steam lines, turbines, early steam engines, all six reactors with their fuel cycle, naval reactor plants on ship designs and higher power draws for modern factory machines, with the Steam & Nuclear Power guide on the wiki. Not yet checked in a live game.",
+      "availability_note": "Merged: boilers and steam lines, turbines, early steam engines, all seven reactors with their fuel cycle, naval reactor plants on ship designs and higher power draws for modern factory machines, with the Steam & Nuclear Power and Thorium Reactors guides on the wiki. Not yet checked in a live game.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -5258,6 +5258,14 @@
           "label": "Modern factory machines draw more power",
           "state": "merged",
           "merge_sha": "2452f3b1dcbe07f63387633f43e55457f64c17fa"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10141,
+          "role": "implementation",
+          "label": "Thorium molten-salt reactors built and fuelled from ore",
+          "state": "merged",
+          "merge_sha": "d535ee30ae06bd8b13c51f5b7850107a9a76bbc3"
         }
       ],
       "completion": {
