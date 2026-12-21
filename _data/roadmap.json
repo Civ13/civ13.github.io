@@ -2542,6 +2542,16 @@
           "repository": "Civ13/civ13-wiki",
           "number": 1327,
           "label": "Cob and adobe and heavy and light walls guide"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10140,
+          "label": "House planner: furniture in every room"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10149,
+          "label": "House planner: ready furnished rooms"
         }
       ]
     },
