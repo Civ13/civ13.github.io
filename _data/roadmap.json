@@ -1407,10 +1407,10 @@
     {
       "id": "discord-social-integration",
       "title": "Discord presence, friends and invites",
-      "summary": "Show what you are playing on Discord through the launcher, let friends join your server from your Discord profile, and see your Discord friends and messages in the launcher.",
+      "summary": "Show what you are playing on Discord through the launcher, let friends join your server from your Discord profile, see your Discord friends and messages in the launcher, and chat with your faction from it.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Merged, arriving with the next launcher release: an optional Join button on your Discord profile set up in one click, and a Friends window listing friends, where they play, a Join button and direct messages. Players with a linked Discord account also get a Discord message when an admin answers their admin help. Signing in for the Friends window still has to be checked on the live Discord application.",
+      "availability_note": "Released with the launcher: an optional Join button on your Discord profile set up in one click, a Friends window listing friends, where they play, a Join button and direct messages, and a Team chat window that carries your faction's Team OOC through the optional voice app, which the launcher now installs and updates. Players with a linked Discord account also get a Discord message when an admin answers their admin help. Not yet checked with real players on the live servers.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -1443,6 +1443,30 @@
           "label": "One-click Join button setup",
           "state": "merged",
           "merge_sha": "d99ba09d43d1ecaa726c705f64546fa3366b061a"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10114,
+          "role": "implementation",
+          "label": "Team OOC for your own faction",
+          "state": "merged",
+          "merge_sha": "51c332e00b89bd85aacf7f281082b290c48ac98c"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10116,
+          "role": "implementation",
+          "label": "Team chat window in the launcher",
+          "state": "merged",
+          "merge_sha": "fbe668366d4dafcd0ccab323fefb05a19e158928"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10126,
+          "role": "implementation",
+          "label": "Launcher installs and updates the voice app",
+          "state": "merged",
+          "merge_sha": "e409c3d58a2d4ea3b0fb4cbd517115a657d9d280"
         }
       ],
       "completion": null
