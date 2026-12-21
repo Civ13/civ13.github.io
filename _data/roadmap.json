@@ -6379,6 +6379,43 @@
           "label": "Guide to Boats: flats and tidal streams"
         }
       ]
+    },
+    {
+      "id": "faction-stockpiles-away-work",
+      "title": "Faction stockpiles and members who work while away",
+      "summary": "Factions mark out stockpiles for the goods they want kept there. While you are offline, your character can keep working for your faction by day, hauling goods to the stockpiles, farming and cutting wood, and go back to bed at night. You choose whether your character works or rests, and the faction leader can have every member rest. Leaders also decide who may do each job, and can post hauling orders on the work board that members at play and away can both fill.",
+      "status": "in_progress",
+      "availability": "unverified",
+      "availability_note": "Stockpiles, work while away, work details, farming, woodcutting and hauling orders are merged. Not yet checked in a live game.",
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10137,
+          "role": "implementation",
+          "label": "Faction stockpiles and members who work while away",
+          "state": "merged",
+          "merge_sha": "90d00666e93cd24d676febd9b510261c633be1c3"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10145,
+          "role": "implementation",
+          "label": "Work details, farming and woodcutting for away members",
+          "state": "merged",
+          "merge_sha": "d2c41472329f01e6a8b0a4f3a887f25ea14b6f44"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10148,
+          "role": "implementation",
+          "label": "Hauling orders on the work board",
+          "state": "merged",
+          "merge_sha": "aa57909c9838d5f2703d22e647aab4d6f284a778"
+        }
+      ],
+      "completion": null,
+      "availability_evidence": null,
+      "references": []
     }
   ]
 }
