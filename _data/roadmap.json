@@ -6463,10 +6463,10 @@
     {
       "id": "faction-stockpiles-away-work",
       "title": "Faction stockpiles and members who work while away",
-      "summary": "Factions mark out stockpiles for the goods they want kept there. While you are offline, your character can keep working for your faction by day, hauling goods to stockpiles, farming, cutting wood and building pegged house plans, and go back to bed at night. They can also build the cars, planes, ships and submarines posted on the work board, mend them, and build and drive a truck to fetch far goods. Factions can order rooms, workshops, slipways and runways without a site, and working members find one. You choose whether your character works, rests or may also carry goods to a neighbouring land, and the leader can have every member rest. Leaders also decide who may do each job, approve proposed plans and post hauling orders on the board. It shows what to build next and how far along it is.",
+      "summary": "Factions mark out stockpiles for their goods. While you are offline, your character can keep working for your faction by day, hauling goods to stockpiles, farming, cutting wood and building pegged house plans, and go back to bed at night. They can also build the cars, trains, ships, submarines, planes and airships posted on the work board, mend some, and build and drive a truck to fetch far goods. Factions can order rooms, workshops and runways without a site, and working members find one. You choose whether your character works, rests or may also carry goods to a neighbouring land, and the leader can have every member rest. Leaders also decide who may do each job, approve proposed plans and post hauling orders on the board. It shows what to build next and how far along it is.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Stockpiles, work while away, work details, farming, woodcutting, hauling orders, shared plans, building houses and vehicles, driving a truck to fetch goods while away, carrying goods to a neighbouring land, building planes, submarines and ships, and ordering rooms, workshops, slipways and runways with no site are merged. Not yet checked in a live game.",
+      "availability_note": "Stockpiles, work while away, work details, farming, woodcutting, hauling orders, shared plans, building houses and vehicles, driving a truck to fetch goods while away, carrying goods to a neighbouring land, building planes, airships, trains, submarines and ships, and ordering rooms, workshops, slipways and runways with no site are merged. Not yet checked in a live game.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -6571,6 +6571,14 @@
           "label": "Members working while away mend the faction's vehicles",
           "state": "merged",
           "merge_sha": "ca1f30c043d4e4e07861a9c29bb3c0fdafc270e5"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10241,
+          "role": "implementation",
+          "label": "Members working while away build airships posted on the board",
+          "state": "merged",
+          "merge_sha": "58601b3f8ada341bb10f244cabc399ca9eba0481"
         }
       ],
       "completion": null,
