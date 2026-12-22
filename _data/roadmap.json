@@ -878,7 +878,7 @@
     {
       "id": "procedural-surface-worlds",
       "title": "Generated surface, island and cavern worlds",
-      "summary": "Generate reproducible surface, ocean-island, cavern and airless worlds from a seed and turn them into playable region maps with resources, wildlife, elevation and climate.",
+      "summary": "Generate reproducible surface, ocean-island, cavern and airless worlds from a seed and turn them into playable region maps with resources, wildlife, elevation and climate. Ships discover volcanoes, fjords, river deltas and archipelagos, and every island on the Voyage chart is its own place.",
       "status": "completed",
       "availability": "unverified",
       "availability_note": "The generators and playable region maps are merged; Mars and the Moon are built this way.",
@@ -890,6 +890,14 @@
           "label": "Playable generated region maps",
           "state": "merged",
           "merge_sha": "8a7166d50c787f4c0f617616be2a38a9cbac5533"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10221,
+          "role": "implementation",
+          "label": "Remade expedition lands and Voyage islands",
+          "state": "merged",
+          "merge_sha": "dd68f749f46b986b8d5ab68a8797e0056f34642f"
         }
       ],
       "completion": {
