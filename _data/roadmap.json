@@ -402,10 +402,10 @@
     {
       "id": "modular-aircraft",
       "title": "Aircraft that take off and land",
-      "summary": "Build aircraft from parts, taxi down runways and fly over the map, seeing the ground below and casting a shadow. Hangars and research let players build planes, helicopters and jets with bombs, guns and parachutes. Every runway shows up in the ILS, the autopilot flies approaches down to a landing, and flight plans fly runway to runway across lands. Pop-out cockpit displays show flight, ILS and autopilot pages. A radar station's scope draws the land around it as a radar picture, with runways, ILS beams and every aircraft in the air with its track; a craftable transponder gives an aircraft its full data tag (name, type, height and speed), and one without shows as a bare blip. A control tower console shows the whole land's radar; the TRAFFIC page shows nearby traffic.",
+      "summary": "Build aircraft from parts, taxi down runways and fly over the map, seeing the ground below. Hangars and research let players build planes, helicopters and jets with guns, parachutes and bombs, from light bombs to guided ones. Large bombers carry them in a bomb bay and aim with a bombsight; troop transports drop paratroops. Planes fly by their wings, weight and power, with flaps, gliding and stalls. Every runway shows up in the ILS, the autopilot flies approaches down to a landing, and flight plans run between runways across lands. Pop-out cockpit displays show flight, ILS, autopilot and nearby traffic. Radar stations and control tower consoles show runways, ILS beams and every aircraft in the air; a craftable transponder adds its name, type, height and speed.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Merged: hangars and research make planes, helicopters and jets buildable by players, with bombs, a nose gun, bailing out with a craftable parachute pack, and a 40mm anti-aircraft gun whose flak reaches planes at cruise height. Runway approaches in the ILS, autopilot landings and runway-to-runway flight plans across lands are merged, and so are pop-out cockpit displays (FLIGHT, ILS and AUTO pages). The radar station's scope picture (dark map, runways, ILS beams, tagged aircraft blips with tracks) is merged, and so is the aircraft transponder that gives a blip its name, type, height and speed tag. The control tower console and cockpit TRAFFIC page are merged too. Not yet checked in a live game. See Guide to Aircraft.",
+      "availability_note": "Merged: planes, helicopters and jets built through hangars and research, with a nose gun, craftable parachute packs and a 40mm anti-aircraft gun whose flak reaches cruise height; ILS approaches, autopilot landings and flight plans across lands; pop-out cockpit displays; the radar station scope, aircraft transponders, control tower console and TRAFFIC page; and bombs by era, large bombers, troop transports with paratroops, and flight by lift, drag and flaps. Not yet checked in a live game. See Guide to Aircraft.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -470,6 +470,14 @@
           "label": "Control tower console and cockpit TRAFFIC page",
           "state": "merged",
           "merge_sha": "f03b3e9cd12f6094f17defe852b49b136a142f31"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10229,
+          "role": "implementation",
+          "label": "Bombs by era, large bombers, troop transports and aerodynamics",
+          "state": "merged",
+          "merge_sha": "64f9bff8bea59f0038169a6db7a89df9573f5d26"
         }
       ],
       "completion": null
@@ -878,7 +886,7 @@
     {
       "id": "procedural-surface-worlds",
       "title": "Generated surface, island and cavern worlds",
-      "summary": "Generate reproducible surface, ocean-island, cavern and airless worlds from a seed and turn them into playable region maps with resources, wildlife, elevation and climate.",
+      "summary": "Generate reproducible surface, ocean-island, cavern and airless worlds from a seed and turn them into playable region maps with resources, wildlife, elevation and climate. Ships discover volcanoes, fjords, river deltas and archipelagos, and every island on the Voyage chart is its own place.",
       "status": "completed",
       "availability": "unverified",
       "availability_note": "The generators and playable region maps are merged; Mars and the Moon are built this way.",
@@ -890,6 +898,14 @@
           "label": "Playable generated region maps",
           "state": "merged",
           "merge_sha": "8a7166d50c787f4c0f617616be2a38a9cbac5533"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10221,
+          "role": "implementation",
+          "label": "Remade expedition lands and Voyage islands",
+          "state": "merged",
+          "merge_sha": "dd68f749f46b986b8d5ab68a8797e0056f34642f"
         }
       ],
       "completion": {
