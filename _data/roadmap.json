@@ -937,7 +937,7 @@
     {
       "id": "extraction-survival",
       "title": "Extraction survival",
-      "summary": "Explore dangerous areas, collect loot and return to a persistent safehouse. Raid worlds such as the Crossroads Mall and the zombie city send persistent characters out and bring them home. Planned for in-game eras from 1943 onward.",
+      "summary": "Explore dangerous areas, collect loot and return to a persistent safehouse. Raid worlds such as the Crossroads Mall and the zombie city send persistent characters out and bring them home. In the round-based Extraction mode, traders deal in dollars, roubles, pounds, euros and gold coins, and the safe house changes money, Bitcoin included, at real exchange rates. Planned for in-game eras from 1943 onward.",
       "status": "in_progress",
       "availability": "unverified",
       "availability_note": "Safe houses, the mall raid and raid worlds are merged, and safe house shipments can be forwarded to another land. Combined persistence, transport and recovery acceptance on a real run remains.",
@@ -965,6 +965,14 @@
           "label": "Forward safe house shipments to another land",
           "state": "merged",
           "merge_sha": "90ddb750da7af709e528b6fa61560f44f97748fa"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10205,
+          "role": "implementation",
+          "label": "Real currencies and live exchange rates in Extraction",
+          "state": "merged",
+          "merge_sha": "ebca3cfa9aa57ba265ca62a37a8d436dbbbca41c"
         }
       ],
       "completion": null,
