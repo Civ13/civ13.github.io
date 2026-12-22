@@ -1645,7 +1645,7 @@
       "summary": "Players build trail markers that open to another region once an admin approves them, and later ferries and rail routes between regions. They can hire each other to carry goods to another land, and send letters there by homing pigeon.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Admin-approved trail markers are merged. Rail journeys between lands can be planned at station boards. Cars, trucks, tanks, armoured cars, traction engines, motorcycles, forklifts, small boats, carriages, every aircraft model, frame ships, surfaced submarines and more kinds of train cross linked borders with their cargo, crates and running engines. Freight depots and mooring posts send sealed bales to other lands, with a deposit from the haulier and pay on delivery, and homing pigeons fly home with letters from neighbouring lands. Officers can ask members who are offline to carry a bale on foot to a neighbouring land, if those players allow it. Player-made ferries between regions are planned.",
+      "availability_note": "Admin-approved trail markers are merged. Rail journeys between lands can be planned at station boards. Cars, trucks, tanks, armoured cars, traction engines, motorcycles, forklifts, small boats, carriages, every aircraft model, frame ships, surfaced submarines and more kinds of train cross linked borders with their cargo, crates and running engines. Freight depots and mooring posts send sealed bales to other lands, with a deposit from the haulier and pay on delivery, and homing pigeons fly home with letters from neighbouring lands. Officers can ask members who are offline to take bales to a neighbouring land on foot or by truck, if those players allow it. Player-made ferries between regions are planned.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -1734,6 +1734,14 @@
           "label": "Members working while away carry freight to neighbouring lands",
           "state": "merged",
           "merge_sha": "c5eb16247658f9d783aeee777a19bf7b2c268ddb"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10257,
+          "role": "implementation",
+          "label": "Members working while away drive freight to neighbouring lands by truck",
+          "state": "merged",
+          "merge_sha": "b46b482e2c2422778fbe99dea1b335f70d40ce1e"
         }
       ],
       "completion": null,
@@ -6591,10 +6599,10 @@
     {
       "id": "faction-stockpiles-away-work",
       "title": "Faction stockpiles and members who work while away",
-      "summary": "Factions mark out stockpiles for their goods. While you are offline, your character can keep working for your faction by day, hauling goods to stockpiles, farming, cutting wood and building pegged house plans, and go back to bed at night. They can also build the cars, trains, ships, submarines, planes and airships posted on the work board, mend some, and build and drive a truck to fetch far goods. Factions can order rooms, workshops and runways without a site, and working members find one. You choose whether your character works, rests or may also carry goods to a neighbouring land, and the leader can have every member rest. Leaders also decide who may do each job, approve proposed plans and post hauling orders on the board. It shows what to build next and how far along it is.",
+      "summary": "Factions mark out stockpiles for their goods. While you are offline, your character can keep working for your faction by day, hauling goods to stockpiles, farming, cutting wood and building pegged house plans, and go back to bed at night. They can also build the cars, trains, ships, submarines, planes and airships posted on the work board, mend some, and build and drive a truck to fetch far goods. Factions can order rooms, workshops and runways without a site, and working members find one. You choose whether your character works, rests or may also walk or drive goods to a neighbouring land, and the leader can have every member rest. Leaders also decide who may do each job, approve proposed plans and post hauling orders on the board. It shows what to build next and how far along it is.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Stockpiles, work while away, work details, farming, woodcutting, hauling orders, shared plans, building houses and vehicles, driving a truck to fetch goods while away, carrying goods to a neighbouring land, building planes, airships, trains, submarines and ships, and ordering rooms, workshops, slipways and runways with no site are merged. Not yet checked in a live game.",
+      "availability_note": "Stockpiles, work while away, work details, farming, woodcutting, hauling orders, shared plans, building houses and vehicles, driving a truck to fetch goods while away, carrying goods to a neighbouring land on foot or by truck, building planes, airships, trains, submarines and ships, and ordering rooms, workshops, slipways and runways with no site are merged. Not yet checked in a live game.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -6715,6 +6723,14 @@
           "label": "Members working while away build trains posted on the board",
           "state": "merged",
           "merge_sha": "1e9f5e592ff0818f9cac2f73f8be6f34b7fdb785"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10257,
+          "role": "implementation",
+          "label": "Members working while away drive freight to neighbouring lands by truck",
+          "state": "merged",
+          "merge_sha": "b46b482e2c2422778fbe99dea1b335f70d40ce1e"
         }
       ],
       "completion": null,
