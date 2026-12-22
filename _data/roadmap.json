@@ -989,6 +989,14 @@
           "label": "Real currencies and live exchange rates in Extraction",
           "state": "merged",
           "merge_sha": "ebca3cfa9aa57ba265ca62a37a8d436dbbbca41c"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10216,
+          "role": "implementation",
+          "label": "Mall raid map rebuilt with furnished shops, gallery, car park and safe houses",
+          "state": "merged",
+          "merge_sha": "9fb25b9e552ba1140f434a96bd1c8c5677c920a9"
         }
       ],
       "completion": null,
