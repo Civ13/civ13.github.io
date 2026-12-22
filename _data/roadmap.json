@@ -1338,7 +1338,7 @@
     {
       "id": "authored-room-escape-mode",
       "title": "Liminal Facility escape mode",
-      "summary": "A co-op escape for up to four players, set in 1990. Find the route marker, reset the service panel and hold the exit within 15 minutes, while the listener hunts you by sound. There are three Backrooms maps to play it on.",
+      "summary": "A co-op escape for up to four players, set in 1990. Find the route marker, reset the service panel and hold the exit within 15 minutes. Each of the three Backrooms maps has its own creature: one hunts by sound, one sees you only in the light, and one moves only when nobody is looking at it.",
       "status": "in_progress",
       "availability": "unverified",
       "availability_note": "Three maps are in the PvE map vote. A round with real players has not been checked yet.",
@@ -1366,6 +1366,14 @@
           "label": "Three maps, the listener and the map vote",
           "state": "merged",
           "merge_sha": "cfb1d4399321ddbf6df1612e68dac5b4e941ac5b"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10254,
+          "role": "implementation",
+          "label": "A creature for each map",
+          "state": "merged",
+          "merge_sha": "cd9b47d145b604e185f9c2e38692b79071f0770e"
         }
       ],
       "completion": null
