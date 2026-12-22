@@ -6551,10 +6551,10 @@
     {
       "id": "ocean-navigation",
       "title": "Ocean navigation: any heading, instruments, currents and tides",
-      "summary": "Ships steer at any heading with rudder orders instead of turning by quarters. The sea pushes back: broad currents and wind drift set a ship off her course, swell rocks her bow in a fresh wind, and near the shore the tide runs in and out. Tides rise a little over once an hour, flood low shore land at high water and bare the flats at low water, where a ship takes the ground until the tide returns. Each era finds north its own way, from reading the sky and a lodestone needle to the compass, the binnacle and the gyrocompass, and a log line and a radio direction finder tell speed, set and bearing. Masts cast sun shadows on the deck. Ctrl+click steers from the helm, and where a map allows it the view turns with the vehicle you ride.",
+      "summary": "Ships steer at any heading by their rudder. Currents and wind drift set a ship off her course, swell rocks her bow, and near the shore the tide floods low land and bares flats where she takes the ground. Each era finds north its own way, from a lodestone needle to the gyrocompass, and a log line and a radio direction finder tell speed and bearing. Ctrl+click steers from the helm, or a line laid on the chart does it for you, with the time for each leg. Leading marks on shore bring her into harbour, and a voyage plan takes her over the sea edges to another land. Masts cast sun shadows on the deck. Every player can turn their view to any angle, or let it turn with the vehicle they ride.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Merged: rudder steering at any heading for built hulls and modular ships, sea currents and swell, the heading instruments, the log line and radio direction finder, mast shadows, tides with flats and tidal streams, Ctrl+click steering and deck walking, and a view that turns with the vehicle you ride (off on every map for now except pods in orbit), with the wiki guides. Not yet checked in a live game.",
+      "availability_note": "Merged: rudder steering at any heading for built hulls and modular ships, sea currents and swell, the heading instruments, the log line and radio direction finder, mast shadows, tides with flats and tidal streams, Ctrl+click steering and deck walking, HELM and CHART displays with lines, harbour channels and voyage plans, a view each player can turn to any angle, and the option to have it turn with the vehicle they ride (off until chosen), with the wiki guides. Not yet checked in a live game.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -6667,6 +6667,86 @@
           "label": "Camera follows aircraft; pods stay upright for clamped riders in orbit",
           "state": "merged",
           "merge_sha": "5b653c0ad1bd73de9420a3c2112131898fbd2ce2"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10276,
+          "role": "implementation",
+          "label": "Players turn their view to any angle",
+          "state": "merged",
+          "merge_sha": "9308a1779d4b21a55816efc38dd768d8c3186291"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10284,
+          "role": "implementation",
+          "label": "Upper floors and roofs in a turned view",
+          "state": "merged",
+          "merge_sha": "10f0ed1a8d8078dd3a186060e3848b9ce82ac831"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10301,
+          "role": "implementation",
+          "label": "Keys follow the turned view, and north is shown",
+          "state": "merged",
+          "merge_sha": "bddb6967ddf48512479c50cc3034c872a2ae91c6"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10318,
+          "role": "implementation",
+          "label": "Ships and cars stay whole in a turned view",
+          "state": "merged",
+          "merge_sha": "9c006b1a757f54f83e3c2cda7d232a1ea71c9330"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10333,
+          "role": "implementation",
+          "label": "View turns with the ship or vehicle a player is on",
+          "state": "merged",
+          "merge_sha": "e5cd7eebdb2ba0c08984ccb7b9b8e6506d586a70"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10357,
+          "role": "implementation",
+          "label": "Helm feedback, and a route laid on the chart",
+          "state": "merged",
+          "merge_sha": "927c4fb5354c92a2b847be3090c33fa2e4a0b61e"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10363,
+          "role": "implementation",
+          "label": "Harbour approaches by leading marks",
+          "state": "merged",
+          "merge_sha": "c303c634299467f0c267d0be25305db363c8af61"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10364,
+          "role": "implementation",
+          "label": "Voyage plans over the sea edges",
+          "state": "merged",
+          "merge_sha": "f8da6cf8ff3b659388b01645373c5151883ca9e8"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10371,
+          "role": "implementation",
+          "label": "Helm, chart and channel fixes",
+          "state": "merged",
+          "merge_sha": "a312416a89a2148f94a17836760a7f5310e62750"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10376,
+          "role": "implementation",
+          "label": "HELM and CHART displays for modular ships",
+          "state": "merged",
+          "merge_sha": "e3ad936940a48115eb066780a03a817fe064ed2f"
         }
       ],
       "completion": null,
