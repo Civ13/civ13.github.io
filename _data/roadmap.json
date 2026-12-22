@@ -6407,10 +6407,10 @@
     {
       "id": "faction-stockpiles-away-work",
       "title": "Faction stockpiles and members who work while away",
-      "summary": "Factions mark out stockpiles for the goods they want kept there. While you are offline, your character can keep working for your faction by day, hauling goods to the stockpiles, farming and cutting wood, and go back to bed at night. You choose whether your character works or rests, and the faction leader can have every member rest. Leaders also decide who may do each job, and can post hauling orders on the work board that members at play and away can both fill. Building and vehicle plans go on the same board, so members can see what to build next, where it goes and how far along it is.",
+      "summary": "Factions mark out stockpiles for the goods they want kept there. While you are offline, your character can keep working for your faction by day, hauling goods to the stockpiles, farming, cutting wood and building the house plans whose pegs are shown to your faction, and go back to bed at night. They can also build the land vehicles posted on the work board, or a truck when there is too much to carry. You choose whether your character works or rests, and the faction leader can have every member rest. Leaders also decide who may do each job, and can post hauling orders on the work board that members at play and away can both fill. Building and vehicle plans go on the same board, so members can see what to build next, where it goes and how far along it is.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Stockpiles, work while away, work details, farming, woodcutting, hauling orders and shared plans are merged. Not yet checked in a live game.",
+      "availability_note": "Stockpiles, work while away, work details, farming, woodcutting, hauling orders, shared plans, and building houses and vehicles while away are merged. Not yet checked in a live game.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -6443,6 +6443,22 @@
           "label": "Shared building and vehicle plans on the work board",
           "state": "merged",
           "merge_sha": "784bf0bfb346ff6a337fe29dd4749123cbff14f1"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10170,
+          "role": "implementation",
+          "label": "Members working while away build from pegged house plans",
+          "state": "merged",
+          "merge_sha": "4ddf30508f6a608ef5d7bca9787b9614d4256999"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10179,
+          "role": "implementation",
+          "label": "Members working while away build posted vehicle plans and trucks",
+          "state": "merged",
+          "merge_sha": "71724ac83a8fd61954641622e80237c3c660e9b2"
         }
       ],
       "completion": null,
