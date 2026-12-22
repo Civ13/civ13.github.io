@@ -1123,7 +1123,7 @@
     {
       "id": "geographic-layers",
       "title": "Geography, elevation, realistic weather and the sun",
-      "summary": "Biomes, elevation and shelter shape local conditions independently. Mountains are colder, snow builds up without replacing soil, and the sun follows latitude and season, stretching shadows at dawn and dusk, with dark polar winters and light polar summer nights. Regions share a calendar but have local time zones and opposite seasons across hemispheres. Weather crosses region boundaries. Climate and air simulation drive pressure, fronts, wind, rain, sleet, snow, freezing rain, hail, fog, dew, frost, wind chill and humid heat, with lightning rods to guard against storm fires and rip currents off beaches in rough seas. Instruments from bronze rain gauges to modern weather stations help forecast conditions.",
+      "summary": "Biomes, elevation and shelter shape local conditions independently. Continents have cliffs and cold peaks, snow builds up without replacing soil and slows walkers as it deepens, and the sun follows latitude and season, stretching shadows at dawn and dusk, with dark polar winters and light polar summer nights. Full moons brighten the night. Regions share a calendar but have local time zones and opposite seasons across hemispheres. Weather crosses region boundaries. Climate and air simulation drive pressure, fronts, wind, rain, sleet, snow, freezing rain, hail, fog, dew, frost, wind chill and humid heat, with lightning rods to guard against storm fires and rip currents off beaches in rough seas. Instruments from bronze rain gauges to modern weather stations help forecast conditions.",
       "status": "in_progress",
       "availability": "unverified",
       "availability_note": "Elevation metadata, colder high ground on generated maps, weather-driven snow, and moving sun and shadows are merged. Hand-made maps opting in and real-client checks remain. The shared calendar, time zones and southern seasons, cross-region weather, climate normals, air grid, fronts, wind, precipitation, fog, dew, frost, crop frost covers, feels-like temperature, and instruments by era are also merged. Severe storms can now bring directional gusts and rare land tornadoes with local warnings. Lightning rods draw nearby strikes away from fires, and rip currents off sandy beaches drag swimmers out in rough seas. Ground water, crop wells and river intakes now run low in dry weather. See the Weather and Climate wiki guide. Not yet checked in a live game.",
@@ -1151,6 +1151,62 @@
           "label": "Passing fronts and storms felt by players, crops, food and rooms",
           "state": "merged",
           "merge_sha": "33f0243a9a3c10c23834d39a34733ab46757d411"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10308,
+          "role": "implementation",
+          "label": "Shadows fade under cloud",
+          "state": "merged",
+          "merge_sha": "56ec5906cda2582531faa88fa7ee002dd3c1a421"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10312,
+          "role": "implementation",
+          "label": "Cliffs and peaks on the continents",
+          "state": "merged",
+          "merge_sha": "0f2c941d7c4f716cae269a2d8d62dce121b3866e"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10322,
+          "role": "implementation",
+          "label": "A sun for the Moon, Mars and expedition lands",
+          "state": "merged",
+          "merge_sha": "55e05c927a4c519d1cb55d17f67ee45f8409fc7e"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10323,
+          "role": "implementation",
+          "label": "Hills and craters on the Moon and Mars",
+          "state": "merged",
+          "merge_sha": "424f1e4426a86235be5db54c5a1a6f04cc874478"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10329,
+          "role": "implementation",
+          "label": "Hail damage to crops and animals, slower climbing for animals, moonlight",
+          "state": "merged",
+          "merge_sha": "ca03288790efa85f1553fb4719668d43e2405a67"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10335,
+          "role": "implementation",
+          "label": "Visible ice after freezing rain, heat waves that cross lands",
+          "state": "merged",
+          "merge_sha": "4a674523ed5754357fb8199b588a004b0b19e884"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10340,
+          "role": "implementation",
+          "label": "Deeper snow that slows walkers more",
+          "state": "merged",
+          "merge_sha": "04217346147090df571e0305a147d951fbc1117f"
         }
       ],
       "completion": null,
