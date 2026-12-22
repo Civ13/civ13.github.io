@@ -184,10 +184,10 @@
     {
       "id": "orbital-stations",
       "title": "Rockets and space stations in orbit",
-      "summary": "Launch into orbit from 1969 with modular rockets drawn on a sheet, built on steel, aluminium, titanium or composite frames with strap-on boosters, and capsules; work outside on EVA with tethers, and found a station through a launch complex project, as the starter layout or a station you plan yourself. Every station has a docking airlock: a rocket's crew pick a free port that welcomes them, dock at its hatch and walk aboard. Pods and satellites turn to any angle and drift, magboots let you fly a pod, and stations hold their facing with RCS jets and gyroscopes. Pods and ships have a docking view and instruments, and ships dock at stations or go mining asteroids. Stations grow with modular pods, extra decks and upkeep, with reusable rockets and wider station networks from 2026.",
+      "summary": "Launch into orbit from 1969 with modular rockets drawn on a sheet, built on steel, aluminium, titanium or composite frames with strap-on boosters, and capsules; work outside on EVA with tethers, and found a station through a launch complex project, as the starter layout or a station you plan yourself. Rockets and ships dock at a station's free port, and the crew walk aboard. Pods and satellites turn to any angle and drift, magboots let you fly a pod, and stations hold their facing with RCS jets and gyroscopes. Pods and ships have a docking view and instruments, a ship can dock herself along a port's beacon, a space traffic desk clears her in, and asteroids can be mined. Stations grow with modular pods, extra decks and upkeep, with reusable rockets and wider station networks from 2026.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Merged: orbital flight, EVA, starter stations, module pods and docking, the station designer, rockets docking at station ports, spacecraft with up to four decks and a spacecraft planner that checks a plan and builds to it. Also merged: pods and satellites at any angle with drift, magboots, the turning sky, and station attitude hold. Also the docking view, instrument panels and spacecraft hard docking. Flights home from a station, the Moon or Mars now land beside a mainland launch pad. Not yet checked in a live game.",
+      "availability_note": "Merged: orbital flight, EVA, starter stations, module pods and docking, the station designer, rockets docking at station ports, spacecraft with up to four decks and a spacecraft planner that checks a plan and builds to it. Also merged: pods and satellites at any angle with drift, magboots, the turning sky, and station attitude hold. Also the docking view, instrument panels, spacecraft hard docking, docking beacons, autodock and space traffic control. Flights home from a station, the Moon or Mars now land beside a mainland launch pad. Not yet checked in a live game.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -324,6 +324,14 @@
           "label": "Large asteroids to mine in orbit, and distant asteroids in the orbit sky",
           "state": "merged",
           "merge_sha": "cbb8353797d30e95fa3357c8b2dc4de19575f994"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10315,
+          "role": "implementation",
+          "label": "Space traffic control, docking beacons and autodock",
+          "state": "merged",
+          "merge_sha": "55fe6235a4191d30638a3e8bea28331f40d52127"
         }
       ],
       "completion": null,
@@ -6755,6 +6763,123 @@
           "label": "Members working while away drive freight to neighbouring lands by truck",
           "state": "merged",
           "merge_sha": "b46b482e2c2422778fbe99dea1b335f70d40ce1e"
+        }
+      ],
+      "completion": null,
+      "availability_evidence": null,
+      "references": []
+    },
+    {
+      "id": "station-crew",
+      "title": "Station Crew: a shift on a space station",
+      "summary": "A round on a space station with three decks. You ride in on the shuttle and join a department, your head gives you a post, and the crew keeps the station running until the escape shuttle takes everyone home. Engineering runs a thorium reactor and the power grid, every room holds its own air, and engineers can build on into space. Cargo, science, security, medical and service all have work to do. Someone is always working against the station: traitors in the crew, raiders who come to blow up the reactor, or a wizard.",
+      "status": "in_progress",
+      "availability": "unverified",
+      "availability_note": "Merged: the whole round, its map, and its entry in the PvE map vote. Not yet played with a full crew. See the Station Crew guide in the wiki.",
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10030,
+          "role": "implementation",
+          "label": "Departments and posts, sealed rooms, hull walls built in stages, airlocks",
+          "state": "merged",
+          "merge_sha": "53aa9049cc3b126f8544a2b86395317d60ddc3ba"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10039,
+          "role": "implementation",
+          "label": "ID badges, thorium reactor, cargo, science, headsets, security and traitors",
+          "state": "merged",
+          "merge_sha": "6d341331ff98cb6889b5a661b1b52ea329ca165a"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10054,
+          "role": "implementation",
+          "label": "The station map: three decks with maintenance between them",
+          "state": "merged",
+          "merge_sha": "a12818cd8b2b9c0efde5a2f069a804aa8f2f3ea9"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10078,
+          "role": "implementation",
+          "label": "Station events, station goal and Extended rules",
+          "state": "merged",
+          "merge_sha": "33dee4f76bb207bfe206a7a91fe8dabfafa52120"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10095,
+          "role": "implementation",
+          "label": "Ride the station shuttle in and out",
+          "state": "merged",
+          "merge_sha": "bd5528a75be8e3282b2f6f0dad4ebb9e52f2c46b"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10106,
+          "role": "implementation",
+          "label": "Shuttle lane and docking collar",
+          "state": "merged",
+          "merge_sha": "110dcbf43581cb5e4638ec7b380803700caa63e5"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10128,
+          "role": "implementation",
+          "label": "Traffic control for the shuttle",
+          "state": "merged",
+          "merge_sha": "fe9948917e7f512299c88bc87ff824fae3de716f"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10156,
+          "role": "implementation",
+          "label": "A working power grid",
+          "state": "merged",
+          "merge_sha": "660a15d2b514f61f80157f7b31c3b98607cf7bc8"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10164,
+          "role": "implementation",
+          "label": "Departments joined up and a prison wing",
+          "state": "merged",
+          "merge_sha": "d3f9b682bdf414476a17f0f7ad551753e5614e7e"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10176,
+          "role": "implementation",
+          "label": "Furnished rooms, working computers and consoles",
+          "state": "merged",
+          "merge_sha": "c9425dfb1d0caf9900077b0e4929aaece9440706"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10292,
+          "role": "implementation",
+          "label": "Station Crew in the PvE map vote",
+          "state": "merged",
+          "merge_sha": "f83d95a80e657e6fb65a5dd26c1c98120a26c643"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10309,
+          "role": "implementation",
+          "label": "Raiders, a wizard, badge names, wanted posts and air alarms",
+          "state": "merged",
+          "merge_sha": "7d7c062a9d1f457fb5557c0317064461eb3d155c"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10321,
+          "role": "implementation",
+          "label": "An Extended station that can be kept on a server of its own",
+          "state": "merged",
+          "merge_sha": "c0dc2e8768059760f88f622c121053c3444f5e31"
         }
       ],
       "completion": null,
