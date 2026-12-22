@@ -961,7 +961,7 @@
     {
       "id": "extraction-survival",
       "title": "Extraction survival",
-      "summary": "Explore dangerous areas, collect loot and return to a persistent safehouse. Raid worlds such as the Crossroads Mall and the zombie city send persistent characters out and bring them home. In the round-based Extraction mode, traders deal in dollars, roubles, pounds, euros and gold coins, and the safe house changes money, Bitcoin included, at real exchange rates. Planned for in-game eras from 1943 onward.",
+      "summary": "Explore dangerous areas, collect loot and return to a persistent safehouse. Raid worlds such as the Crossroads Mall and the zombie city send persistent characters out and bring them home. In the round-based Extraction mode, traders deal in dollars, roubles, pounds, euros and gold coins, and the safe house changes money, Bitcoin included, at real exchange rates. Raids can be at night or in the rain, contractor leaders come with guards, and some ways out want money, a gift or a partner. Traders give tasks, a free Scav run gets you going again after a loss, the safe house grows rooms such as a generator and a kitchen, and raids train your skills. Planned for in-game eras from 1943 onward.",
       "status": "in_progress",
       "availability": "unverified",
       "availability_note": "Safe houses, the mall raid and raid worlds are merged, and safe house shipments can be forwarded to another land. Combined persistence, transport and recovery acceptance on a real run remains.",
@@ -1005,6 +1005,102 @@
           "label": "Mall raid map rebuilt with furnished shops, gallery, car park and safe houses",
           "state": "merged",
           "merge_sha": "9fb25b9e552ba1140f434a96bd1c8c5677c920a9"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10234,
+          "role": "implementation",
+          "label": "Take home medicine, food, grenades and dog tags from raids",
+          "state": "merged",
+          "merge_sha": "3faa2481e678d5f6fe5a423403c8ce14ce65aa85"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10237,
+          "role": "implementation",
+          "label": "Richer raid loot and trader prices",
+          "state": "merged",
+          "merge_sha": "bc08d5633869527107a9467092b614f1f206dafa"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10242,
+          "role": "implementation",
+          "label": "Secure pouch that survives death",
+          "state": "merged",
+          "merge_sha": "f5128d05d3c0edab8da57fdf4b559850490b8b63"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10246,
+          "role": "implementation",
+          "label": "Trader tasks and standing",
+          "state": "merged",
+          "merge_sha": "0162712a4397cc2add44a3520f898a485e63aef3"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10256,
+          "role": "implementation",
+          "label": "Ways out that want money, a gift or a partner",
+          "state": "merged",
+          "merge_sha": "a3b75a13ce7f78a6f16c6bf1cdb7cdd210b7b64a"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10260,
+          "role": "implementation",
+          "label": "Free Scav runs and Scav standing",
+          "state": "merged",
+          "merge_sha": "e7498358fa378ec1766f5d8bc0604ba81da40d42"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10263,
+          "role": "implementation",
+          "label": "Contractor leaders with guards and better armed enemies",
+          "state": "merged",
+          "merge_sha": "73aeb909d86729c7a6c0f27bfd49f370c1d949c5"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10266,
+          "role": "implementation",
+          "label": "Carry an unconscious raider out",
+          "state": "merged",
+          "merge_sha": "ac10955a99c5f13fbcd56a99bafe7d4d67d657a0"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10267,
+          "role": "implementation",
+          "label": "Night and rain raids",
+          "state": "merged",
+          "merge_sha": "07b2b308f692339191c538eda6227aa774fbfbb1"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10268,
+          "role": "implementation",
+          "label": "Generator, kitchen, water collector and shooting range",
+          "state": "merged",
+          "merge_sha": "27f462f29e9e4955cf882d519ac7d4f46237ef0d"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10270,
+          "role": "implementation",
+          "label": "Roads between the raid maps",
+          "state": "merged",
+          "merge_sha": "2050cd0e7562cf910d1222e49e391699af7ac181"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10271,
+          "role": "implementation",
+          "label": "Raid experience, skills and results",
+          "state": "merged",
+          "merge_sha": "8b6696ec89419452030da10c4e61f0e3f558d365"
         }
       ],
       "completion": null,
