@@ -1474,10 +1474,10 @@
     {
       "id": "player-built-regional-transit",
       "title": "Player-built crossings and routes",
-      "summary": "Players build trail markers that open to another region once an admin approves them, and later ferries and rail routes between regions.",
+      "summary": "Players build trail markers that open to another region once an admin approves them, and later ferries and rail routes between regions. They can hire each other to carry goods to another land, and send letters there by homing pigeon.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Admin-approved trail markers are merged. Rail journeys between lands can be planned at station boards. Cars, trucks, tanks, armoured cars, traction engines, motorcycles, forklifts, small boats, carriages, every aircraft model, frame ships, surfaced submarines and more kinds of train cross linked borders with their cargo, crates and running engines. Player-made ferries between regions are planned.",
+      "availability_note": "Admin-approved trail markers are merged. Rail journeys between lands can be planned at station boards. Cars, trucks, tanks, armoured cars, traction engines, motorcycles, forklifts, small boats, carriages, every aircraft model, frame ships, surfaced submarines and more kinds of train cross linked borders with their cargo, crates and running engines. Freight depots and mooring posts send sealed bales to other lands, with a deposit from the haulier and pay on delivery, and homing pigeons fly home with letters from neighbouring lands. Player-made ferries between regions are planned.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -1542,6 +1542,22 @@
           "label": "Frame ships and surfaced submarines cross sea edges",
           "state": "merged",
           "merge_sha": "ac75fdec9482c01a1383c43fa52a82352d7b73b2"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10147,
+          "role": "implementation",
+          "label": "Homing pigeons carry letters between lands",
+          "state": "merged",
+          "merge_sha": "a1f98b65b2aec76f7d0b8449837ee7d7848ad9e4"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10162,
+          "role": "implementation",
+          "label": "Hired hauling between lands",
+          "state": "merged",
+          "merge_sha": "146eb4d89cc6fa3a85fd9c4566188dc8cdc91319"
         }
       ],
       "completion": null,
