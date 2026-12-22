@@ -6579,6 +6579,14 @@
           "label": "Members working while away build airships posted on the board",
           "state": "merged",
           "merge_sha": "58601b3f8ada341bb10f244cabc399ca9eba0481"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10248,
+          "role": "implementation",
+          "label": "Members working while away build trains posted on the board",
+          "state": "merged",
+          "merge_sha": "1e9f5e592ff0818f9cac2f73f8be6f34b7fdb785"
         }
       ],
       "completion": null,
