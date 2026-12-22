@@ -1314,10 +1314,10 @@
     {
       "id": "authored-room-escape-mode",
       "title": "Liminal Facility escape mode",
-      "summary": "A finite escape round through authored rooms, set in 1990, with a threat to avoid, steady lamps and indoor sound.",
+      "summary": "A co-op escape for up to four players, set in 1990. Find the route marker, reset the service panel and hold the exit within 15 minutes, while the listener hunts you by sound. There are three Backrooms maps to play it on.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Room layouts, map export, the escape round and the threat, light and sound pass are merged. The map is not in the vote rotation yet; playtesting with real players comes first.",
+      "availability_note": "Three maps are in the PvE map vote. A round with real players has not been checked yet.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -1326,6 +1326,22 @@
           "label": "Threat, light and sound pass",
           "state": "merged",
           "merge_sha": "f40cb4e5b9e6b050f3071b2874915790a5ce8d49"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10206,
+          "role": "implementation",
+          "label": "Redrawn rooms and lower floors",
+          "state": "merged",
+          "merge_sha": "cc7b2e9626fae908a5bb21abd382dc7c4ce19ec0"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10228,
+          "role": "implementation",
+          "label": "Three maps, the listener and the map vote",
+          "state": "merged",
+          "merge_sha": "cfb1d4399321ddbf6df1612e68dac5b4e941ac5b"
         }
       ],
       "completion": null
