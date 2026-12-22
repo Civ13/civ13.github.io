@@ -368,7 +368,7 @@
     {
       "id": "off-world-settlement",
       "title": "Settlements on Mars and the Moon",
-      "summary": "Survey other worlds with probes, fly crewed landers, build pressurised habitats with life support, explore in pressure suits, mine ice and regolith, drive sealed rovers and grow self-sufficient bases with a propellant plant and flights home. The Moon opens from 1969 and Mars from 2026.",
+      "summary": "Survey other worlds with probes, fly crewed landers, build pressurised habitats with life support, explore in pressure suits, mine ice and regolith, drive sealed rovers and grow self-sufficient bases with a propellant plant and flights home. The Moon has craters, dark lava plains and ice in the shadows, and Mars has a great canyon, dry valleys, dunes and a polar cap. The Moon opens from 1969 and Mars from 2026.",
       "status": "completed",
       "availability": "unverified",
       "availability_note": "All six settlement phases are merged, from survey probes to closed-loop bases and return flights.",
@@ -388,6 +388,14 @@
           "label": "Closed loops, propellant plant and flights home",
           "state": "merged",
           "merge_sha": "f80dad07ad062c78d2aabe43963b323b9faa9ccd"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10244,
+          "role": "implementation",
+          "label": "Redrawn Moon and Mars maps",
+          "state": "merged",
+          "merge_sha": "3998f8ed7253e75fe47765e8f38c5403f5721eec"
         }
       ],
       "completion": {
@@ -4064,6 +4072,14 @@
           "label": "Closed-loop Habitats and Long-duration Crews",
           "state": "merged",
           "merge_sha": "def2ff796ed212a7f79a0187a9c6e878611b6b92"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10244,
+          "role": "implementation",
+          "label": "Redrawn Antarctica and Greenland maps",
+          "state": "merged",
+          "merge_sha": "3998f8ed7253e75fe47765e8f38c5403f5721eec"
         }
       ],
       "completion": {
