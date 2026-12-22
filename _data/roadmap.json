@@ -6407,10 +6407,10 @@
     {
       "id": "faction-stockpiles-away-work",
       "title": "Faction stockpiles and members who work while away",
-      "summary": "Factions mark out stockpiles for the goods they want kept there. While you are offline, your character can keep working for your faction by day, hauling goods to the stockpiles, farming, cutting wood and building the house plans whose pegs are shown to your faction, and go back to bed at night. They can also build the vehicles posted on the work board, or a truck, and drive it to fetch goods from far off. You choose whether your character works or rests, and the faction leader can have every member rest. Leaders also decide who may do each job, and can post hauling orders on the work board that members at play and away can both fill. Building and vehicle plans go on the same board, showing what to build next, where, and how far along it is.",
+      "summary": "Factions mark out stockpiles for the goods they want kept there. While you are offline, your character can keep working for your faction by day, hauling goods to the stockpiles, farming, cutting wood and building the house plans whose pegs are shown to your faction, and go back to bed at night. They can also build the vehicles posted on the work board, or a truck, and drive it to fetch goods from far off. Factions can order rooms and workshops there without a site, and working members find one. You choose whether your character works or rests, and the leader can have every member rest. Leaders also decide who may do each job, approve proposed plans and post hauling orders on the board. It shows what to build next, where, and how far along it is.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Stockpiles, work while away, work details, farming, woodcutting, hauling orders, shared plans, building houses and vehicles, and driving a truck to fetch goods while away are merged. Not yet checked in a live game.",
+      "availability_note": "Stockpiles, work while away, work details, farming, woodcutting, hauling orders, shared plans, building houses and vehicles, driving a truck to fetch goods while away, and ordering rooms and workshops with no site are merged. Not yet checked in a live game.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -6467,6 +6467,14 @@
           "label": "Members working while away fuel and drive a truck to fetch goods",
           "state": "merged",
           "merge_sha": "8a90fcbf40693030d3f1e815da58a412c0cf365c"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10191,
+          "role": "implementation",
+          "label": "Room and workshop orders with no site, and approval of requests by leaders",
+          "state": "merged",
+          "merge_sha": "3fd499d22f3eb25110fbb389bb16f67fe4e60eab"
         }
       ],
       "completion": null,
