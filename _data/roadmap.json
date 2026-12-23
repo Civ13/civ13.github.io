@@ -6765,6 +6765,131 @@
       ]
     },
     {
+      "id": "tilted-view",
+      "title": "Tilted View: play in 2.5D",
+      "summary": "Players can tilt their view and play on the same map from an angle. Walls, doors, furniture and roofs stand up, hills rise and fall, and upper storeys sit above the ground floor. Walls that would hide you are cut low, and the building you are in opens above you. The view still turns to any angle, and everything can be clicked as before. A separate side view shows hills and houses from the side. Both are off until a player turns them on.",
+      "status": "in_progress",
+      "availability": "unverified",
+      "availability_note": "Merged: the Tilted View with hills, storeys, stairs, furniture, vehicles and ship cabins, the side view and its 2.5D mode, and a setting for a sharper picture while the view is turned. The keys are in the Hotkeys guide. Not yet checked in a live game.",
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10243,
+          "role": "implementation",
+          "label": "Side view of hills, houses and their storeys",
+          "state": "merged",
+          "merge_sha": "d88740c421f7f392d2c509c7879cd84831e6bf14"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10275,
+          "role": "implementation",
+          "label": "A 2.5D mode in the side view window",
+          "state": "merged",
+          "merge_sha": "7a105b14af35636b7e0c7e78166ef45681e8df9b"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10294,
+          "role": "implementation",
+          "label": "Tilted View: play on the real map in 2.5D",
+          "state": "merged",
+          "merge_sha": "3eadc230284c5ddc0874db5194c89dd71c0eea02"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10319,
+          "role": "implementation",
+          "label": "Hills and laid upper floors in the Tilted View",
+          "state": "merged",
+          "merge_sha": "ab72c95c8adc4e369b5e8a57f3c717a3fd1ae93f"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10345,
+          "role": "implementation",
+          "label": "Fights, work bars and badges in turned and tilted views",
+          "state": "merged",
+          "merge_sha": "292b75eb70627f02bf789fc5661293b0f9849b57"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10349,
+          "role": "implementation",
+          "label": "A ship's cabins stay with her in the Tilted View",
+          "state": "merged",
+          "merge_sha": "2f0f923a8f34f5040cb4f8743899af8dbc073c30"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10362,
+          "role": "implementation",
+          "label": "The whole hall shows from under a walkway",
+          "state": "merged",
+          "merge_sha": "944fd49fed480120ca7bbfb4a20fca70145102bf"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10379,
+          "role": "implementation",
+          "label": "Chairs and doors stand up properly",
+          "state": "merged",
+          "merge_sha": "3474da7b5c83f17bc5a0f45e46b0f2c370f14a4b"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10385,
+          "role": "implementation",
+          "label": "Lockers and machines turn their back to the wall",
+          "state": "merged",
+          "merge_sha": "10cca58049e2f141ecc65e568efa097d78507f34"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10386,
+          "role": "implementation",
+          "label": "People and walls stay sharp and whole in the Tilted View",
+          "state": "merged",
+          "merge_sha": "7eab8ff0c3e8abd822c893e813fe8d99e0354099"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10392,
+          "role": "implementation",
+          "label": "Stairs, lamps and quarter turns in the Tilted View",
+          "state": "merged",
+          "merge_sha": "aca78f3b17f0d6d449a21593b14234559744c9e3"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10394,
+          "role": "implementation",
+          "label": "High floors hide the lights below them",
+          "state": "merged",
+          "merge_sha": "f38ac9101239def191b88aa9b667f8b385249c6f"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10400,
+          "role": "implementation",
+          "label": "Large furniture stays whole and in place as the view turns",
+          "state": "merged",
+          "merge_sha": "f48db29e9b47c1c870b280bf3c47642323603d94"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10401,
+          "role": "implementation",
+          "label": "A setting for a sharper picture while the view is turned",
+          "state": "merged",
+          "merge_sha": "b3744dc584348665140f6d240d8a1897ef487fc6"
+        }
+      ],
+      "completion": null,
+      "availability_evidence": null,
+      "references": []
+    },
+    {
       "id": "faction-stockpiles-away-work",
       "title": "Faction stockpiles and members who work while away",
       "summary": "Factions mark out stockpiles for their goods. While you are offline, your character can keep working for your faction by day, hauling goods to stockpiles, farming, cutting wood and building pegged house plans, and go back to bed at night. They can also build the cars, trains, ships, submarines, planes and airships posted on the work board, mend some, and build and drive a truck to fetch far goods. Factions can order rooms, workshops and runways without a site, and working members find one. You choose whether your character works, rests or may also walk or drive goods to a neighbouring land, and the leader can have every member rest. Leaders also decide who may do each job, approve proposed plans and post hauling orders on the board. It shows what to build next and how far along it is.",
