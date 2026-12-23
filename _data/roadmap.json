@@ -6899,6 +6899,14 @@
           "label": "A setting for a sharper picture while the view is turned",
           "state": "merged",
           "merge_sha": "b3744dc584348665140f6d240d8a1897ef487fc6"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10447,
+          "role": "implementation",
+          "label": "Climbs between storeys and dumbwaiters move smoothly",
+          "state": "merged",
+          "merge_sha": "2ec666db88b8bbecca861aea658a1c122c8d620f"
         }
       ],
       "completion": null,
