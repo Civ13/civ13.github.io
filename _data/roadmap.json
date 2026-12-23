@@ -6907,6 +6907,14 @@
           "label": "Climbs between storeys and dumbwaiters move smoothly",
           "state": "merged",
           "merge_sha": "2ec666db88b8bbecca861aea658a1c122c8d620f"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10455,
+          "role": "implementation",
+          "label": "People show the side you look at, at any angle",
+          "state": "merged",
+          "merge_sha": "89c6e7090abdcf1b4fa7aef299238a87498b9852"
         }
       ],
       "completion": null,
