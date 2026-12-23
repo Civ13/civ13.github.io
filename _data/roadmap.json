@@ -7332,6 +7332,13 @@
           "state": "merged",
           "merge_sha": "4c1b2692250344ebcfcee3a187d0ef9081d184c4"
         }
+      ],
+      "references": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10461,
+          "label": "Player guide"
+        }
       ]
     }
   ]
