@@ -376,7 +376,7 @@
     {
       "id": "off-world-settlement",
       "title": "Settlements on Mars and the Moon",
-      "summary": "Survey other worlds with probes, fly crewed landers, build pressurised habitats with life support, explore in pressure suits, mine ice and regolith, drive sealed rovers and grow self-sufficient bases with a propellant plant and flights home. The Moon has craters, dark lava plains and ice in the shadows, and Mars has a great canyon, dry valleys, dunes and a polar cap. The Moon opens from 1969 and Mars from 2026.",
+      "summary": "Survey other worlds with probes, fly crewed landers, build pressurised habitats with life support, explore in pressure suits, mine ice and regolith, drive sealed rovers, move oxygen, water and fuel by hose, and grow self-sufficient bases with a propellant plant and flights home. The Moon has craters, dark lava plains and ice in the shadows, and Mars has a great canyon, dry valleys, dunes and a polar cap. The Moon opens from 1969 and Mars from 2026.",
       "status": "completed",
       "availability": "unverified",
       "availability_note": "All six settlement phases are merged, from survey probes to closed-loop bases and return flights.",
@@ -404,6 +404,14 @@
           "label": "Redrawn Moon and Mars maps",
           "state": "merged",
           "merge_sha": "3998f8ed7253e75fe47765e8f38c5403f5721eec"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10444,
+          "role": "implementation",
+          "label": "Kettle lander, Lodge rover, bulk tanks and transfer hoses",
+          "state": "merged",
+          "merge_sha": "16d5a13bb4554ea7ad381f0cb3bb6c9c59b8380b"
         }
       ],
       "completion": {
