@@ -6892,10 +6892,10 @@
     {
       "id": "faction-stockpiles-away-work",
       "title": "Faction stockpiles and members who work while away",
-      "summary": "Factions mark out stockpiles for their goods. While you are offline, your character can keep working for your faction by day, hauling goods to stockpiles, farming, cutting wood and building pegged house plans, and go back to bed at night. They can also build the cars, trains, ships, submarines, planes and airships posted on the work board, mend some, and build and drive a truck to fetch far goods. Factions can order rooms, workshops and runways without a site, and working members find one. You choose whether your character works, rests or may also walk or drive goods to a neighbouring land, and the leader can have every member rest. Leaders also decide who may do each job, approve proposed plans and post hauling orders on the board. It shows what to build next and how far along it is.",
+      "summary": "Factions mark out stockpiles for their goods. While you are offline, your character can keep working for your faction by day and go back to bed at night: hauling, farming, cutting wood and building pegged house plans, on every floor and in cellars. They also build and mend the cars, rovers, trains, ships, submarines, planes and airships posted on the work board, and drive a truck to fetch far goods. Factions can order rooms, workshops and runways without a site, and working members find one. You choose whether your character works, rests or may also take goods to another land on foot, by truck, ship or plane. Leaders can have every member rest, decide who may do each job, approve proposed plans and post hauling orders. The board shows what to build next and how far along it is.",
       "status": "in_progress",
       "availability": "unverified",
-      "availability_note": "Stockpiles, work while away, work details, farming, woodcutting, hauling orders, shared plans, building houses and vehicles, driving a truck to fetch goods while away, carrying goods to a neighbouring land on foot or by truck, building planes, airships, trains, submarines and ships, and ordering rooms, workshops, slipways and runways with no site are merged. Not yet checked in a live game.",
+      "availability_note": "Stockpiles, work while away, work details, farming, woodcutting, hauling orders, shared plans, building houses and vehicles, driving a truck to fetch goods while away, carrying goods to another land on foot, by truck, by ship or by plane, working on upper floors and in cellars, mending every kind of vehicle, building rovers, planes, airships, trains, submarines and ships, and ordering rooms, workshops, slipways and runways with no site are merged. Not yet checked in a live game.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -7024,6 +7024,38 @@
           "label": "Members working while away drive freight to neighbouring lands by truck",
           "state": "merged",
           "merge_sha": "b46b482e2c2422778fbe99dea1b335f70d40ce1e"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10417,
+          "role": "implementation",
+          "label": "Members working while away use upper floors and cellars and reach farther",
+          "state": "merged",
+          "merge_sha": "d64c7f35754aa45745007ea23ce4690769b7b325"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10421,
+          "role": "implementation",
+          "label": "Members working while away ship freight to other lands",
+          "state": "merged",
+          "merge_sha": "d4d12d7aa5e639fb1aedb715a1f9bf09b9957ffe"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10426,
+          "role": "implementation",
+          "label": "Members working while away fly freight to other lands",
+          "state": "merged",
+          "merge_sha": "2d97a1c72c72eed279153d96d185073db61c5a30"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10428,
+          "role": "implementation",
+          "label": "Members working while away build rovers and mend trains and slipway ships",
+          "state": "merged",
+          "merge_sha": "877ff90b568ac3bd75944b8c83fccab4730010a8"
         }
       ],
       "completion": null,
