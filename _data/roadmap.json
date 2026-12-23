@@ -6910,6 +6910,14 @@
         },
         {
           "repository": "Civ13/Civ13",
+          "number": 10457,
+          "role": "implementation",
+          "label": "Lifts glide smoothly between storeys",
+          "state": "merged",
+          "merge_sha": "10c04faf4ebb177fbeb0677c8acfafa37d1aa6e7"
+        },
+        {
+          "repository": "Civ13/Civ13",
           "number": 10455,
           "role": "implementation",
           "label": "People show the side you look at, at any angle",
