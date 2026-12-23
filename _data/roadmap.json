@@ -7210,6 +7210,121 @@
       "completion": null,
       "availability_evidence": null,
       "references": []
+    },
+    {
+      "id": "outbreak",
+      "title": "Outbreak: survive the dead together",
+      "summary": "A survival mode in one huge county that everyone shares: towns, villages, farms and woods that load as you reach them. The dead come to what they see and hear, and break in to get at you. Search houses for food and tools, choose who you were before, claim a safehouse and board it up, find the key to a car, and get by when the power and water stop. The world goes on between visits, and your character is where you left them. Short scenarios can be played as rounds.",
+      "status": "in_progress",
+      "completion": null,
+      "availability": "unverified",
+      "availability_note": "Merged: the county, the dead, loot and safehouses, survivors, cars, farms, seasons, scenarios, a short tutorial and what a host needs to run it as a server of its own. There is no public server for it yet, and it has not been played by a full group.",
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10390,
+          "role": "implementation",
+          "label": "Land that loads around players and unloads behind them",
+          "state": "merged",
+          "merge_sha": "3f42c5965318c85719135d7eef84491a117b5b12"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10409,
+          "role": "implementation",
+          "label": "The county, its towns and its saving",
+          "state": "merged",
+          "merge_sha": "c6e89b28d650fa5b349a4cc2a083746fa9e897a0"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10412,
+          "role": "implementation",
+          "label": "The dead: senses, noise, infection",
+          "state": "merged",
+          "merge_sha": "14765053d7882efaf62faf9161929d162081787a"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10415,
+          "role": "implementation",
+          "label": "Loot, locks, alarms, boards and safehouses",
+          "state": "merged",
+          "merge_sha": "a60e369d4b29e0466787b06622caf0ddf4c60c11"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10416,
+          "role": "implementation",
+          "label": "Occupations, traits, skills, condition and salvage",
+          "state": "merged",
+          "merge_sha": "6941892e7175ea9d91e60bd546e1d4b90d0db72f"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10418,
+          "role": "implementation",
+          "label": "Power and water that fail, seasons of decline, fire and storms",
+          "state": "merged",
+          "merge_sha": "699076e9e7648cb717aa9fe63111f6262a469ec6"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10425,
+          "role": "implementation",
+          "label": "Cars, keys, engine noise, and people knocked down by vehicles",
+          "state": "merged",
+          "merge_sha": "52290e41c3856b6991aac6d489f3a86623761f28"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10427,
+          "role": "implementation",
+          "label": "The mode in the Tilted View",
+          "state": "merged",
+          "merge_sha": "a7997f8fe0ec747f1087032792ef280ab3e88f32"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10435,
+          "role": "implementation",
+          "label": "Farms, wild animals, trailers, tents and foraging",
+          "state": "merged",
+          "merge_sha": "828c92524ed365c63091574ade477c66da72880f"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10443,
+          "role": "implementation",
+          "label": "Planters, alarms, mannequins, fish that fight, weeds and slugs",
+          "state": "merged",
+          "merge_sha": "b3b5b2765d9da0720e321d37c26d21dc0227cad8"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10449,
+          "role": "implementation",
+          "label": "Engine wear, rule presets, music and fights over a safehouse",
+          "state": "merged",
+          "merge_sha": "7d966d32d9b18f3f53fc95b679e4689d8c5065bc"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10454,
+          "role": "implementation",
+          "label": "Seasons, scenarios played as rounds, and workshops",
+          "state": "merged",
+          "merge_sha": "7a3a9fdb339e77d80fb8c6830fbb7c42b7589287"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10458,
+          "role": "implementation",
+          "label": "First lessons, and a server of its own",
+          "state": "merged",
+          "merge_sha": "4c1b2692250344ebcfcee3a187d0ef9081d184c4"
+        }
+      ]
     }
   ]
 }
