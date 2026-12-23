@@ -2611,10 +2611,10 @@
     {
       "id": "homes-towns-and-crafts",
       "title": "Homes, towns and player crafts",
-      "summary": "Give players reasons to decorate and keep up their homes and towns. A comfortable, varied, well-kept room lifts mood and lets you wake well rested; walls and floors take limewash, paint and stain; furniture fabric and curtains take dyes. Woven rugs and tapestries, player-designed pottery, furniture and statues, named towns with ranks that new players can choose to start near, and crafts such as mosaics, stained glass, jewellery, topiary gardens and sheet music complete it. Ducted heating, cooling and ventilation warm and air rooms across a house, and wide crawlway ducts let people crawl between rooms and floors. Sinks, toilets, showers and baths run on water pipes and drain to sewers; water towers, sand filters and chlorinators clean a town's water, and sewage works treat its waste.",
+      "summary": "Reasons to decorate and keep up homes and towns. A comfortable, varied, well-kept room lifts mood and lets you wake well rested; walls and floors take limewash, paint and stain; furniture fabric and curtains take dyes. Woven rugs and tapestries, player-designed pottery, furniture and statues, named towns with ranks that new players can choose to start near, and crafts such as mosaics, stained glass, jewellery, topiary gardens and sheet music complete it. People turn to the furniture they use and move the way it asks. Ducts heat, cool and air a house, and wide ones let people crawl between rooms and floors. Sinks, toilets, showers and baths run on water pipes and drain to sewers; water towers, sand filters and chlorinators clean a town's water, and sewage works treat its waste.",
       "status": "completed",
       "availability": "unverified",
-      "availability_note": "Merged: home comfort and Judge This Room, finishes and dyes, new floors, pottery, rugs and tapestries, designed furniture, town ranks and starting near a town (towns listed on Discord), statues and figurines, mosaics, stained glass, jewellery, hedges, topiary, flower beds and sheet music (Guide to Decorative Crafts). Air ducts, furnaces, air handlers and crawlway ducts (Guide to Construction). Fixtures on the water mains and water and sewage works (Guide to Floods). Cob and adobe walls, and walls that trade insulation against thermal mass (Guide to Construction). Wall upgrades by era: distemper, oil and emulsion paints, linings to foam board, clay, lime and wallboard plaster, wallpaper that peels in damp rooms, and glazed tiles (2026-12-13, Guide to Making a Home).",
+      "availability_note": "Merged: home comfort, Judge This Room, finishes and dyes, new floors, pottery, rugs and tapestries, designed furniture, town ranks and starting near a town (towns listed on Discord), statues and figurines, mosaics, stained glass, jewellery, hedges, topiary, flower beds and sheet music (Guide to Decorative Crafts). Air ducts, furnaces, air handlers and crawlway ducts (Guide to Construction). Fixtures on the water mains and water and sewage works (Guide to Floods). Cob and adobe walls, and walls that trade insulation against thermal mass (Guide to Construction). Wall upgrades by era: distemper, oil and emulsion paints, linings to foam board, clay, lime and wallboard plaster, wallpaper that peels in damp rooms, and glazed tiles. Furniture movements, stools to sit on (Guide to Making a Home).",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -2663,6 +2663,14 @@
           "label": "Wallpaper and glazed wall tiles",
           "state": "merged",
           "merge_sha": "b948e5aee2703e2d0febd97671d693eb874753bd"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10433,
+          "role": "implementation",
+          "label": "People use furniture the way it asks, and sit on stools",
+          "state": "merged",
+          "merge_sha": "ca08dbb5700e406c9df40cfa73e4a8aa3a5c1a07"
         }
       ],
       "completion": {
