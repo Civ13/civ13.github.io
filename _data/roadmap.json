@@ -115,7 +115,7 @@
     {
       "id": "optional-launcher-interface",
       "title": "An optional desktop launcher",
-      "summary": "The optional Civ13 launcher finds servers, wakes sleeping ones and joins them, and gives hosts a Host tab for every region: start, stop, sleep, wake, save, update with a staged build, advance the shared epoch and run Player help. Direct BYOND joining stays supported.",
+      "summary": "The optional Civ13 launcher finds servers, wakes sleeping ones and joins them, and gives hosts a Host tab for every region: start, stop, sleep, wake, save, update with a staged build, advance the shared epoch and run Player help. A Transfer agents tab shows each region's agent status and log and lets hosts start, stop, restart and clear its travel hold. Direct BYOND joining stays supported.",
       "status": "completed",
       "availability": "unverified",
       "availability_note": "Per-region host actions, staged updates and epoch control are merged and published in the launcher. New server-management features keep landing in the launcher as they merge.",
@@ -135,6 +135,14 @@
           "label": "One-region host actions and group status",
           "state": "merged",
           "merge_sha": "5825b84c0fdb20e86975b98b688e58988218099a"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10504,
+          "role": "implementation",
+          "label": "Transfer agents tab and host actions",
+          "state": "merged",
+          "merge_sha": "5949ffa777a03d0f443ba961675f9303638ca63b"
         }
       ],
       "completion": {
@@ -1671,7 +1679,7 @@
     {
       "id": "discord-social-integration",
       "title": "Discord presence, friends and invites",
-      "summary": "Show what you are playing on Discord through the launcher, let friends join your server from your Discord profile, see your Discord friends and messages in the launcher, and chat with your faction from it.",
+      "summary": "Show what you are playing on Discord through the launcher, let friends join your server from your Discord profile, show your player records on your Discord profile, find your Discord friends and messages in the launcher, and chat with your faction from it.",
       "status": "in_progress",
       "availability": "unverified",
       "availability_note": "Released with the launcher: an optional Join button on your Discord profile set up in one click, a Friends window listing friends, where they play, a Join button and direct messages, and a Team chat window that carries your faction's Team OOC through the optional voice app, which the launcher now installs and updates. Players with a linked Discord account also get a Discord message when an admin answers their admin help. Not yet checked with real players on the live servers.",
@@ -1731,6 +1739,14 @@
           "label": "Launcher installs and updates the voice app",
           "state": "merged",
           "merge_sha": "e409c3d58a2d4ea3b0fb4cbd517115a657d9d280"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10505,
+          "role": "implementation",
+          "label": "Player records through Discord Activity",
+          "state": "merged",
+          "merge_sha": "542666b30a7291d2d8f9f4b2026e8b7279efdc63"
         }
       ],
       "completion": null
