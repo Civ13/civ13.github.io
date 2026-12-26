@@ -1,0 +1,180 @@
+---
+layout: page
+page_class: play-hub
+title: Play Civ13
+permalink: /play/
+lead: Play free in your web browser, inside Discord, or with the desktop BYOND client.
+description: Launch Civ13 directly in your browser or Discord Activity with no download, or set up the Windows launcher and BYOND client.
+image:
+  path: /public/img/banner.png
+  width: 450
+  height: 232
+  alt: Civilization 13 game banner
+---
+
+<div class="play-tabs" role="group" aria-label="Filter ways to play" hidden>
+  <button type="button" class="play-tab" id="play-tab-all" aria-pressed="true" data-play-filter="all">All ways</button>
+  <button type="button" class="play-tab" id="play-tab-browser" aria-pressed="false" data-play-filter="browser">Web browser</button>
+  <button type="button" class="play-tab" id="play-tab-discord" aria-pressed="false" data-play-filter="discord">Discord Activity</button>
+  <button type="button" class="play-tab" id="play-tab-desktop" aria-pressed="false" data-play-filter="desktop">Desktop &amp; BYOND</button>
+</div>
+
+<section class="play-panel play-panel-featured" id="browser" data-play-panel="browser" aria-labelledby="browser-title">
+  <p class="home-kicker">No download</p>
+  <h2 id="browser-title">Play in your web browser</h2>
+  <p>Open Civ13 straight in a desktop or mobile browser and play Persistence with touch or keyboard controls, moving limbs, optional tilted view, spatial sound, in-game windows, and building/ship planners.</p>
+  <p><a class="home-button" id="play-launch-browser" href="{{ site.play_web_url }}">Launch Civ13 in browser</a></p>
+  <ol class="join-steps">
+    <li>
+      <h3>Sign in with Discord</h3>
+      <p>Use the <strong>Sign in with Discord</strong> link. Your browser stays signed in for seven days, and Civ13 discards your Discord token right after checking access.</p>
+    </li>
+    <li>
+      <h3>Pick your character</h3>
+      <p>Select your character slot, choose whether to turn on tilted view, adjust volume, and press <strong>Play</strong>. If the web host restarts, just sign in again.</p>
+    </li>
+    <li>
+      <h3>Verify when ready</h3>
+      <p>Playing without verification works, but verifying your free BYOND account lets you keep your progress and switch between browser, Discord, and desktop.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="play-panel" id="discord" data-play-panel="discord" aria-labelledby="discord-title">
+  <p class="home-kicker">Built into Discord</p>
+  <h2 id="discord-title">Play inside Discord Activity</h2>
+  <p>Join the Civ13 Discord community to launch the Civ13 Activity directly inside your server or voice channel on desktop and mobile. It runs the same live web client and planners as the browser edition, using your Discord account automatically with no separate sign-in prompt.</p>
+  <div class="home-actions">
+    <a class="home-button" id="play-join-discord" href="{{ site.play_discord_url }}">Join the Civ13 Discord</a>
+    <a class="home-button home-button-secondary" href="#verify">BYOND verification steps</a>
+  </div>
+  <p class="home-note">If your server restricts Activity access, ask in Discord which community servers are enabled for the Activity.</p>
+</section>
+
+<section class="play-panel" id="desktop" data-play-panel="desktop" aria-labelledby="desktop-title">
+  <p class="home-kicker">Full native client</p>
+  <h2 id="desktop-title">Desktop: Windows Launcher &amp; BYOND</h2>
+  <p>Install the Windows launcher (recommended) or the desktop BYOND client for Team Deathmatch, Persistence, every voted mode, and full native controls including cross-land edge travel, vision cones, aiming cross, and two-client handoffs.</p>
+  <div class="home-grid server-grid">
+    <div class="home-card">
+      <h3>Windows launcher</h3>
+      <p>Installs the matching BYOND build and handles waking and joining Persistence lands.</p>
+      <a class="home-button" href="{{ site.play_launcher_url }}">Download launcher</a>
+      <p class="home-note"><a href="{{ site.byond_download_url }}">Or download BYOND directly</a></p>
+    </div>
+    <div class="home-card">
+      <h3>Team deathmatch</h3>
+      <a class="home-button home-button-secondary" href="byond://civ13.com:1714">Open TDM in BYOND</a>
+      <div class="address-copy-row">
+        <p class="server-address">byond://civ13.com:1714</p>
+        <button type="button" class="copy-button" id="play-copy-tdm" data-copy="byond://civ13.com:1714">Copy</button>
+        <span class="copy-status" role="status" aria-live="polite"></span>
+      </div>
+    </div>
+    <div class="home-card">
+      <h3>Persistence</h3>
+      <a class="home-button home-button-secondary" href="byond://play.valzargaming.com:1714">Open Persistence in BYOND</a>
+      <div class="address-copy-row">
+        <p class="server-address">byond://play.valzargaming.com:1714</p>
+        <button type="button" class="copy-button" id="play-copy-persistence" data-copy="byond://play.valzargaming.com:1714">Copy</button>
+        <span class="copy-status" role="status" aria-live="polite"></span>
+      </div>
+      <p class="home-note"><a href="{{ '/persistence/' | relative_url }}">Direct join shortcut</a></p>
+    </div>
+  </div>
+  <p class="home-note">These are published game addresses, not live availability indicators. Check Discord announcements for active rounds.</p>
+</section>
+
+<section class="home-section" id="compare" aria-labelledby="compare-title">
+  <p class="home-kicker">Feature comparison</p>
+  <h2 id="compare-title">Browser, Discord, and Desktop compared</h2>
+  <p>Pick the client that matches the device and mode you want to play. Every row reflects what each client supports today.</p>
+  <div class="table-scroll">
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th scope="col">Feature</th>
+          <th scope="col">Web browser</th>
+          <th scope="col">Discord Activity</th>
+          <th scope="col">Desktop (Launcher / BYOND)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Install required</th>
+          <td class="compare-yes">None</td>
+          <td class="compare-yes">None (Discord app or web)</td>
+          <td>Windows launcher or BYOND</td>
+        </tr>
+        <tr>
+          <th scope="row">Sign-in</th>
+          <td>Discord sign-in (stays signed in 7 days)</td>
+          <td>Automatic via Discord</td>
+          <td>Free BYOND account</td>
+        </tr>
+        <tr>
+          <th scope="row">Phone &amp; tablet controls</th>
+          <td class="compare-yes">Yes (on-screen buttons &amp; zoom)</td>
+          <td class="compare-yes">Yes (on-screen buttons &amp; zoom)</td>
+          <td class="compare-muted">Desktop only</td>
+        </tr>
+        <tr>
+          <th scope="row">Live character play &amp; game windows</th>
+          <td class="compare-yes">Yes (in-browser windows)</td>
+          <td class="compare-yes">Yes (in-browser windows)</td>
+          <td class="compare-yes">Yes (native)</td>
+        </tr>
+        <tr>
+          <th scope="row">Moving limbs &amp; optional tilted view</th>
+          <td class="compare-yes">Yes (optional tilted view)</td>
+          <td class="compare-yes">Yes (optional tilted view)</td>
+          <td class="compare-muted">Standard 2D top-down</td>
+        </tr>
+        <tr>
+          <th scope="row">Spatial sound &amp; ambience</th>
+          <td class="compare-yes">Yes (volume slider)</td>
+          <td class="compare-yes">Yes (volume slider)</td>
+          <td class="compare-yes">Yes (full audio incl. music)</td>
+        </tr>
+        <tr>
+          <th scope="row">Building &amp; ship planners</th>
+          <td class="compare-yes">Yes (exportable design codes)</td>
+          <td class="compare-yes">Yes (exportable design codes)</td>
+          <td class="compare-yes">Yes (in-game design sheets)</td>
+        </tr>
+        <tr>
+          <th scope="row">Cross-land edge walking</th>
+          <td class="compare-muted">Not supported yet</td>
+          <td class="compare-muted">Not supported yet</td>
+          <td class="compare-yes">Yes</td>
+        </tr>
+        <tr>
+          <th scope="row">Two-client Give, vision cone &amp; aiming cross</th>
+          <td class="compare-muted">Not supported</td>
+          <td class="compare-muted">Not supported</td>
+          <td class="compare-yes">Yes</td>
+        </tr>
+        <tr>
+          <th scope="row">Team Deathmatch &amp; all voted modes</th>
+          <td class="compare-muted">Persistence worlds</td>
+          <td class="compare-muted">Persistence worlds</td>
+          <td class="compare-yes">All servers &amp; modes</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="play-panel" id="verify" aria-labelledby="verify-title">
+  <p class="home-kicker">Cross-client progress</p>
+  <h2 id="verify-title">Verify your BYOND account</h2>
+  <p>Linking your free BYOND username protects your progress and lets you pick up the same character across browser, Discord, and desktop.</p>
+  <ol class="verify-steps">
+    <li><p>Open <strong>Verify</strong> from the banner or menu inside the browser or Discord client.</p></li>
+    <li><p>Enter your BYOND username. Making an account at byond.com is free if you do not have one yet.</p></li>
+    <li><p>Copy the one-time code and save it as the description on your byond.com profile.</p></li>
+    <li><p>Return to the client and check. Once verified, you can remove the code from your profile.</p></li>
+  </ol>
+</section>
+
+<script src="{{ '/public/js/play.js' | relative_url }}" defer></script>

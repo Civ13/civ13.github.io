@@ -1,5 +1,25 @@
 'use strict';
-// Ordinary content and image links remain usable without JavaScript.
+// Ordinary content, links, and screenshots remain usable without JavaScript.
+
+const sceneTabs = document.querySelector('.hero-scene-tabs');
+if (sceneTabs) {
+  sceneTabs.hidden = false;
+  const img = document.querySelector('#hero-scene-img');
+  const caption = document.querySelector('#hero-scene-caption');
+  const buttons = [...sceneTabs.querySelectorAll('.hero-scene-tab')];
+  for (const button of buttons) {
+    button.addEventListener('click', () => {
+      if (!img || !caption) return;
+      img.src = button.dataset.sceneSrc || img.src;
+      img.alt = button.dataset.sceneAlt || img.alt;
+      caption.textContent = button.dataset.sceneCaption || caption.textContent;
+      for (const other of buttons) {
+        other.setAttribute('aria-pressed', other === button ? 'true' : 'false');
+      }
+    });
+  }
+}
+
 const finder = document.querySelector('.mode-finder');
 if (finder) {
   finder.hidden = false;
@@ -20,6 +40,7 @@ if (finder) {
   style.addEventListener('change', filterModes);
   filterModes();
 }
+
 const viewer = document.querySelector('#screenshot-viewer');
 if (viewer && typeof viewer.showModal === 'function') {
   let opener;
@@ -36,4 +57,22 @@ if (viewer && typeof viewer.showModal === 'function') {
   }
   document.querySelector('#gallery-close').addEventListener('click', () => viewer.close());
   viewer.addEventListener('close', () => opener?.focus());
+}
+
+for (const button of document.querySelectorAll('.copy-button[data-copy]')) {
+  button.addEventListener('click', async () => {
+    const value = button.dataset.copy || '';
+    const status = button.parentElement?.querySelector('.copy-status');
+    try {
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+        await navigator.clipboard.writeText(value);
+      } else {
+        throw new Error('clipboard unavailable');
+      }
+      if (status) status.textContent = 'Copied';
+      setTimeout(() => { if (status && status.textContent === 'Copied') status.textContent = ''; }, 2400);
+    } catch {
+      if (status) status.textContent = 'Select address to copy';
+    }
+  });
 }

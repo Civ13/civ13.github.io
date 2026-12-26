@@ -2,8 +2,12 @@
 title:            Civ13
 tagline:          'The multiplayer society-building game'
 description:      'The multiplayer society-building game'
-url:              https://civ13.github.io
-baseurl:          ""
+url:                https://civ13.github.io
+baseurl:            ""
+play_web_url:       https://discord-app.valzargaming.com
+play_discord_url:   https://civ13.com/discord
+play_launcher_url:  https://github.com/valzargaming/byond-server-manager/releases/latest
+byond_download_url: https://www.byond.com/download/
 exclude:
   - workers
   - tools

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Home
-description: Build a civilization from the Stone Age to the modern era in Civ13, a free multiplayer game on BYOND.
+description: Build a society, fight historical battles, or explore persistent worlds - free in your web browser, inside Discord, or on desktop.
 image:
   path: /public/img/banner.png
   width: 450
@@ -10,40 +10,242 @@ image:
 ---
 
 <section class="home-hero" aria-labelledby="home-title">
-<div class="hero-copy"><p class="home-kicker">Free multiplayer · Space Station 13 · BYOND</p><h1 id="home-title" class="home-title">A world built<br>by its players.</h1><p class="hero-intro">Start with a knife. Build a society. Make history.</p><p class="hero-text">Civilization 13 brings society-building, roleplay, and historical combat into a shared multiplayer world. Grow from the Stone Age to the modern era in Nomads, fight on a historical battlefield, compete with rival corporations, or learn magic at Wizard Boy's academy.</p><div class="home-actions"><a class="home-button" href="https://github.com/valzargaming/byond-server-manager/releases/latest">Get the Windows launcher</a><a class="home-button home-button-secondary" href="#join">How to join</a><a class="home-button home-button-secondary" href="#modes">Find your mode</a></div></div>
-<figure class="hero-scene"><img src="{{ '/public/img/nomads.png' | relative_url }}" alt="A scene from Civilization 13 Nomads mode"><figcaption>Nomads · Build. Research. Cooperate. Compete.</figcaption></figure>
+  <div class="hero-copy">
+    <p class="home-kicker">Multiplayer society-building · Browser, Discord &amp; Desktop</p>
+    <h1 id="home-title" class="home-title">Civ13</h1>
+    <p class="hero-intro">Start with a knife. Build a society. Make history.</p>
+    <p class="hero-text">Gather resources, craft from the Stone Age to the modern era, settle a persistent town, sail between lands, or fight historical scenarios - directly in your browser, inside Discord, or on desktop.</p>
+    <div class="home-actions">
+      <a class="home-button" id="hero-play-browser" href="{{ site.play_web_url }}">Play in browser</a>
+      <a class="home-button home-button-secondary" id="hero-play-discord" href="{{ '/play/' | relative_url }}#discord">Play in Discord</a>
+      <a class="home-button home-button-secondary" id="hero-play-desktop" href="{{ '/play/' | relative_url }}#desktop">Desktop &amp; BYOND</a>
+    </div>
+    <ul class="hero-facts" aria-label="At a glance">
+      <li>No download for browser or Discord</li>
+      <li>Desktop &amp; mobile ready</li>
+      <li>Free to play</li>
+    </ul>
+  </div>
+  <figure class="hero-scene">
+    <div class="hero-stage">
+      <img id="hero-scene-img" src="{{ '/public/img/nomads.png' | relative_url }}" alt="A scene from Civilization 13 Nomads mode">
+    </div>
+    <figcaption id="hero-scene-caption" class="hero-scene-caption">Nomads · Build, research, cooperate, and compete.</figcaption>
+    <div class="hero-scene-tabs" role="group" aria-label="Preview game scenes" hidden>
+      <button type="button" class="hero-scene-tab" id="scene-tab-nomads" aria-pressed="true" data-scene-src="{{ '/public/img/nomads.png' | relative_url }}" data-scene-alt="A scene from Civilization 13 Nomads mode" data-scene-caption="Nomads · Build, research, cooperate, and compete.">Nomads</button>
+      <button type="button" class="hero-scene-tab" id="scene-tab-persistence" aria-pressed="false" data-scene-src="{{ '/public/img/persistence-world.jpg' | relative_url }}" data-scene-alt="Map of the Persistence world showing every continent" data-scene-caption="Persistence · Saved settlements across linked lands.">Persistence</button>
+      <button type="button" class="hero-scene-tab" id="scene-tab-tdm" aria-pressed="false" data-scene-src="{{ '/public/img/tdm.png' | relative_url }}" data-scene-alt="Team deathmatch gameplay scene" data-scene-caption="Team deathmatch · Historical battles and objectives.">TDM</button>
+      <button type="button" class="hero-scene-tab" id="scene-tab-aotd" aria-pressed="false" data-scene-src="{{ '/public/img/aotd.png' | relative_url }}" data-scene-alt="A corporation headquarters in The Art of the Deal" data-scene-caption="Art of the Deal · Rival corporations and negotiation.">AOTD</button>
+    </div>
+  </figure>
 </section>
-<nav class="home-jump" aria-label="On this page"><a href="#modes">Game modes</a><a href="#gallery">In-game scenes</a><a href="#join">How to join</a><a href="#events">Events</a><a href="#community">Community</a></nav>
+
+<nav class="home-jump" aria-label="On this page">
+  <a href="#ways-to-play">Ways to play</a>
+  <a href="#web-play">Browser &amp; Discord</a>
+  <a href="#modes">Game modes</a>
+  <a href="#gallery">Screenshots</a>
+  <a href="#join">Servers &amp; setup</a>
+  <a href="#community">Community</a>
+</nav>
+
+<section class="home-section" id="ways-to-play" aria-labelledby="ways-title">
+  <p class="home-kicker">Pick how you join</p>
+  <h2 id="ways-title">Three ways into the same world</h2>
+  <p>Jump straight in from a web browser or Discord on desktop and mobile, or install the desktop client for full controls and every game mode. <a href="{{ '/play/' | relative_url }}#compare">Compare every feature side by side</a>.</p>
+  <div class="play-paths">
+    <article class="play-card play-card-featured">
+      <p class="home-kicker">Fastest start</p>
+      <h3>Web browser</h3>
+      <p>Sign in with Discord and play Persistence directly in your browser with nothing to install. Sessions stay signed in for seven days on desktop and phones.</p>
+      <dl class="play-meta">
+        <dt>Install</dt><dd>None</dd>
+        <dt>Devices</dt><dd>Desktop, phone &amp; tablet</dd>
+        <dt>Progress</dt><dd>Optional BYOND verification</dd>
+      </dl>
+      <div class="play-card-actions">
+        <a class="home-button" href="{{ site.play_web_url }}">Open web client</a>
+        <a href="{{ '/play/' | relative_url }}#browser">Sign-in guide</a>
+      </div>
+    </article>
+    <article class="play-card">
+      <p class="home-kicker">Inside Discord</p>
+      <h3>Discord Activity</h3>
+      <p>Launch Civ13 right inside Discord without leaving your server or voice channel. Your Discord account signs you in automatically with the same live view, mobile controls, and planners.</p>
+      <dl class="play-meta">
+        <dt>Install</dt><dd>None (uses Discord)</dd>
+        <dt>Devices</dt><dd>Desktop &amp; mobile Discord</dd>
+        <dt>Slots</dt><dd>Shared character slots</dd>
+      </dl>
+      <div class="play-card-actions">
+        <a class="home-button home-button-secondary" href="{{ '/play/' | relative_url }}#discord">Launch steps</a>
+        <a href="{{ site.play_discord_url }}">Join Discord</a>
+      </div>
+    </article>
+    <article class="play-card">
+      <p class="home-kicker">Full client</p>
+      <h3>Desktop (Launcher / BYOND)</h3>
+      <p>Use the Windows launcher or BYOND client for Team Deathmatch, Persistence, cross-land edge travel, vision cones, aiming cross, and two-client handoffs.</p>
+      <dl class="play-meta">
+        <dt>Install</dt><dd>Windows launcher or BYOND</dd>
+        <dt>Modes</dt><dd>TDM, Persistence &amp; all modes</dd>
+        <dt>Updates</dt><dd>Managed by the launcher</dd>
+      </dl>
+      <div class="play-card-actions">
+        <a class="home-button home-button-secondary" href="{{ '/play/' | relative_url }}#desktop">Setup &amp; servers</a>
+        <a href="{{ site.play_launcher_url }}">Windows launcher</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="home-section" id="web-play" aria-labelledby="web-play-title">
+  <p class="home-kicker">Browser &amp; Discord client</p>
+  <h2 id="web-play-title">Built for browser and phone</h2>
+  <p>The web and Discord Activity client streams your character's live world directly from the server with controls tailored for both keyboards and touchscreens.</p>
+  <div class="capability-grid">
+    <div class="capability-item">
+      <h3>Touch &amp; keyboard controls</h3>
+      <p>Use on-screen buttons, pinch/reset zoom, and column-laid choice menus with number keys on desktop or mobile.</p>
+    </div>
+    <div class="capability-item">
+      <h3>Moving limbs &amp; tilted view</h3>
+      <p>Animated walking, waving, and working limbs, with an optional tilted view that raises walls and stands characters upright.</p>
+    </div>
+    <div class="capability-item">
+      <h3>Sound &amp; in-game windows</h3>
+      <p>Hear distance-panned sound effects and ambience with a volume slider, and open the game's own windows right inside the browser.</p>
+    </div>
+    <div class="capability-item">
+      <h3>In-browser planners</h3>
+      <p>Draft building and ship layouts using the game's designer pages. Designs stay in your browser and export as codes any in-game design sheet can import.</p>
+    </div>
+    <div class="capability-item">
+      <h3>Keep your progress</h3>
+      <p>Verify your BYOND account from the menu with a one-time profile code so your browser, Discord, and desktop sessions stay linked to your character.</p>
+    </div>
+    <div class="capability-item">
+      <h3>Clear desktop boundaries</h3>
+      <p>Cross-land edge walking, vision cones, aiming crosses, and two-client Give stay on desktop BYOND. <a href="{{ '/play/' | relative_url }}#compare">See the full comparison</a>.</p>
+    </div>
+  </div>
+</section>
+
 <section class="home-section" id="modes" aria-labelledby="modes-title">
-<p class="home-kicker">Find your kind of adventure</p><h2 id="modes-title">Choose your next story</h2><p>Build, battle, negotiate or cast spells. Explore Civ13's voted modes, event scenarios, the Pocket Stronghold fortress game and the extraction-survival mode in development. <a href="{{ '/game-modes/' | relative_url }}">Browse all modes and event guidance</a>.</p>
-<div class="mode-finder" hidden><label for="mode-search">Find a mode</label><input id="mode-search" type="search" placeholder="Try magic, survival, or combat"><label for="mode-style">Play style</label><select id="mode-style"><option value="all">All styles</option><option value="society">Society & roleplay</option><option value="combat">Team combat</option><option value="competition">Competition & sport</option><option value="fantasy">Magic & adventure</option><option value="crew">Crew & navigation</option><option value="survival">Survival & exploration</option></select><p id="mode-count" role="status" aria-live="polite"></p></div>
-<div class="home-grid" id="mode-cards">
-<article class="home-card mode-card" data-style="society" data-search="nomads civilization society building research crafting exploration alliances roleplay factions stone age modern"><img src="{{ '/public/img/nomads.png' | relative_url }}" alt="Nomads gameplay scene" loading="lazy"><div class="card-body"><p class="home-kicker">Society & roleplay</p><h3>Nomads</h3><p>Begin without a predetermined faction, with a knife and basic clothing. Stay a nomad, create a faction, or join one. Explore, build, research, and form alliances as your society develops.</p><p class="mode-detail">For players who enjoy building and interacting with others.</p><a href="https://civ13.github.io/Civ13/wiki/gamemodes/Civilizations_and_Nomads.html">Read the Nomads guide →</a></div></article>
-<article class="home-card mode-card" data-style="society" data-search="persistence persistent world saved save bed home land travel trails lands nomads long term settlement"><img src="{{ '/public/img/persistence-world.jpg' | relative_url }}" alt="Map of the Persistence world showing every continent" loading="lazy"><div class="card-body"><p class="home-kicker">Persistent world</p><h3>Persistence</h3><p>A Nomads world that is saved and carries on between sessions. Claim a bed to keep your character, your buildings and your belongings, settle in for the long term, and travel by trail to other linked lands when you are ready to move on.</p><p class="mode-detail">For players who want their settlement to still be there tomorrow.</p><a href="https://civ13.github.io/Civ13/wiki/guides/Guide_to_Travel.html">Read about lands and travel →</a></div></article>
-<article class="home-card mode-card" data-style="society" data-search="pocket stronghold ps13 fortress dwarf dwarves dwarf fortress digging mining caves party embark saved"><img class="mode-card-icon" src="{{ '/public/img/pocket-stronghold.png' | relative_url }}" alt="The Pocket Stronghold 13 pickaxe" loading="lazy"><div class="card-body"><p class="home-kicker">Fortress building</p><h3>Pocket Stronghold 13</h3><p>Form a party, embark on a generated world and dig a dwarf fortress together, after Dwarf Fortress. Each party gets its own fortress, saved between visits, and the TDM server can be voted over to it.</p><p class="mode-detail">For players who enjoy digging in, planning and keeping a colony alive.</p><a href="{{ '/pocket-stronghold/' | relative_url }}">About Pocket Stronghold →</a></div></article>
-<article class="home-card mode-card" data-style="combat" data-search="tdm team deathmatch combat battle historical maps objectives factions teams history"><img src="{{ '/public/img/tdm.png' | relative_url }}" alt="Team deathmatch gameplay scene" loading="lazy"><div class="card-body"><p class="home-kicker">Team combat</p><h3>Team deathmatch</h3><p>Pick a side and fight across maps from different eras of history. Learn the scenario, work with your team, and play toward the map's objectives.</p><p class="mode-detail">For players who enjoy historical scenarios and teamwork.</p><a href="https://civ13.github.io/Civ13/wiki/maps_overview.html">Browse maps and scenarios →</a></div></article>
-<article class="home-card mode-card" data-style="competition" data-search="aotd taotd the art of the deal modern corporations negotiation competition trading money disks cars"><img src="{{ '/public/img/aotd.png' | relative_url }}" alt="A corporation headquarters in The Art of the Deal" loading="lazy"><div class="card-body"><p class="home-kicker">Modern competition</p><h3>The Art of the Deal (AOTD)</h3><p>Join one of four rival corporations. Plan with your team, negotiate deals and fight for valuable disks while protecting your company's money. Diplomacy, trade and a well-timed betrayal can change the balance.</p><p class="mode-detail">For players who enjoy modern urban conflict and negotiation.</p><a href="https://civ13.github.io/Civ13/wiki/gamemodes/The_Art_of_the_Deal.html">Read the AOTD guide →</a></div></article>
-<article class="home-card mode-card" data-style="fantasy" data-search="wizard boy magic fantasy adventure academy school wands potions spells duels houses"><img src="{{ '/public/img/wizard-boy.png' | relative_url }}" alt="Wizard Boy gameplay at the magical academy" loading="lazy"><div class="card-body"><p class="home-kicker">Magic & adventure</p><h3>Wizard Boy</h3><p>Enter the Llanboarwart Academy of Magical Education. Assemble your own wand, learn spells, brew potions and duel other students as you rise through the academy's ranks.</p><p class="mode-detail">For players who enjoy magical mischief and character progression.</p><a href="https://civ13.github.io/Civ13/wiki/gamemodes/wizard_boy_quickstart.html">Read the Wizard Boy quickstart →</a></div></article>
-<article class="home-card mode-card" data-style="survival" data-search="extraction survival scavenging loot modern city raid safe house stash gear pmc scav nomads development"><div class="card-body"><p class="home-kicker">Extraction & survival · In development</p><h3>Extraction survival</h3><p>Prepare your gear, enter a dangerous district, scavenge and make it to an extraction point. This mode is being built around private safe houses and gear that carries between raids, with a separate Modern Nomads city-survival variant.</p><p class="mode-detail">Development is ongoing. This is a preview of the mode, rather than an available server or a finished gameplay guide.</p><a href="https://github.com/Civ13/Civ13/pull/3082">Follow extraction-survival development →</a></div></article>
-<article class="home-card mode-card" data-style="survival" data-search="battle royale battleroyale hunger games survival competition arena"><div class="card-body"><p class="home-kicker">Survival competition</p><h3>Battle Royale &amp; Hunger Games</h3><p>Survive an individual competition and stay ahead of announced area closures. Read the scenario's starting restrictions before making your move.</p><a href="https://civ13.github.io/Civ13/wiki/gamemodes/Battle_Royale.html">Read the survival competition guide →</a></div></article>
-<article class="home-card mode-card" data-style="competition" data-search="gladiators gladiatorial combat arena fights bouts events roman"><div class="card-body"><p class="home-kicker">Arena combat</p><h3>Gladiators</h3><p>Prepare for organised arena bouts, follow your assigned role and wait for the announced fight.</p><a href="https://civ13.github.io/Civ13/wiki/gamemodes/Gladiators.html">Read the Gladiators guide →</a></div></article>
-<article class="home-card mode-card" data-style="society" data-search="colony building jungle settlement colonists natives roleplay prison simulation gulag abashiri bagne river kwai"><div class="card-body"><p class="home-kicker">Scenario roleplay</p><h3>Colonies &amp; prison roleplay</h3><p>Build a settlement through shared work, or take a prisoner or guard role in a prison scenario. Each map sets its own relationships and responsibilities.</p><a href="{{ '/game-modes/' | relative_url }}#build-and-roleplay">Explore roleplay scenarios →</a></div></article>
-<article class="home-card mode-card" data-style="survival" data-search="survival rp hunt stranded island nuclear frozen zombie wasteland shelter food water"><div class="card-body"><p class="home-kicker">Survival &amp; exploration</p><h3>Islands &amp; wastelands</h3><p>Secure food, water and shelter in a hostile environment. Read the briefing: a survival setting does not automatically make other factions your enemies.</p><a href="https://civ13.github.io/Civ13/wiki/gamemodes/Survival_Scenarios.html">Read the survival scenarios guide →</a></div></article>
-<article class="home-card mode-card" data-style="crew" data-search="voyage pirate ship sailing navigation crew supplies cannons adventure subcom submarine commander sonar naval"><div class="card-body"><p class="home-kicker">Crew adventure</p><h3>Voyage &amp; Subcom13</h3><p>Crew a pirate ship or a submarine. Coordinate navigation, supplies, weapons and repairs with the other people aboard.</p><a href="{{ '/game-modes/' | relative_url }}#crew-and-adventure">Find your crew guide →</a></div></article>
-<article class="home-card mode-card" data-style="competition" data-search="football soccer sport team ball pass goalkeeper match"><div class="card-body"><p class="home-kicker">Team sport</p><h3>Football</h3><p>Find your position, pass to teammates and defend your goal. Learn ball controls before kickoff.</p><a href="https://civ13.github.io/Civ13/wiki/gamemodes/Football.html">Read the Football guide →</a></div></article>
-</div><p id="mode-empty" hidden>No modes match. Try “magic”, “survival” or “combat”, or choose all styles.</p></section>
-<section class="home-section" id="gallery" aria-labelledby="gallery-title"><p class="home-kicker">Inside the game</p><h2 id="gallery-title">Small sprites. Shared worlds.</h2><p>Select an existing game scene to view it at full size.</p><div class="screenshot-grid">
-<figure><a class="gallery-link" href="{{ '/public/img/nomads.png' | relative_url }}" data-caption="Nomads — society-building and roleplay"><img src="{{ '/public/img/nomads.png' | relative_url }}" alt="View the Nomads gameplay scene at full size" loading="lazy"></a><figcaption>Nomads · Society-building & roleplay</figcaption></figure>
-<figure><a class="gallery-link" href="{{ '/public/img/tdm.png' | relative_url }}" data-caption="Team deathmatch — historical combat"><img src="{{ '/public/img/tdm.png' | relative_url }}" alt="View the team deathmatch gameplay scene at full size" loading="lazy"></a><figcaption>Team deathmatch · Historical combat</figcaption></figure></div>
-<dialog id="screenshot-viewer" aria-labelledby="screenshot-caption"><button type="button" id="gallery-close" class="home-button">Close image</button><img id="screenshot-full" alt=""><p id="screenshot-caption"></p><p class="home-note">Press Escape to close.</p></dialog></section>
-<section class="home-section join-section" id="join" aria-labelledby="join-title"><p class="home-kicker">Your first round</p><h2 id="join-title">From download to the game</h2><ol class="join-steps">
-<li><h3>Install BYOND</h3><p>Civ13 is free to play through the BYOND client. <a href="https://www.byond.com/download/">Download BYOND</a> and set up your account.</p></li>
-<li><h3>Get your bearings</h3><p>Open <a href="{{ '/player-help/' | relative_url }}">Player help</a> to find controls, crafting and scenario guides. Read the <a href="https://civ13.github.io/Civ13/wiki/New_Player_Guide.html">new player guide</a> for joining instructions, then check the <a href="https://civ13.github.io/Civ13/wiki/rules/Rules.html">server rules</a>.</p></li>
-<li><h3>Choose a server</h3><p>With BYOND installed, use a join link below. If your browser does not open BYOND, use the address in the client. Ask on Discord if you need help finding a round.</p></li></ol>
-<div class="home-grid server-grid"><div class="home-card"><h3>Team deathmatch</h3><a class="home-button" href="byond://civ13.com:1714">Open TDM in BYOND</a><p class="server-address">byond://civ13.com:1714</p></div><div class="home-card"><h3>Persistence</h3><a class="home-button" href="byond://play.valzargaming.com:1714">Open Persistence in BYOND</a><p class="server-address">byond://play.valzargaming.com:1714</p></div></div>
-<p class="home-note">These are the published game addresses, not live availability indicators. Check community announcements for current rounds.</p>
-<details><summary>New to Space Station 13 controls?</summary><p>Keep the <a href="https://civ13.github.io/Civ13/wiki/New_Player_Guide.html">new player guide</a> nearby while you learn. Start with movement and interacting with objects, and ask other players or the Discord community when you get stuck.</p></details>
-<details><summary>Looking for crafting, maps, or rules?</summary><p>The <a href="https://civ13.github.io/Civ13/wiki/">Civ13 wiki</a> is the place to look up game systems and map information. Rules and expectations matter in both roleplay and combat modes.</p></details></section>
-<section class="home-section" id="events" aria-labelledby="events-title"><p class="home-kicker">Join an organised round</p><h2 id="events-title">Modes become events, too</h2><p>We sometimes run events around Civ13 modes and scenarios. Follow <a href="https://civ13.com/discord">Discord announcements</a> for the server, map, time, roles and rules.</p><p><a class="home-button home-button-secondary" href="{{ '/game-modes/' | relative_url }}#events">Explore modes and event guidance</a></p></section>
-<section class="home-section" id="community" aria-labelledby="community-title"><p class="home-kicker">Better with other people</p><h2 id="community-title">Find your community</h2><div class="home-grid"><article class="home-card"><h3>Talk with players</h3><p>Ask questions, follow announcements, and meet the people behind your next round.</p><a class="home-button" href="https://civ13.com/discord">Join the Civ13 Discord</a></article><article class="home-card"><h3>Help build Civ13</h3><p>The game and its documentation are open to contributions. Report a problem or help the next new player.</p><p><a href="https://github.com/Civ13/Civ13/issues">Game issues</a> · <a href="https://github.com/Civ13/civ13-wiki/blob/master/src/Contributing_to_the_Wiki.md">Contribute to the wiki</a></p></article></div></section>
+  <p class="home-kicker">Find your kind of adventure</p>
+  <h2 id="modes-title">Choose your next story</h2>
+  <p>Build, battle, negotiate or sail. Explore Civ13's voted modes, event scenarios, the Pocket Stronghold fortress game and the extraction-survival mode in development. <a href="{{ '/game-modes/' | relative_url }}">Browse all modes and event guidance</a>.</p>
+  <div class="mode-finder" hidden><label for="mode-search">Find a mode</label><input id="mode-search" type="search" placeholder="Try nomads, survival, or combat"><label for="mode-style">Play style</label><select id="mode-style"><option value="all">All styles</option><option value="society">Society &amp; roleplay</option><option value="combat">Team combat</option><option value="competition">Competition &amp; sport</option><option value="fantasy">Magic &amp; adventure</option><option value="crew">Crew &amp; navigation</option><option value="survival">Survival &amp; exploration</option></select><p id="mode-count" role="status" aria-live="polite"></p></div>
+  <div class="home-grid" id="mode-cards">
+    <article class="home-card mode-card" data-style="society" data-search="nomads civilization society building research crafting exploration alliances roleplay factions stone age modern"><img src="{{ '/public/img/nomads.png' | relative_url }}" alt="Nomads gameplay scene" loading="lazy"><div class="card-body"><p class="home-kicker">Society &amp; roleplay</p><h3>Nomads</h3><p>Begin without a predetermined faction, with a knife and basic clothing. Stay a nomad, create a faction, or join one. Explore, build, research, and form alliances as your society develops.</p><p class="mode-detail">For players who enjoy building and interacting with others.</p><a href="https://civ13.github.io/Civ13/wiki/gamemodes/Civilizations_and_Nomads.html">Read the Nomads guide &rarr;</a></div></article>
+    <article class="home-card mode-card" data-style="society" data-search="persistence persistent world saved save bed home land travel trails lands nomads long term settlement browser discord"><img src="{{ '/public/img/persistence-world.jpg' | relative_url }}" alt="Map of the Persistence world showing every continent" loading="lazy"><div class="card-body"><p class="home-kicker">Persistent world</p><h3>Persistence</h3><p>A Nomads world that is saved and carries on between sessions. Claim a bed to keep your character, your buildings and your belongings, settle in for the long term, and travel by trail to other linked lands when you are ready to move on.</p><p class="mode-detail">Playable in your browser, inside Discord, or on desktop.</p><a href="https://civ13.github.io/Civ13/wiki/guides/Guide_to_Travel.html">Read about lands and travel &rarr;</a></div></article>
+    <article class="home-card mode-card" data-style="society" data-search="pocket stronghold ps13 fortress dwarf dwarves dwarf fortress digging mining caves party embark saved"><img class="mode-card-icon" src="{{ '/public/img/pocket-stronghold.png' | relative_url }}" alt="The Pocket Stronghold 13 pickaxe" loading="lazy"><div class="card-body"><p class="home-kicker">Fortress building</p><h3>Pocket Stronghold 13</h3><p>Form a party, embark on a generated world and dig a dwarf fortress together, after Dwarf Fortress. Each party gets its own fortress, saved between visits, and the TDM server can be voted over to it.</p><p class="mode-detail">For players who enjoy digging in, planning and keeping a colony alive.</p><a href="{{ '/pocket-stronghold/' | relative_url }}">About Pocket Stronghold &rarr;</a></div></article>
+    <article class="home-card mode-card" data-style="combat" data-search="tdm team deathmatch combat battle historical maps objectives factions teams history"><img src="{{ '/public/img/tdm.png' | relative_url }}" alt="Team deathmatch gameplay scene" loading="lazy"><div class="card-body"><p class="home-kicker">Team combat</p><h3>Team deathmatch</h3><p>Pick a side and fight across maps from different eras of history. Learn the scenario, work with your team, and play toward the map's objectives.</p><p class="mode-detail">For players who enjoy historical scenarios and teamwork.</p><a href="https://civ13.github.io/Civ13/wiki/maps_overview.html">Browse maps and scenarios &rarr;</a></div></article>
+    <article class="home-card mode-card" data-style="competition" data-search="aotd taotd the art of the deal modern corporations negotiation competition trading money disks cars"><img src="{{ '/public/img/aotd.png' | relative_url }}" alt="A corporation headquarters in The Art of the Deal" loading="lazy"><div class="card-body"><p class="home-kicker">Modern competition</p><h3>The Art of the Deal (AOTD)</h3><p>Join one of four rival corporations. Plan with your team, negotiate deals and fight for valuable disks while protecting your company's money. Diplomacy, trade and a well-timed betrayal can change the balance.</p><p class="mode-detail">For players who enjoy modern urban conflict and negotiation.</p><a href="https://civ13.github.io/Civ13/wiki/gamemodes/The_Art_of_the_Deal.html">Read the AOTD guide &rarr;</a></div></article>
+    <article class="home-card mode-card" data-style="fantasy" data-search="wizard boy magic fantasy adventure academy school wands potions spells duels houses"><img src="{{ '/public/img/wizard-boy.png' | relative_url }}" alt="Wizard Boy gameplay at the magical academy" loading="lazy"><div class="card-body"><p class="home-kicker">Magic &amp; adventure</p><h3>Wizard Boy</h3><p>Enter the Llanboarwart Academy of Magical Education. Assemble your own wand, learn spells, brew potions and duel other students as you rise through the academy's ranks.</p><p class="mode-detail">For players who enjoy magical mischief and character progression.</p><a href="https://civ13.github.io/Civ13/wiki/gamemodes/wizard_boy_quickstart.html">Read the Wizard Boy quickstart &rarr;</a></div></article>
+    <article class="home-card mode-card" data-style="survival" data-search="extraction survival scavenging loot modern city raid safe house stash gear pmc scav nomads development"><div class="card-body"><p class="home-kicker">Extraction &amp; survival · In development</p><h3>Extraction survival</h3><p>Prepare your gear, enter a dangerous district, scavenge and make it to an extraction point. This mode is being built around private safe houses and gear that carries between raids, with a separate Modern Nomads city-survival variant.</p><p class="mode-detail">Development is ongoing. This is a preview of the mode, rather than an available server or a finished gameplay guide.</p><a href="https://github.com/Civ13/Civ13/pull/3082">Follow extraction-survival development &rarr;</a></div></article>
+    <article class="home-card mode-card" data-style="survival" data-search="battle royale battleroyale hunger games survival competition arena"><div class="card-body"><p class="home-kicker">Survival competition</p><h3>Battle Royale &amp; Hunger Games</h3><p>Survive an individual competition and stay ahead of announced area closures. Read the scenario's starting restrictions before making your move.</p><a href="https://civ13.github.io/Civ13/wiki/gamemodes/Battle_Royale.html">Read the survival competition guide &rarr;</a></div></article>
+    <article class="home-card mode-card" data-style="competition" data-search="gladiators gladiatorial combat arena fights bouts events roman"><div class="card-body"><p class="home-kicker">Arena combat</p><h3>Gladiators</h3><p>Prepare for organised arena bouts, follow your assigned role and wait for the announced fight.</p><a href="https://civ13.github.io/Civ13/wiki/gamemodes/Gladiators.html">Read the Gladiators guide &rarr;</a></div></article>
+    <article class="home-card mode-card" data-style="society" data-search="colony building jungle settlement colonists natives roleplay prison simulation gulag abashiri bagne river kwai"><div class="card-body"><p class="home-kicker">Scenario roleplay</p><h3>Colonies &amp; prison roleplay</h3><p>Build a settlement through shared work, or take a prisoner or guard role in a prison scenario. Each map sets its own relationships and responsibilities.</p><a href="{{ '/game-modes/' | relative_url }}#build-and-roleplay">Explore roleplay scenarios &rarr;</a></div></article>
+    <article class="home-card mode-card" data-style="survival" data-search="survival rp hunt stranded island nuclear frozen zombie wasteland shelter food water"><div class="card-body"><p class="home-kicker">Survival &amp; exploration</p><h3>Islands &amp; wastelands</h3><p>Secure food, water and shelter in a hostile environment. Read the briefing: a survival setting does not automatically make other factions your enemies.</p><a href="https://civ13.github.io/Civ13/wiki/gamemodes/Survival_Scenarios.html">Read the survival scenarios guide &rarr;</a></div></article>
+    <article class="home-card mode-card" data-style="crew" data-search="voyage pirate ship sailing navigation crew supplies cannons adventure subcom submarine commander sonar naval"><div class="card-body"><p class="home-kicker">Crew adventure</p><h3>Voyage &amp; Subcom13</h3><p>Crew a pirate ship or a submarine. Coordinate navigation, supplies, weapons and repairs with the other people aboard.</p><a href="{{ '/game-modes/' | relative_url }}#crew-and-adventure">Find your crew guide &rarr;</a></div></article>
+    <article class="home-card mode-card" data-style="competition" data-search="football soccer sport team ball pass goalkeeper match"><div class="card-body"><p class="home-kicker">Team sport</p><h3>Football</h3><p>Find your position, pass to teammates and defend your goal. Learn ball controls before kickoff.</p><a href="https://civ13.github.io/Civ13/wiki/gamemodes/Football.html">Read the Football guide &rarr;</a></div></article>
+  </div>
+  <p id="mode-empty" hidden>No modes match. Try "nomads", "survival" or "combat", or choose all styles.</p>
+</section>
+
+<section class="home-section" id="gallery" aria-labelledby="gallery-title">
+  <p class="home-kicker">Inside the game</p>
+  <h2 id="gallery-title">Small sprites. Shared worlds.</h2>
+  <p>Select any existing game scene to inspect it at full size.</p>
+  <div class="screenshot-grid">
+    <figure><a class="gallery-link" href="{{ '/public/img/nomads.png' | relative_url }}" data-caption="Nomads - society-building and roleplay"><img src="{{ '/public/img/nomads.png' | relative_url }}" alt="View the Nomads gameplay scene at full size" loading="lazy"></a><figcaption>Nomads · Society-building &amp; roleplay</figcaption></figure>
+    <figure><a class="gallery-link" href="{{ '/public/img/tdm.png' | relative_url }}" data-caption="Team deathmatch - historical combat"><img src="{{ '/public/img/tdm.png' | relative_url }}" alt="View the team deathmatch gameplay scene at full size" loading="lazy"></a><figcaption>Team deathmatch · Historical combat</figcaption></figure>
+    <figure><a class="gallery-link" href="{{ '/public/img/persistence-world.jpg' | relative_url }}" data-caption="Persistence - continents and linked lands"><img src="{{ '/public/img/persistence-world.jpg' | relative_url }}" alt="View the Persistence world map at full size" loading="lazy"></a><figcaption>Persistence · Linked continents &amp; trails</figcaption></figure>
+    <figure><a class="gallery-link" href="{{ '/public/img/aotd.png' | relative_url }}" data-caption="The Art of the Deal - rival corporations"><img src="{{ '/public/img/aotd.png' | relative_url }}" alt="View The Art of the Deal scene at full size" loading="lazy"></a><figcaption>The Art of the Deal · Corporate competition</figcaption></figure>
+  </div>
+  <dialog id="screenshot-viewer" aria-labelledby="screenshot-caption"><button type="button" id="gallery-close" class="home-button">Close image</button><img id="screenshot-full" alt=""><p id="screenshot-caption"></p><p class="home-note">Press Escape to close.</p></dialog>
+</section>
+
+<section class="home-section join-section" id="join" aria-labelledby="join-title">
+  <p class="home-kicker">Your first round</p>
+  <h2 id="join-title">Play now or set up desktop</h2>
+  <div class="dual-quickstart">
+    <div class="quickstart-col">
+      <h3>Browser &amp; Discord (no download)</h3>
+      <ol>
+        <li>Open <a href="{{ site.play_web_url }}">Civ13 in your browser</a> or launch the Activity inside <a href="{{ site.play_discord_url }}">Discord</a>.</li>
+        <li>Sign in with Discord. In a browser, your session stays signed in for seven days.</li>
+        <li>Pick your character and click Play. Optionally verify your BYOND account later to keep progress across clients.</li>
+      </ol>
+    </div>
+    <div class="quickstart-col">
+      <h3>Desktop (Launcher or BYOND)</h3>
+      <ol>
+        <li>Grab the <a href="{{ site.play_launcher_url }}">Windows launcher</a> (recommended) or <a href="{{ site.byond_download_url }}">download BYOND</a> and create a free account.</li>
+        <li>Check <a href="{{ '/player-help/' | relative_url }}">Player help</a>, the <a href="https://civ13.github.io/Civ13/wiki/New_Player_Guide.html">new player guide</a>, and the <a href="https://civ13.github.io/Civ13/wiki/rules/Rules.html">server rules</a>.</li>
+        <li>Use a join link or copy the published server address below into your client.</li>
+      </ol>
+    </div>
+  </div>
+  <div class="home-grid server-grid">
+    <div class="home-card">
+      <h3>Windows launcher</h3>
+      <a class="home-button" href="{{ site.play_launcher_url }}">Download launcher</a>
+      <p class="server-address">Installs the right BYOND build &amp; joins Persistence</p>
+    </div>
+    <div class="home-card">
+      <h3>Team deathmatch</h3>
+      <a class="home-button home-button-secondary" href="byond://civ13.com:1714">Open TDM in BYOND</a>
+      <div class="address-copy-row">
+        <p class="server-address">byond://civ13.com:1714</p>
+        <button type="button" class="copy-button" id="copy-tdm" data-copy="byond://civ13.com:1714">Copy</button>
+        <span class="copy-status" role="status" aria-live="polite"></span>
+      </div>
+    </div>
+    <div class="home-card">
+      <h3>Persistence</h3>
+      <a class="home-button home-button-secondary" href="byond://play.valzargaming.com:1714">Open Persistence in BYOND</a>
+      <div class="address-copy-row">
+        <p class="server-address">byond://play.valzargaming.com:1714</p>
+        <button type="button" class="copy-button" id="copy-persistence" data-copy="byond://play.valzargaming.com:1714">Copy</button>
+        <span class="copy-status" role="status" aria-live="polite"></span>
+      </div>
+      <p class="home-note"><a href="{{ '/persistence/' | relative_url }}">Direct join shortcut</a></p>
+    </div>
+  </div>
+  <p class="home-note">These are published game addresses, not live availability indicators. Check Discord announcements for active rounds.</p>
+  <details><summary>Can I switch between browser, Discord, and desktop with the same character?</summary><p>Yes. Open <strong>Verify</strong> inside the browser or Discord client and add the one-time code to your BYOND profile description so your sessions share progress. See <a href="{{ '/play/' | relative_url }}#verify">the verification walkthrough</a>.</p></details>
+  <details><summary>New to Space Station 13 controls?</summary><p>Keep the <a href="https://civ13.github.io/Civ13/wiki/New_Player_Guide.html">new player guide</a> nearby while you learn. Start with movement and interacting with objects, and ask other players or the Discord community when you get stuck.</p></details>
+  <details><summary>Looking for crafting, maps, or rules?</summary><p>The <a href="https://civ13.github.io/Civ13/wiki/">Civ13 wiki</a> and <a href="https://civ13.github.io/Civ13/crafting/">Crafting Atlas</a> cover game systems, recipes, and maps. Rules apply across browser, Discord, and desktop play.</p></details>
+</section>
+
+<section class="home-section" id="events" aria-labelledby="events-title">
+  <p class="home-kicker">Join an organised round</p>
+  <h2 id="events-title">Modes become events, too</h2>
+  <p>We sometimes run events around Civ13 modes and scenarios. Check the <a href="{{ '/community-events/' | relative_url }}">community calendar</a> and follow <a href="{{ site.play_discord_url }}">Discord announcements</a> for the server, map, time, roles, and rules.</p>
+  <p><a class="home-button home-button-secondary" href="{{ '/game-modes/' | relative_url }}#events">Explore modes and event guidance</a></p>
+</section>
+
+<section class="home-section" id="community" aria-labelledby="community-title">
+  <p class="home-kicker">Better with other people</p>
+  <h2 id="community-title">Find your community</h2>
+  <div class="home-grid">
+    <article class="home-card">
+      <h3>Talk with players</h3>
+      <p>Ask questions, follow announcements, launch the Discord Activity, and meet the people behind your next round.</p>
+      <a class="home-button" href="{{ site.play_discord_url }}">Join the Civ13 Discord</a>
+    </article>
+    <article class="home-card">
+      <h3>Help build Civ13</h3>
+      <p>The game and its documentation are open to contributions. Report a problem or help the next new player.</p>
+      <p><a href="https://github.com/Civ13/Civ13/issues">Game issues</a> &middot; <a href="https://github.com/Civ13/Civ13/blob/master/wiki/src/Contributing_to_the_Wiki.md">Contribute to the wiki</a></p>
+    </article>
+    <article class="home-card">
+      <h3>Follow the roadmap</h3>
+      <p>Track reviewed milestones across persistence, world systems, and tools from saved repository evidence.</p>
+      <a href="{{ '/roadmap.html' | relative_url }}">Open the roadmap &rarr;</a>
+    </article>
+  </div>
+</section>
 <script src="{{ '/public/js/showcase.js' | relative_url }}" defer></script>

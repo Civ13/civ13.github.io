@@ -13,6 +13,8 @@ image:
 
 Civ13's Nomads and TDM servers host modes and maps chosen through votes. Read the lobby and round briefing: the selected scenario sets roles, equipment, relationships and objectives.
 
+Persistence worlds can be played directly in your web browser, inside Discord, or on desktop. Team deathmatch and full-client features use the Windows launcher or desktop BYOND client. See [Play Civ13]({{ '/play/' | relative_url }}) to compare every option.
+
 ## Build and roleplay
 
 | Mode | What you do | Player guide |
