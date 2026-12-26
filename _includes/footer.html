@@ -2,14 +2,16 @@
   <div class="wrap site-footer-inner">
     <div class="site-footer-brand">
       <img src="{{ '/public/img/civ13.png' | relative_url }}" alt="" width="48" height="48">
-      <p><strong>Civ13</strong><br>{{ site.tagline }}. Free to play on BYOND.</p>
+      <p><strong>Civ13</strong><br>{{ site.tagline }}. Free to play in your browser, in Discord, or on desktop.</p>
     </div>
     <nav class="site-footer-links" aria-label="Play">
       <h2>Play</h2>
+      <a href="{{ site.play_web_url }}">Play in browser</a>
+      <a href="{{ '/play/' | relative_url }}">Ways to play</a>
+      <a href="{{ site.play_launcher_url }}">Windows launcher</a>
       <a href="byond://civ13.com:1714">Join Team deathmatch</a>
       <a href="byond://play.valzargaming.com:1714">Join Persistence</a>
-      <a href="https://github.com/valzargaming/byond-server-manager/releases/latest">Windows launcher</a>
-      <a href="https://www.byond.com/download/">Get BYOND</a>
+      <a href="{{ site.byond_download_url }}">Get BYOND</a>
     </nav>
     <nav class="site-footer-links" aria-label="Learn">
       <h2>Learn</h2>

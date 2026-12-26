@@ -19,11 +19,11 @@
   },
   {
     "id": "join",
-    "title": "Install and join",
+    "title": "Play in browser, Discord, or BYOND",
     "category": "Getting started",
-    "description": "Find BYOND setup instructions and the published game addresses.",
-    "keywords": "download launcher byond client connect server join installation",
-    "url": "/#join",
+    "description": "Launch Civ13 in your web browser or Discord with no download, or set up the Windows launcher and BYOND client.",
+    "keywords": "play browser web discord activity mobile phone download launcher byond client connect server join installation",
+    "url": "/play/",
     "source": "Civ13 website"
   },
   {
