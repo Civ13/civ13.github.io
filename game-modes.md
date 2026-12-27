@@ -41,6 +41,7 @@ Persistence worlds, Pocket Stronghold 13 Fortress Mode, and other live companion
 | Mode | What you do | Player guide |
 | --- | --- | --- |
 | Voyage | Crew a pirate ship, navigate and manage repairs, supplies and encounters. | [Voyage](https://civ13.github.io/Civ13/wiki/gamemodes/Voyage.html) |
+| Sol Zero | Land a Kettle on Mars together, print a sealed habitat with the Loom, survive surface hazards and either power a Colony Beacon or lift off to orbit. | [Sol Zero](https://civ13.github.io/Civ13/wiki/gamemodes/Sol_Zero.html) |
 | Subcom13 | Coordinate navigation, sensors, weapons, propulsion and damage control aboard a submarine. | [Deep Crew (Subcom13)](https://civ13.github.io/Civ13/wiki/gamemodes/Deep_Crew.html) |
 | Wizard Boy | Join a house, progress through qualifications and learn the academy's magic. | [Wizard Boy quickstart](https://civ13.github.io/Civ13/wiki/gamemodes/wizard_boy_quickstart.html) |
 
