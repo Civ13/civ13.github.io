@@ -5192,7 +5192,7 @@
     {
       "id": "life-at-sea",
       "title": "Life at sea: crew work, fishing, living aboard and floating homes",
-      "summary": "A ship gives her crew work. Swab the decks and tend chafed rigging from the ship's work board, weigh anchor at the capstan, trim sails before they are taken aback and sing a shanty to speed the work. Set longlines and salt the catch, find your sea legs, keep scurvy away, throw a life ring and make fresh water with a sea still. Lightning seeks the masts, flotsam drifts by, dolphins and sharks appear around ships under way, and a moored hull can become a floating home.",
+      "summary": "A ship gives her crew work. Swab the decks and tend chafed rigging from the ship's work board, weigh anchor at the capstan, trim sails before they are taken aback and sing a shanty to speed the work. Fish with a pole or rod in a view of the water from the side, where you cast, tempt a fish and reel it in. Set longlines and salt the catch, find your sea legs, keep scurvy away, throw a life ring and make fresh water with a sea still. Lightning seeks the masts, flotsam drifts by, dolphins and sharks appear around ships under way, and a moored hull can become a floating home.",
       "status": "completed",
       "availability": "unverified",
       "availability_note": "Merged: crew duties, the capstan and sail trim, longline fishing and salt fish, living aboard with sea legs, scurvy, life rings and the sea still, weather and sea life with floating homes, anchor shanties, a crow's nest and a wider captain's view at full speed, with Boats and Fishing guides on the wiki. Not yet checked in a live game.",
@@ -5268,6 +5268,14 @@
           "label": "Pine bark tea against scurvy",
           "state": "merged",
           "merge_sha": "3494ce87ff4b5ce43078780576537acbd8576669"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10701,
+          "role": "implementation",
+          "label": "A fishing window: cast, tempt a fish, strike and reel it in",
+          "state": "merged",
+          "merge_sha": "207d4656d484c53271e49558eefe6293120cc737"
         }
       ],
       "completion": {
