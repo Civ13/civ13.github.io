@@ -33,4 +33,6 @@ Currently, if you are familiar with Civ13, we are focusing on the **Nomads** gam
 
 -   **Choose your path:** There are no pre-set roles. Be a loner or join a faction, its up to you!
 
+Wiki: [civ13.github.io/Civ14](https://civ13.github.io/Civ14/)
+
 Source code: [github.com/Civ13/civ14](https://github.com/Civ13/civ14)

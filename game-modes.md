@@ -41,7 +41,7 @@ Persistence worlds can be played directly in your web browser, inside Discord, o
 | Mode | What you do | Player guide |
 | --- | --- | --- |
 | Voyage | Crew a pirate ship, navigate and manage repairs, supplies and encounters. | [Voyage](https://civ13.github.io/Civ13/wiki/gamemodes/Voyage.html) |
-| Subcom13 | Coordinate navigation, sensors, weapons, propulsion and damage control aboard a submarine. | [Subcom13](https://civ13.github.io/Civ13/wiki/gamemodes/subcom.html) |
+| Subcom13 | Coordinate navigation, sensors, weapons, propulsion and damage control aboard a submarine. | [Deep Crew (Subcom13)](https://civ13.github.io/Civ13/wiki/gamemodes/Deep_Crew.html) |
 | Wizard Boy | Join a house, progress through qualifications and learn the academy's magic. | [Wizard Boy quickstart](https://civ13.github.io/Civ13/wiki/gamemodes/wizard_boy_quickstart.html) |
 
 ## Events
