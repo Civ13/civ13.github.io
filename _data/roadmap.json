@@ -7356,6 +7356,57 @@
           "label": "Player guide"
         }
       ]
+    },
+    {
+      "id": "sol-zero",
+      "title": "Sol Zero: land on Mars and build an outpost",
+      "summary": "One crew of up to six starts in orbit over Mars aboard a Kettle lander, talks the pilot down onto flat regolith, unfolds the Loom to print a sealed habitat and airlocks, mines water ice and basalt, drives a sealed electric Lodge rover, survives telegraphed dust storms, cold snaps, solar flares and meteorites, and either brings a Colony Beacon online or refuels the Kettle to lift off back to orbit.",
+      "status": "in_progress",
+      "availability": "unverified",
+      "availability_note": "Merged: Kettle lander, Lodge rover, 10-tile transfer hoses, orbital crew manifest and countdown descent, Loom fabrication and 8-frame folding animation, printed rooms with Tilted View cutaways and roofs, Era-9 crafting, Mars ice and basalt mining, hydroponics, telegraphed Mars hazards, crew lives and respawn, Sol milestones, Colony Beacon and standalone orbital ascent victory, plus the Sol Zero player guide in the wiki. Available in the PvE map vote; not yet checked in a live multiplayer round.",
+      "evidence": [
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10444,
+          "role": "implementation",
+          "label": "Kettle lander, Lodge rover and bulk tank transfer hoses",
+          "state": "merged",
+          "merge_sha": "16d5a13bb4554ea7ad381f0cb3bb6c9c59b8380b"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10602,
+          "role": "implementation",
+          "label": "Landing party prototype: flown Mars descent, Loom and printed rooms",
+          "state": "merged",
+          "merge_sha": "2b628d88bec8304a9af369dbbe88b9d8a7e51142"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10608,
+          "role": "implementation",
+          "label": "Sol Zero visual polish, hatch swing, pale Martian ground and Loom rising frames",
+          "state": "merged",
+          "merge_sha": "ddead8dc3dc2ea48d012d4cbbe72a7ac3da3216b"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10639,
+          "role": "implementation",
+          "label": "Full mechanics overhaul, telegraphed Mars hazards, ISRU loop, dual victory, perf hardening and player guide",
+          "state": "merged",
+          "merge_sha": "5f4219ad5294029955a5ae62cf5ab25652aecd84"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10667,
+          "role": "implementation",
+          "label": "Loom 8-frame reverse folding animation and Tilted View printed windows, doors and roofs",
+          "state": "merged",
+          "merge_sha": "783fce431a99548cef20a00c99e69b5b0280c3a3"
+        }
+      ],
+      "completion": null
     }
   ]
 }
