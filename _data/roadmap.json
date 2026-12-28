@@ -6971,6 +6971,14 @@
           "label": "People show the side you look at, at any angle",
           "state": "merged",
           "merge_sha": "89c6e7090abdcf1b4fa7aef299238a87498b9852"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10767,
+          "role": "implementation",
+          "label": "Ships' masts, sails and wheels stand up in the Tilted View",
+          "state": "merged",
+          "merge_sha": "1ae4ea3bdad9727503c21b5c0d9925aa79af0a85"
         }
       ],
       "completion": null,
