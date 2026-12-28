@@ -1139,7 +1139,7 @@
     {
       "id": "geographic-layers",
       "title": "Geography, elevation, realistic weather and the sun",
-      "summary": "Biomes, elevation and shelter shape local conditions independently. Continents have cliffs, cold peaks, coves and fjords, snow builds up without replacing soil and slows walkers, and the sun follows latitude and season, stretching shadows at dawn and dusk, with dark polar winters and light polar summer nights. Full moons brighten the night. Regions share a calendar but have local time zones and opposite seasons across hemispheres. Weather crosses region boundaries. Climate and air simulation drive pressure, fronts, wind, rain, sleet, snow, freezing rain, hail, fog, dew, frost, wind chill and humid heat, with lightning rods to guard against storm fires and rip currents off beaches in rough seas. Instruments from bronze rain gauges to modern weather stations help forecast conditions.",
+      "summary": "Biomes, elevation and shelter shape local conditions. Continents have cliffs, cold peaks, coves and fjords. Volcanoes rarely erupt, after a warning, and lava and water run downhill. Snow builds up and slows walkers, and the sun follows latitude and season, stretching shadows at dawn and dusk, with dark polar winters and light polar summer nights. Full moons brighten the night. Regions share a calendar, with local time zones and opposite seasons across hemispheres. Weather crosses region boundaries. Simulated air drives pressure, fronts, wind, rain, sleet, snow, freezing rain, hail, fog, dew, frost, wind chill and humid heat, with lightning rods against storm fires and rip currents off beaches in rough seas. Instruments from bronze rain gauges to modern weather stations help forecast it.",
       "status": "in_progress",
       "availability": "unverified",
       "availability_note": "Elevation metadata, colder high ground on generated maps, weather-driven snow, and moving sun and shadows are merged. Hand-made maps opting in and real-client checks remain. The shared calendar, time zones and southern seasons, cross-region weather, climate normals, air grid, fronts, wind, precipitation, fog, dew, frost, crop frost covers, feels-like temperature, and instruments by era are also merged. Severe storms can now bring directional gusts and rare land tornadoes with local warnings. Lightning rods draw nearby strikes away from fires, and rip currents off sandy beaches drag swimmers out in rough seas. Ground water, crop wells and river intakes now run low in dry weather. See the Weather and Climate wiki guide. Not yet checked in a live game.",
@@ -1239,6 +1239,14 @@
           "label": "Coves, fjords and a natural ice edge on seven lands",
           "state": "merged",
           "merge_sha": "af5c54ed72022ff2bcaf2c2bf43776a47e00ce0a"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10739,
+          "role": "implementation",
+          "label": "Flowing water and lava, and volcanoes that erupt",
+          "state": "merged",
+          "merge_sha": "d1620055d06dc46ac83504e3ed2c9661e5a64282"
         }
       ],
       "completion": null,
