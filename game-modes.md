@@ -31,6 +31,8 @@ Persistence worlds, Pocket Stronghold 13 Fortress Mode, and other live companion
 | Mode | What you do | Player guide |
 | --- | --- | --- |
 | Team combat | Work towards a map's siege, capture, protection or firefight objective. | [Team combat](https://civ13.github.io/Civ13/wiki/gamemodes/Team_Combat.html), [TDM Barracks](https://civ13.github.io/Civ13/wiki/gamemodes/TDM_Barracks.html) |
+| Extraction Survival | Deploy from a persistent private safehouse into Factory, Customs, Woods, Reserve, The Lab, or Interchange Mall. Scavenge stealth interiors, trade salvage on the shared warzone Black Market, refill Water/Power reserves, complete trader tasks, or run free Scav raids. Playable in browser, Discord, or BYOND. | [Extraction Survival]({{ '/extraction/' | relative_url }}), [Play in browser]({{ site.play_web_url }}?mode=extraction) |
+| Titanfall Frontier | High-speed Pilot mobility, four-deck Dagger shuttle safehouses, XCOM/Commando squad tactics, NPC faction skirmishes, orbital Titanfalls, shared Black Market, Water/Power reserves, and timed dropship evacuations. Playable in browser, Discord, or BYOND. | [Titanfall Frontier]({{ '/titanfall/' | relative_url }}), [Play in browser]({{ site.play_web_url }}?mode=titanfall) |
 | Outbreak | Survive together in a persistent modern county overrun by the dead. Search towns and farms for supplies and fortify a house between sessions. | [Outbreak](https://civ13.github.io/Civ13/wiki/gamemodes/Outbreak.html) |
 | Battle Royale / Hunger Games | Survive an individual competition as playable areas close. | [Battle Royale](https://civ13.github.io/Civ13/wiki/gamemodes/Battle_Royale.html) |
 | Gladiators | Take part in organised arena bouts. | [Gladiators](https://civ13.github.io/Civ13/wiki/gamemodes/Gladiators.html) |
