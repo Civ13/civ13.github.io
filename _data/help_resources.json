@@ -58,9 +58,36 @@
     "title": "Choose a game mode",
     "category": "Modes and scenarios",
     "description": "Compare play styles and find the existing mode guides and event guidance.",
-    "keywords": "mode scenario event team deathmatch tdm football voyage submarine colonies survival",
+    "keywords": "mode scenario event team deathmatch tdm football voyage submarine deep crew colonies survival outbreak station crew sol zero backrooms",
     "url": "/game-modes/",
     "source": "Civ13 website"
+  },
+  {
+    "id": "outbreak",
+    "title": "Outbreak",
+    "category": "Modes and scenarios",
+    "description": "Survive in a persistent modern county overrun by the dead, fortify a house and share one world between sessions.",
+    "keywords": "outbreak zombie zombies dead persistent survival county survivor traits fortify house",
+    "url": "https://civ13.github.io/Civ13/wiki/gamemodes/Outbreak.html",
+    "source": "Player wiki"
+  },
+  {
+    "id": "station-crew",
+    "title": "Station Crew",
+    "category": "Modes and scenarios",
+    "description": "Join a space station department, take a post and keep the station running until the escape shuttle leaves.",
+    "keywords": "station crew extended space station ss13 department shuttle reactor medical engineering security pve",
+    "url": "https://civ13.github.io/Civ13/wiki/gamemodes/Station_Crew.html",
+    "source": "Player wiki"
+  },
+  {
+    "id": "sol-zero",
+    "title": "Sol Zero",
+    "category": "Modes and scenarios",
+    "description": "Land a Kettle on Mars, print a sealed habitat with the Loom and survive Martian hazards.",
+    "keywords": "sol zero mars colony space lander kettle loom habitat rover beacon orbit",
+    "url": "https://civ13.github.io/Civ13/wiki/gamemodes/Sol_Zero.html",
+    "source": "Player wiki"
   },
   {
     "id": "maps",

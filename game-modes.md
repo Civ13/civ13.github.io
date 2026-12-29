@@ -21,7 +21,7 @@ Persistence worlds, Pocket Stronghold 13 Fortress Mode, and other live companion
 | --- | --- | --- |
 | Nomads and civilizations | Gather, build, research and form a society with other players. | [Nomads](https://civ13.github.io/Civ13/wiki/gamemodes/Civilizations_and_Nomads.html) |
 | Persistence | Keep your character, buildings and belongings in a saved Nomads world, and travel by trail between linked lands. | [Travel Between Lands](https://civ13.github.io/Civ13/wiki/guides/Guide_to_Travel.html) |
-| Pocket Stronghold 13 | Form a party and dig a saved dwarf fortress together, after Dwarf Fortress. Play Fortress Mode directly in your browser, inside Discord, or via desktop BYOND (and on TDM via Vote Game Mode). | [Pocket Stronghold]({{ '/pocket-stronghold/' | relative_url }}) |
+| Pocket Stronghold 13 | Form a party and dig a saved dwarf fortress together, after Dwarf Fortress. Play Fortress Mode directly in your browser, inside Discord, or via desktop BYOND (and on TDM via Vote Game Mode). | [Pocket Stronghold wiki](https://valgorithms.github.io/Pocket-Stronghold-13/wiki/), [Overview]({{ '/pocket-stronghold/' | relative_url }}) |
 | Colony Building RP | Establish a settlement through assigned trades, supplies and cooperation. | [Colony building](https://civ13.github.io/Civ13/wiki/gamemodes/Colony_Building.html) |
 | Prison Simulation | Play a prisoner or guard within the selected setting and its roleplay rules. | [Prison roleplay](https://civ13.github.io/Civ13/wiki/gamemodes/Prison_Roleplay.html) |
 | The Art of the Deal | Work for a company, negotiate and trade with rivals. | [The Art of the Deal](https://civ13.github.io/Civ13/wiki/gamemodes/The_Art_of_the_Deal.html) |
@@ -30,10 +30,12 @@ Persistence worlds, Pocket Stronghold 13 Fortress Mode, and other live companion
 
 | Mode | What you do | Player guide |
 | --- | --- | --- |
-| Team combat | Work towards a map's siege, capture, protection or firefight objective. | [Team combat](https://civ13.github.io/Civ13/wiki/gamemodes/Team_Combat.html) |
+| Team combat | Work towards a map's siege, capture, protection or firefight objective. | [Team combat](https://civ13.github.io/Civ13/wiki/gamemodes/Team_Combat.html), [TDM Barracks](https://civ13.github.io/Civ13/wiki/gamemodes/TDM_Barracks.html) |
+| Outbreak | Survive together in a persistent modern county overrun by the dead. Search towns and farms for supplies and fortify a house between sessions. | [Outbreak](https://civ13.github.io/Civ13/wiki/gamemodes/Outbreak.html) |
 | Battle Royale / Hunger Games | Survive an individual competition as playable areas close. | [Battle Royale](https://civ13.github.io/Civ13/wiki/gamemodes/Battle_Royale.html) |
 | Gladiators | Take part in organised arena bouts. | [Gladiators](https://civ13.github.io/Civ13/wiki/gamemodes/Gladiators.html) |
 | Survival RP, stranded islands and wastelands | Secure supplies and shelter while following the scenario's faction relationships. | [Survival scenarios](https://civ13.github.io/Civ13/wiki/gamemodes/Survival_Scenarios.html) |
+| Backrooms | Escape a 1990s maze of rooms in 15 minutes while a creature hunts the corridors. | [Backrooms](https://civ13.github.io/Civ13/wiki/maps/Backrooms.html) |
 | Football | Coordinate positions, passes and defence with your team. | [Football](https://civ13.github.io/Civ13/wiki/gamemodes/Football.html) |
 
 ## Crew and adventure
@@ -41,6 +43,7 @@ Persistence worlds, Pocket Stronghold 13 Fortress Mode, and other live companion
 | Mode | What you do | Player guide |
 | --- | --- | --- |
 | Voyage | Crew a pirate ship, navigate and manage repairs, supplies and encounters. | [Voyage](https://civ13.github.io/Civ13/wiki/gamemodes/Voyage.html) |
+| Station Crew | Join a department, take a post from its head and keep the space station running until the escape shuttle leaves. | [Station Crew](https://civ13.github.io/Civ13/wiki/gamemodes/Station_Crew.html) |
 | Sol Zero | Land a Kettle on Mars together, print a sealed habitat with the Loom, survive surface hazards and either power a Colony Beacon or lift off to orbit. | [Sol Zero](https://civ13.github.io/Civ13/wiki/gamemodes/Sol_Zero.html) |
 | Subcom13 | Coordinate navigation, sensors, weapons, propulsion and damage control aboard a submarine. | [Deep Crew (Subcom13)](https://civ13.github.io/Civ13/wiki/gamemodes/Deep_Crew.html) |
 | Wizard Boy | Join a house, progress through qualifications and learn the academy's magic. | [Wizard Boy quickstart](https://civ13.github.io/Civ13/wiki/gamemodes/wizard_boy_quickstart.html) |

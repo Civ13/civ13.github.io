@@ -715,7 +715,9 @@ label { display: block; margin-bottom: .35rem; font-weight: 600; color: var(--he
 }
 .mode-card:not(:has(> img)) { border-top: 3px solid var(--line-strong); }
 .card-body { display: flex; flex-direction: column; flex: 1; padding: 1.25rem 1.35rem 1.35rem; }
-.card-body > a:last-child { margin-top: auto; padding-top: .75rem; font-weight: 600; }
+.card-body > a:last-child,
+.card-body > .card-links:last-child { margin-top: auto; padding-top: .75rem; font-weight: 600; }
+.card-body > .card-links:last-child { margin-bottom: 0; }
 .mode-detail { color: var(--text-muted); font-size: .9rem; }
 
 .mode-finder {
