@@ -80,6 +80,11 @@
           "repository": "Civ13/Civ13",
           "number": 10670,
           "label": "Fresh managed persistent mainland worlds start automatically once loaded"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10834,
+          "label": "Fast vehicle border crossings, automatic arrival claiming and resilient cross-region comms relays"
         }
       ]
     },
