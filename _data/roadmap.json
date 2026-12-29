@@ -85,6 +85,11 @@
           "repository": "Civ13/Civ13",
           "number": 10834,
           "label": "Fast vehicle border crossings, automatic arrival claiming and resilient cross-region comms relays"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10847,
+          "label": "Faster multi-deck sea ship anchorage, landfall world saves and automatic crew boarding"
         }
       ]
     },
