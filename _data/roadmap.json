@@ -889,6 +889,22 @@
           "label": "NPC society, caravans, watchmen, waybills and settlement standing",
           "state": "merged",
           "merge_sha": "a7a8fe225f3567c0b0820b69beec13ec204a0124"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10806,
+          "role": "implementation",
+          "label": "Live NPC society scheduler, trade waystones, caravan imports, muster watchmen and pilgrims",
+          "state": "merged",
+          "merge_sha": "2bba8faaa03dc3aaae974e3b7e0459aa62a88ea1"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10808,
+          "role": "implementation",
+          "label": "Directional walkable tactical cover, unlocked door traversal, barricade breaching and squad focus callouts",
+          "state": "merged",
+          "merge_sha": "da4179224e11f14a5571f78f42548925bb506e09"
         }
       ],
       "completion": {
@@ -7282,6 +7298,14 @@
           "label": "Members working while away build rovers and mend trains and slipway ships",
           "state": "merged",
           "merge_sha": "877ff90b568ac3bd75944b8c83fccab4730010a8"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10807,
+          "role": "implementation",
+          "label": "Multi-storey away work, cross-storey fire warming, shelter retreat, pest shooing and hearth chores",
+          "state": "merged",
+          "merge_sha": "d0819a5cea15820429fd2767a8024b8689633813"
         }
       ],
       "completion": null,
@@ -7399,6 +7423,14 @@
           "label": "An Extended station that can be kept on a server of its own",
           "state": "merged",
           "merge_sha": "c0dc2e8768059760f88f622c121053c3444f5e31"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10810,
+          "role": "implementation",
+          "label": "Unstaffed-department NPC crew assistants, Outbreak survivor encounters and TDM squad bot fillers",
+          "state": "merged",
+          "merge_sha": "e49c00aa9ff94ca381c90119c2470a3fec4ac371"
         }
       ],
       "completion": null,
@@ -7517,6 +7549,14 @@
           "label": "First lessons, and a server of its own",
           "state": "merged",
           "merge_sha": "4c1b2692250344ebcfcee3a187d0ef9081d184c4"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10810,
+          "role": "implementation",
+          "label": "Outbreak survivor scavengers and bandits, plus Station and Deep Crew department assistants and TDM squad fillers",
+          "state": "merged",
+          "merge_sha": "e49c00aa9ff94ca381c90119c2470a3fec4ac371"
         }
       ],
       "references": [
