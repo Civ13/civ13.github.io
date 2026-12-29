@@ -923,10 +923,10 @@
     {
       "id": "ecology-wildlife",
       "title": "Wildlife by habitat",
-      "summary": "Wild animals live by habitat and only around players: herds of the local species appear out of sight as people travel and leave once nobody is near, owned animals always stay, and hunting leaves an area scarce for a few hours.",
+      "summary": "Wild animals live by habitat across the land: populations graze, breed, hunt prey and move into neighboring ground off-screen, herds of the local species appear out of sight around travellers and clear out again when nobody is near or able to reach them, owned animals always stay, hunting and pollution thin out local game, and predators avoid people when other food is about, stalking only when starving while bears roar a warning before charging.",
       "status": "completed",
       "availability": "unverified",
-      "availability_note": "Habitat-based, on-demand wildlife is merged for Nomads maps, and land wild animals now appear only around players on the persistent lands too, with sea life on the seabed following the same rule.",
+      "availability_note": "Habitat-based, on-demand wildlife is merged for Nomads maps, and land wild animals now appear only around players on the persistent lands too, with off-world habitat population simulation, reachability unloading, predator stalking and bear charge warnings, and sea life on the seabed following the on-demand rule.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -943,6 +943,14 @@
           "label": "Land wildlife on demand on every land",
           "state": "merged",
           "merge_sha": "973a298163b28ab5276a2477ec36c07cded53aa7"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10868,
+          "role": "implementation",
+          "label": "Off-world wildlife simulation, reachability unloading and predator restraint",
+          "state": "merged",
+          "merge_sha": "9eb4320ab67649e11e58db2988b6454c756972c2"
         }
       ],
       "completion": {
