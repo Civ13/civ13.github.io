@@ -6,6 +6,14 @@ import unittest
 
 ROOT = Path(sys.argv.pop(1)) if len(sys.argv) > 1 and not sys.argv[1].startswith("-") else Path(__file__).resolve().parents[1]
 TARGET = "byond://play.valzargaming.com:1714"
+HOSTED_JOIN_PAGES = {
+    "fortress/index.html": ("byond://play.valzargaming.com:2001", [":2002", ":2003", ":2004", ":2005", ":2006", ":2007", ":2011"]),
+    "hotel/index.html": ("byond://play.valzargaming.com:2021", [":2031"]),
+    "outbreak/index.html": ("byond://play.valzargaming.com:1921", [":1931"]),
+    "deep-crew/index.html": ("byond://play.valzargaming.com:1941", [":1951"]),
+    "kepler-station/index.html": ("byond://play.valzargaming.com:1925", [":1935"]),
+    "sol-zero/index.html": ("byond://play.valzargaming.com:2041", [":2051"]),
+}
 
 class Page(HTMLParser):
     def __init__(self):
@@ -31,6 +39,20 @@ class JoinContract(unittest.TestCase):
         self.assertIn("not a live status check", html)
         self.assertIn("do not join a linked region directly", html)
         self.assertIn("wake-and-join", html)
+
+    def test_hosted_game_join_pages(self):
+        for rel_path, (target, forbidden_ports) in HOSTED_JOIN_PAGES.items():
+            with self.subTest(page=rel_path):
+                html = (ROOT / rel_path).read_text(encoding="utf-8")
+                page = Page()
+                page.feed(html)
+                self.assertEqual(page.refresh, ["0; url=" + target])
+                self.assertEqual([url for url in page.links if url and url.startswith("byond:")], [target])
+                self.assertIn("<code>" + target + "</code>", html)
+                for bad in forbidden_ports:
+                    self.assertNotIn(bad, html)
+                self.assertEqual(page.scripts, [])
+                self.assertIn("not a live status check", html)
 
 if __name__ == "__main__":
     unittest.main()
