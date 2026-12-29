@@ -75,6 +75,11 @@
           "repository": "Civ13/civ13-wiki",
           "number": 1165,
           "label": "Gateway wake window guide"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10670,
+          "label": "Fresh managed persistent mainland worlds start automatically once loaded"
         }
       ]
     },
@@ -855,6 +860,30 @@
           "label": "NPC raiders, caravans and reputation",
           "state": "merged",
           "merge_sha": "837e20586164b752705020445142b30892226af6"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10643,
+          "role": "implementation",
+          "label": "NPC, resource and settlement fixes",
+          "state": "merged",
+          "merge_sha": "3ac2dadbc5bf127de0571966eb865e30fe0aac90"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10646,
+          "role": "implementation",
+          "label": "Three-tier NPC simulation and spatial index",
+          "state": "merged",
+          "merge_sha": "a253e0fab84d9c995ba2f67c468991fd49220f2b"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10656,
+          "role": "implementation",
+          "label": "NPC society, caravans, watchmen, waybills and settlement standing",
+          "state": "merged",
+          "merge_sha": "a7a8fe225f3567c0b0820b69beec13ec204a0124"
         }
       ],
       "completion": {
@@ -2118,7 +2147,7 @@
       "summary": "Draw a ship tile by tile on a ship's draught: her floors, deck above, masts, rowing benches, anchors, cabin walls and helm, with her size, cost and speed worked out as you draw. Share designs as codes, copy the lines of a ship you admire, then build her on a slipway on the shore with your crew, piece by piece, and launch her down the ways ready to sail. Every designer, from cars and planes to airships, submarines, trains and spacecraft, also shows how the finished vehicle will perform: fuel, endurance, speed and range.",
       "status": "completed",
       "availability": "unverified",
-      "availability_note": "Merged: ship’s draughts, ready-made designs, slipway construction and launching. The redesigned window shows in-game pictures and checks ship and submarine designs. Ships can include pumps, steam engines, cannons, torpedo tubes and steel fittings. Build cars, trucks, tanks, planes and submarines from a sheet by hand or at a workshop, hangar or pen, at once or piece by piece; the hangar also builds helicopters. Draw crewed airships in the airship designer and build them at the airship yard. Ship sheets also take fuel tanks coupled to their engines, deck gear and warship fittings, and plane sheets take rocket pods, crop duster hoppers, a flare dispenser and an ejection seat. See Guide to Boats.",
+      "availability_note": "Merged: ship\u2019s draughts, ready-made designs, slipway construction and launching. The redesigned window shows in-game pictures and checks ship and submarine designs. Ships can include pumps, steam engines, cannons, torpedo tubes and steel fittings. Build cars, trucks, tanks, planes and submarines from a sheet by hand or at a workshop, hangar or pen, at once or piece by piece; the hangar also builds helicopters. Draw crewed airships in the airship designer and build them at the airship yard. Ship sheets also take fuel tanks coupled to their engines, deck gear and warship fittings, and plane sheets take rocket pods, crop duster hoppers, a flare dispenser and an ejection seat. See Guide to Boats.",
       "evidence": [
         {
           "repository": "Civ13/Civ13",
@@ -3384,6 +3413,46 @@
           "label": "Let research grow from using and living around things",
           "state": "merged",
           "merge_sha": "5fca276ee82b07473d612bc0bd432e8ad7e5d6e5"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10629,
+          "role": "implementation",
+          "label": "Persistence research and book fixes",
+          "state": "merged",
+          "merge_sha": "0b6688aad14eb203edb4590fe969b5b325d589d6"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10652,
+          "role": "implementation",
+          "label": "Knowledge forgetting matrix and save contract updates",
+          "state": "merged",
+          "merge_sha": "c676fe3a0db62ffe1d266d93a8c857366e76f856"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10657,
+          "role": "implementation",
+          "label": "Active discovery engine and research questboard",
+          "state": "merged",
+          "merge_sha": "97bfe55078845cd023f1b4482168b6c5c57f0a61"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10662,
+          "role": "implementation",
+          "label": "Last Rites knowledge protection and Books, Scholars and Epochs guides",
+          "state": "merged",
+          "merge_sha": "06c9d3821c093957bad1ee43562641b8709e045c"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10673,
+          "role": "implementation",
+          "label": "Passive bench research ticks alongside active discovery, Stone Age fieldwork and flint axe assembly",
+          "state": "merged",
+          "merge_sha": "b71b57da5910b276c33cb47efa5af947ea21e1c3"
         }
       ],
       "completion": {
@@ -4659,6 +4728,46 @@
           "label": "Fix benches and furniture to walls",
           "state": "merged",
           "merge_sha": "e0936e162a3c85dd6bd912d88a87e3e6c846c031"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10636,
+          "role": "implementation",
+          "label": "Tool, modular firearm and ammunition fixes",
+          "state": "merged",
+          "merge_sha": "a8330f492144ec965f7668926a5c7173708bd430"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10649,
+          "role": "implementation",
+          "label": "Unified three-part tool wear, calibers, feeds and batch handloading",
+          "state": "merged",
+          "merge_sha": "f35921a02670c27ce24c4dd7534ab0181e48944f"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10660,
+          "role": "implementation",
+          "label": "Modular tool workbenches, gunsmithing bench, attachments and sights",
+          "state": "merged",
+          "merge_sha": "67012ea63e2aba8d8461fe5eb9193ac6e8e06f4f"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10665,
+          "role": "implementation",
+          "label": "Crafting and recipe reachability checks",
+          "state": "merged",
+          "merge_sha": "fa1ba968778f2561cc6e78fd7d1482ae2f95ed9f"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10666,
+          "role": "implementation",
+          "label": "Firearm crafting reachability checks and updated crafting guides",
+          "state": "merged",
+          "merge_sha": "395c395699a533d95be219929b27ffa4952c33be"
         }
       ],
       "completion": {
@@ -5525,6 +5634,22 @@
           "label": "Houses of worship and faith points",
           "state": "merged",
           "merge_sha": "e07eb9fe3e367753ee412efbb4272cb7c0004b7b"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10635,
+          "role": "implementation",
+          "label": "Clergy, offering box and faith fixes",
+          "state": "merged",
+          "merge_sha": "d16543bf8a5717a7ee4050c48f8e9a841913ec1b"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10647,
+          "role": "implementation",
+          "label": "Active rites, five religious traditions, sanctuaries and canon",
+          "state": "merged",
+          "merge_sha": "c6360ee05f4aeca5c144a316122626becaa713a8"
         }
       ],
       "completion": {
