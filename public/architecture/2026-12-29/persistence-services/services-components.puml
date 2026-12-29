@@ -1,0 +1,70 @@
+@startuml
+!theme plain
+skinparam componentStyle uml2
+title External services and host boundaries
+left to right direction
+actor "BYOND / web / Discord client" as Client
+component "Gateway world\npublic port, no play" as Gateway
+component "Routing relay / doorman" as Relay
+component "Region worlds\n(shared group .dmb, own saves)" as Game
+component "world_topic_router (core/)\nflood guard / private keyword priority" as Topic
+component "Launcher MIDI / voice / presence\nown limiters" as Voice
+component "Lifecycle endpoint\nloopback + token + 18 actions" as Local
+component "Agent-control endpoint\noperator agents + panel_watch" as Agent
+component "Shard-group host\nsetup / update / handover /\nvalidation / daily maintenance" as Host
+component "Civ13 launcher" as Launcher
+component "Transfer agent\nloopback, tentative effects" as Transfer
+component "Outside save validator\nvalidate-only boot" as Validator
+artifact "Save generation + intent" as Saves
+component "Core /datum/player_help\n+ SSplayer_help poll" as Help
+database "Bounded Help spool" as Spool
+component "Help bridge" as Worker
+component "Configured Ollama endpoint" as Model
+artifact "Approved gameplay corpus" as Corpus
+component "External Discord bot\nnot audited here" as Bot
+database "SQL discord2* files\n(core discord_bridge)" as DiscordFiles
+database "Preferences\nshared-prefs (group) / charprefs.txt" as Prefs
+component "core_http_client (core/)\nsidecar HTTP or async rust_g" as Webhook
+component "Chat translator service" as Translator
+component "Native shell Python dispatch" as Python
+component "Legacy launch / update / mapswap" as Legacy
+component "Default-off bot service helper" as Fixed
+component "Gameplay bridge / train body graph\nNOT in main DME" as Disabled
+component "Change-selected CI + DreamChecker\nBYOND 516.1694" as CI
+Client --> Gateway
+Gateway --> Relay
+Relay --> Game
+Client --> Game : after routing
+Voice --> Game
+Topic --> Game
+Launcher --> Host
+Host --> Local
+Local --> Game
+Agent --> Game
+Host --> Validator
+Validator --> Saves
+Game --> Saves
+Game <--> Transfer
+Game --> Help
+Help --> Spool
+Spool <--> Worker
+Worker --> Model
+Worker --> Corpus
+Bot --> DiscordFiles
+DiscordFiles --> Game
+Game <--> Prefs
+Game --> Webhook
+Webhook --> Bot
+Game <--> Translator
+Game --> Python
+Python --> Legacy
+Fixed ..> Bot : draft unit, not installed
+Disabled ..> Game : separate optional source
+CI ..> Game : compile / lint / fixtures, not deployment
+legend bottom
+code/world.dm:258-279,677-682; code/datums/world_topic.dm:6-57; core/modules/host/world_topic.dm:41-115;
+core/modules/host/http_client.dm:1-25,112-146; code/modules/persistence/shard_group.dm;
+nomads_lifecycle.dm:174-211; code/modules/agent_control/; scripts/shard-group/; tools/byond/version.json
+Pinned 350c19b05679722ba0acab6c15bea48ee1a0d7a7 (core 3124fff58885)
+endlegend
+@enduml
