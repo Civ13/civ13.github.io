@@ -1,0 +1,52 @@
+@startuml
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+title Civ13 startup and runtime owners
+component "Native globals / map creation\n(core_hooks_civ13 bound)" as Native
+component "global_init.New\nconfig, references, chemistry,\nwall_bulk_placement" as GI
+component "world.New\nopen_runtime_pictures, handover exit,\nzones, dimensions, restart / standby" as World
+component "Save validator boot\n(validate_save=1): preflight, then stop" as Validate
+component "Floor icons (skipped if load pending),\nmapped walls, cable autolink, startup hook" as Hook
+component "Materials / research registry\n(admin spawn list lazy)" as Reg
+component "start_timers -> scheduler().start\nshared core /datum/scheduler" as Timer
+component "spawn: scheduler.setup,\nsetup_everything, streamed_ground_start" as Setup
+component "processScheduler\n/process subtype discovery" as PS
+component "Jobs / atoms / areas / access lists /\nrecipes / persistence restore decision" as Init
+component "process/ticker.setup" as TP
+component "gameticker.pregame" as Pre
+component "Serverswap watchdog loop" as Watch
+component "Server data / Discord bridge /\npersistence / wall-clock loops" as Loops
+component "processScheduler.start\nrun token / queues / tick budget\n(ceiling lowered by map_cpu)" as Run
+component "movementMachine\nindependent sleeping loop" as MM
+component "Life / process_interval / map.tick\nticker / projectile / research\nscheduled_task / 54 process setups" as Work
+component "Core subsystems (timers, SSplayer_help,\nSSenv_ocean, SSenv_weather, assets)" as TimerWork
+component "client.Move / mob.Move\nnative collision" as Move
+Native --> GI
+Native --> World
+World ..> Validate : validate-only boot returns early
+World --> Hook
+World --> Reg
+World --> Timer
+World --> Setup
+Timer --> TimerWork
+Setup --> PS
+Setup --> Init
+PS --> TP
+TP --> Pre
+TP --> Watch
+TP --> Loops
+Watch --> Run
+Watch --> MM
+Run --> Work
+MM --> Move
+note bottom of Work
+Polymorphic dispatch to registered objects.
+is_subsystem_member is never overridden on /process;
+deferSetupFor is recorded but never read.
+end note
+legend bottom
+code/world.dm:32-45,83-220,685-715; code/setup.dm:2-240; code/processes/ticker.dm:6-27;
+code/processes/__processScheduler.dm:76-218; code/controllers/timers.dm:1-6; core/controllers/scheduler.dm:174-190
+Pinned 350c19b05679722ba0acab6c15bea48ee1a0d7a7 (core 3124fff58885)
+endlegend
+@enduml

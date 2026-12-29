@@ -1,0 +1,50 @@
+@startuml
+skinparam backgroundColor white
+skinparam componentStyle rectangle
+skinparam shadowing false
+left to right direction
+title Civ13 conceptual component architecture (source pinned)
+actor "Player / administrator" as U
+component "BYOND client / web / Discord\nverbs, Click, Topic, HUD,\nNanoUI / tgui windows" as C
+component "BYOND runtime (516.1694)\nworld / native callbacks" as E
+component "Global initialization\nworld.New / core_hooks_civ13" as B
+component "Legacy processScheduler\n54 periodic process setups" as S
+component "Shared core scheduler (core/)\ntimers, SSplayer_help, env_sim, assets" as T
+component "Ticker / map_metadata\njobs / factions" as R
+component "Mob Life / objects\nweather / chemistry / vehicles" as G
+component "Lighting sources\nbulk overlays / shared corners" as L
+component "Gameplay content\ncrafting / research / storeys" as D
+component "Persistence\n20-min checkpoints, restart,\nlive handover, region travel" as P
+database "Per-z saves (formats 3-5)\ndurable graph / streamed ground" as F
+component "world_topic_router (core/)\nlifecycle + agent control\nDiscord bridge / sidecar HTTP" as I
+component "Host tooling\nshard group (shared build), gateway,\nrelay, launcher, Help bridge, bot" as X
+component "Peer region worlds\n(same host)" as W
+U --> C
+C --> E
+E --> B
+B --> S
+B --> T
+S --> R
+S --> G
+S --> L
+T --> G : timers / env_sim / Help poll
+C --> G : input dispatch
+G --> D
+R --> P
+G --> P
+P --> F
+S --> C : UI updates
+E --> I
+I <--> X
+P <--> W : travel via transfer agent
+X --> W : start / update / handover
+note bottom of T
+Started by world.New through start_timers() -> scheduler().start().
+Runs core subsystems (timers, Help spool, env_sim, assets) beside the legacy /process scheduler.
+end note
+legend bottom
+code/world.dm:92-220; code/controllers/timers.dm:1-6; code/datums/core_hooks_civ13.dm:1-22;
+core/controllers/scheduler.dm:174-190; code/modules/persistence/shard_group.dm
+Pinned 350c19b05679722ba0acab6c15bea48ee1a0d7a7 (core 3124fff58885)
+endlegend
+@enduml

@@ -1,0 +1,34 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+title Lighting lifecycle and startup barrier
+[*] --> StartupHook
+StartupHook --> StreamedSkip : map.streamed_width > 0\n(lighting_skip_streamed_boot)
+StartupHook --> SharedCorners : hook/startup setup_lighting -> create_lighting
+SharedCorners --> OverlaySweeps : corners created with activity deferred\n(lighting_bulk_overlay_pass)
+OverlaySweeps --> CompatibilitySweep : excluded / dynamic sites
+CompatibilitySweep --> FreshActivation : activate fresh corners\n(yielding batches of 256)
+FreshActivation --> Fullbright : sync fullbright coverage
+Fullbright --> ActiveCorners : activate existing corners
+ActiveCorners --> RuntimeQueues : release barrier flags
+SharedCorners --> FailedStartup : exception
+OverlaySweeps --> FailedStartup : exception
+CompatibilitySweep --> FailedStartup : exception
+FreshActivation --> FailedStartup : exception
+ActiveCorners --> FailedStartup : exception
+FailedStartup --> [*] : bulk + readiness flags false; rethrow
+RuntimeQueues --> SourceWork : sources process
+SourceWork --> CornerChanges : contribution update
+CornerChanges --> OverlayWork : queued change
+OverlayWork --> RuntimeQueues
+RuntimeQueues --> RestoredDaylight : saved round import
+RestoredDaylight --> RuntimeQueues : apply_restored_lighting via\ntime-of-day worker; sun shadows;\nstained-glass daylight
+note right of SharedCorners
+Neighbouring turfs share corner identity.
+Wall view() scans stay suppressed during compiled map load.
+end note
+legend bottom
+code/world.dm:41-42,134-142; code/modules/lighting/lighting_system.dm:148-216
+Pinned 350c19b05679722ba0acab6c15bea48ee1a0d7a7
+endlegend
+@enduml

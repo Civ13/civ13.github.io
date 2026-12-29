@@ -1,0 +1,41 @@
+@startuml
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+title Civ13 simple-animal behaviour and combat stances
+[*] --> LifeDispatch
+LifeDispatch --> Held : ecology frozen / resting /\noff-world unloaded, save or load hold
+LifeDispatch --> Suppressed : dead / client / anchored /\nempty server / movement gates
+LifeDispatch --> FoodDistraction : thrown food /\npredator feeding
+LifeDispatch --> PacedBite : ATTACK and\ntarget in reach
+LifeDispatch --> Feeding : idle or tired\nand hungry
+LifeDispatch --> Behaviour : handle_ai\nthrottle permits
+Behaviour --> Wandering : wander / scared\n(flee may use sub-tile)
+Behaviour --> Idle : combat handler\nwith IDLE stance
+Behaviour --> Alert : combat handler\nwith ALERT stance
+Idle --> Attack : FindTarget selects\nvalid target
+Alert --> Idle : target missing\nlong enough
+Alert --> Attack : stance threshold /\nhostile mode
+Attack --> Tired : hunt fatigue\nthreshold
+Tired --> Attack : rested with\ntarget
+Tired --> Idle : rested without\ntarget
+Attack --> Idle : LoseTarget /\nLostTarget
+Attack --> Attack : pursuit / cover /\nattack / surroundings
+PacedBite --> LifeDispatch : bite on own\ncooldown
+FoodDistraction --> LifeDispatch : next Life
+Feeding --> LifeDispatch : next Life
+Wandering --> LifeDispatch : next Life
+Suppressed --> LifeDispatch : next Life
+Held --> LifeDispatch : next Life
+note right of Attack
+Simplified stance abstraction.
+FindTarget can enter ATTACK directly; ALERT is optional.
+A fight never stops for food.
+Subtype methods extend attack and target behaviour.
+Native walking can run between Life calls.
+end note
+legend bottom
+code/processes/mob.dm:11-44; simple_animal.dm:204-317;
+simple_ai.dm:11-161; hostile/tactical_ai.dm:48-380
+Pinned 350c19b05679722ba0acab6c15bea48ee1a0d7a7
+endlegend
+@enduml
