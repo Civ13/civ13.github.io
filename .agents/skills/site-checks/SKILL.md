@@ -22,7 +22,7 @@ config changes). These mirror `.github/workflows/jekyll-build.yml`:
 | Calendar | `node tools/calendar/build.cjs --check`, `node --test tools/test_calendar.cjs tools/test_discord_calendar.cjs`, `python3 -m unittest discover -s tools -p 'test_calendar_html.py'` |
 | Map explorer | `node tools/map-explorer/build.cjs --check` and `node --test tools/map-explorer/test.cjs` |
 | Player Help, monitoring | `node --test tools/test_player_help.cjs tools/test_monitoring.cjs`, `node tools/monitoring/check.cjs`, `python3 tools/check_player_help.py _site` |
-| Persistence join page | `python3 tools/test_persistence_join.py` and `python3 tools/test_persistence_join.py _site` |
+| Hosted BYOND join pages | `python3 tools/test_persistence_join.py` and `python3 tools/test_persistence_join.py _site` (every BYOND game hosted through the BYOND server manager needs a `<slug>/index.html` static redirect page to its front-door `byond://` address and an entry in `HOSTED_JOIN_PAGES`) |
 | Previews | `python3 tools/check_site_previews.py _site` and `python3 tools/test_previews.py` |
 | Architecture atlas | `python3 tools/check_architecture_atlas.py _site` |
 
