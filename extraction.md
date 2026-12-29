@@ -17,6 +17,7 @@ Extraction Survival is a tactical raid mode inside Civ13. Prepare your kit insid
 - **Eight extraction districts:** Raid Factory, Customs, Woods, Reserve, The Lab, Interchange Mall, Industrial District, and Modern City, with inter-map road links and boss squads.
 - **Traders, barters, and black market:** Raise Loyalty Levels (LL1-LL4), complete trader tasks, barter found-in-raid gear, browse Fence's uninsured loot resale, and claim insurance returns.
 - **Free Scav runs &amp; field medicine:** Deploy risk-free as a Scav, transfer extracted loot to your stash, pack magazines in the field, and stabilize limbs with CMS/Surv12 kits and combat stims.
+- **Unified warzone overlap:** Switch between your **Scav / Mercenary (Hideout)** and **Frontier Pilot (Dagger Shuttle)** careers from either terminal. Inside combined sectors like Angel City and Forwardbase Kodai, slip through tight 1-tile stealth interiors and sewer/manhole exits that Titans cannot enter while rival IMC and Militia/Raider squads clash outside. Trade salvaged Titan batteries, workshop parts, IMC intel, and weapon mods on the shared Black Market, and turn in extracted water and fuel barrels to keep your Water and Power safehouse reserves topped up. See [Titanfall Frontier]({{ '/titanfall/' | relative_url }}) for the Pilot side of the warzone.
 
 ## How to play
 

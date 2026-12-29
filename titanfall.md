@@ -19,6 +19,7 @@ Titanfall Frontier brings high-speed Pilot combat and heavy bipedal Titans to Ci
 - **Orbital Titanfalls &amp; three chassis:** Build your Titan Meter to 100% and call down a Stryder (Light), Atlas (Medium), or Ogre (Heavy) Titan via Dome Shield or rapid Warpfall.
 - **Full Titan combat loop:** Manage energy shields, hull, Doomed state, Terminations, Standard/Nuclear Eject, Auto-Titan Follow/Guard AI, Rodeo battery pulls, Electric Smoke, Core Abilities, and the Titan Cockpit MFD.
 - **Anti-Titan arsenal &amp; Frontier AI:** Fight Grunts, Officers, Data-Knife-hackable Spectres, Stalkers, Reapers, and Boss Auto-Titans with Charge Rifles, Archers, MGLs, and Thunderbolts before racing to the timed evacuation dropship.
+- **Unified warzone overlap:** Share one living warzone with [Extraction Survival]({{ '/extraction/' | relative_url }}). Switch between your **Frontier Pilot (Dagger Shuttle)** and **Scav / Mercenary (Hideout)** careers at either terminal, battle around opposing IMC and Militia/Raider drop-pod skirmishes on wide Titan avenues while tight 1-tile indoor stealth lanes and sewer/manhole exits remain open for foot operators, trade salvage on the shared Black Market, and refill Water and Power safehouse reserves with extracted barrels.
 
 ## How to play
 
