@@ -117,6 +117,24 @@
     "source": "Civ13 website"
   },
   {
+    "id": "extraction",
+    "title": "Extraction Survival (EFT)",
+    "category": "Modes and scenarios",
+    "description": "Tactical extraction raids with persistent safehouses, trader loyalty, barter trades, flea market, insurance, and free Scav runs.",
+    "keywords": "extraction survival eft tarkov factory customs woods reserve labs interchange mall safehouse scav pmc trader flea market",
+    "url": "/extraction/",
+    "source": "Civ13 website"
+  },
+  {
+    "id": "titanfall",
+    "title": "Titanfall Frontier",
+    "category": "Modes and scenarios",
+    "description": "High-mobility Pilot raids aboard the four-deck Dagger shuttle with orbital Titanfalls, Titans, anti-Titan weapons, and dropship evac.",
+    "keywords": "titanfall frontier pilot jumpkit wallrun grapple titan stryder atlas ogre orbital drop dagger shuttle angel city kodai dropship",
+    "url": "/titanfall/",
+    "source": "Civ13 website"
+  },
+  {
     "id": "community",
     "title": "Ask the community",
     "category": "Getting started",
