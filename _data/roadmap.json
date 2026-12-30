@@ -2165,6 +2165,11 @@
           "repository": "Civ13/Civ13",
           "number": 10871,
           "label": "Cutlery meal hooks and prepared-stew meal and table mood parity"
+        },
+        {
+          "repository": "Civ13/Civ13",
+          "number": 10893,
+          "label": "Fresh red peppers and mortar-ground paprika as dish seasonings"
         }
       ]
     },
